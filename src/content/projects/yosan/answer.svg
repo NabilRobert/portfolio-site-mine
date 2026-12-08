@@ -38,8 +38,8 @@
 <line x1="320" y1="512" x2="320" y2="528" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 536 L315.5 527 L324.5 527 Z" fill="#ebd4c1"/>
 <rect x="25" y="537" width="590" height="202" rx="8" fill="none" stroke="#ebd4c1" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="38" y="561" font-size="15.5" font-weight="700" fill="#ebd4c1">Through mcp-gateway</text>
-<text x="38" y="581" font-size="13.5" fill="#ebd4c1">A fresh owner token on each call, only these 3 tools, results scanned for injection</text>
+<text x="38" y="561" font-size="15.5" font-weight="700" fill="#ebd4c1">Tools, in-process or through mcp-gateway</text>
+<text x="38" y="581" font-size="13.5" fill="#ebd4c1">Via the gateway: a fresh owner token per call, only these 3 tools, results scanned</text>
 <rect x="40" y="604" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="52" y="628" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">find_my_entries</text>
 <text x="52" y="650" font-size="13" fill="#1a222c">SQL over the asker’s</text>
 <text x="52" y="670" font-size="13" fill="#1a222c">entries, with totals;</text>

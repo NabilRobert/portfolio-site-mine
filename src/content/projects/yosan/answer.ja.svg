@@ -38,8 +38,8 @@
 <line x1="320" y1="512" x2="320" y2="528" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 536 L315.5 527 L324.5 527 Z" fill="#ebd4c1"/>
 <rect x="25" y="537" width="590" height="202" rx="8" fill="none" stroke="#ebd4c1" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="38" y="561" font-size="15.5" font-weight="700" fill="#ebd4c1">mcp-gateway経由</text>
-<text x="38" y="581" font-size="13.5" fill="#ebd4c1">毎回新しい所有者トークン、許可は3つのツールだけ、結果をインジェクション検査</text>
+<text x="38" y="561" font-size="15.5" font-weight="700" fill="#ebd4c1">ツール（プロセス内か、mcp-gateway経由）</text>
+<text x="38" y="581" font-size="13.5" fill="#ebd4c1">ゲートウェイ経由なら：毎回新しい所有者トークン、3ツールだけ、結果を検査</text>
 <rect x="40" y="604" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="52" y="628" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">find_my_entries</text>
 <text x="52" y="650" font-size="13" fill="#1a222c">質問した人の記録を</text>
 <text x="52" y="670" font-size="13" fill="#1a222c">SQLで取得し、合計も</text>

@@ -12,4 +12,9 @@ ops/gateway/ava-routes.example.yaml (the gateway route). The design documents
 planned bge-m3 for embeddings; the code on main uses text-embedding-3-small,
 so the diagram shows that.
 
+The tools frame says "in-process or through mcp-gateway": the project's owner
+confirmed on 8 December 2026 that the server deployment runs the tools
+in-process, while the gateway path is built, tested and was used for the
+real runs.
+
 Generated as SVG in the site's palette; plain text and shapes.
