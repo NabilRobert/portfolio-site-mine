@@ -10,4 +10,8 @@ marts), src/pipeline/orchestration (hourly and nightly jobs, retries,
 alerts), dashboard/pages (the Evidence pages) and docs/bigquery.md with the
 slice plan (BigQuery from synthetic data only, 12 of 12 tables the same).
 
+The page's lesson about the schedules comes from main at a97b97f (PR #43,
+the D7 addendum in docs/planning/phase-5-decisions.md); the diagram itself
+is unchanged.
+
 Generated as SVG in the site's palette; plain text and shapes.
