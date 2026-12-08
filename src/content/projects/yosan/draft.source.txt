@@ -1,0 +1,9 @@
+draft.webp: a screenshot of Yosan's Ask page on a desktop, with a message read
+into a draft card, on synthetic data: made-up people and entries ("Sari
+Sample"), on a local stack (localhost).
+
+Copied unchanged from docs/images/yosan-draft-card.webp in the public
+repository https://github.com/NabilRobert/ava-finance-agent (commit 43a597c,
+on the branch fix/side-menu-and-small-fixes). WebP, 2000 x 1250. Checked
+before publishing: no domain, hostname, Telegram handle, token or real person
+on screen.

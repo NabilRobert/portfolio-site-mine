@@ -1,0 +1,13 @@
+phone.webp: two screenshots of Yosan on a phone, in Indonesian, on synthetic
+data: made-up people and entries ("Sari Sample"), on a local stack
+(localhost).
+
+Made from docs/images/yosan-phone-home-id.webp and docs/images/yosan-phone-
+entries-id.webp (555 x 1200 each) in the public repository
+https://github.com/NabilRobert/ava-finance-agent (commit 43a597c, on the
+branch fix/side-menu-and-small-fixes). Each was scaled to 1150 px high and the
+two were set side by side, 64 px apart, centred on a 2000 x 1250 canvas in the
+site's ink colour (#1a222c), so they sit on the tour like the other
+screenshots, as juku-arcade's phone shot does; saved as WebP at quality 85. No
+other edits. Checked before publishing: no domain, hostname, Telegram handle,
+token or real person on screen.

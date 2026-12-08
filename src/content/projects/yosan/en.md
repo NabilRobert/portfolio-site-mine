@@ -11,6 +11,24 @@ links:
   - { label: Real runs, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/real-runs.md" }
   - { label: Benchmark, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/benchmark.md" }
 screenshots:
+  - src: home.webp
+    alt: "Yosan’s web app home page on a desktop, for a made-up person, Sari Sample, showing Personal money. A dark card reads “December · Left Rp8.111.929”, with spending Rp1.388.071 and income +Rp9.500.000, and a Total / Spent / Income switch. Beside it, “Where the money went”: a ring chart by category (Belanja 32%, Tagihan 25%, Hiburan 21%, Transport 8%, Makan 7%, Kesehatan 6%). Below, buttons to add an entry, ask Yosan or open insights, the latest entries (Spotify, Coffee, Indomaret), and a bar chart of the last 12 months."
+    caption: "Home: the month at a glance"
+    description: "The web app’s home page for a made-up person, Sari Sample, on synthetic entries. The menu at the top left switches between personal money and a business.\n\nThe month card shows what is left, what went out and what came in, in the person’s home currency."
+  - src: draft.webp
+    alt: "Yosan’s Ask page on a desktop. The message “kopi susu 35rb jam 8.15” has become a draft card marked “Draft · not saved yet”: Spending, kopi susu, Rp35.000, category Makan, 8 Dec 08:15, with Save, Change and Don’t save buttons."
+    caption: "A message read into a draft"
+    description: "Typed the way you’d text it, “kopi susu 35rb jam 8.15” (a milk coffee, 35 thousand rupiah, at 8.15) becomes a draft. Rules, not a model, read the amount, and the category can be changed before saving.\n\nNothing is stored until Save is tapped."
+  - src: ask.webp
+    alt: "Yosan’s Ask page on a desktop. The question “How much did I spend on Gojek in November, and which trips were they?” is answered “Total Gojek spending in November: Rp136.694”, with a table of two Gojek trips (28 Nov Rp81.257, 10 Nov Rp55.437) and the Transport total. Under it, “Answered from 2 of your entries” and “Only your entries”, with the cited entry listed. A note says Yosan only reads your entries and never sends photos or PDFs to an AI model."
+    caption: "An answer cited from the person’s entries"
+    description: "An answer on synthetic entries. It cites the entries the tools returned, and the panel under it lists them, so each amount can be checked against an entry.\n\nThe history on the right keeps the person’s topics; the panel below it says what Yosan answers and what it refuses."
+    terms:
+      - { term: "Citation", meaning: "A link from an answer to an entry it used. Yosan’s check confirms each cited entry is one the tools returned." }
+  - src: phone.webp
+    alt: "Two screenshots of Yosan on a phone, side by side, in Indonesian. Left, Beranda (Home): a Bulan ini / Bulan lalu / 3 bulan switch, a dark card reading “Desember · Sisa Rp8.111.929” with Keluar Rp1.388.071 and +Rp9,5 jt, buttons Tambah, Tanya and Wawasan, a ring chart by category and the latest entries. Right, Catatan (Entries): Des 2026, a Keluar / Masuk / Semua switch, “12 catatan”, and a list of entries with date and time, name, category, amount and a receipt button, such as Spotify Rp54.990 and PLN electricity Rp345.119. Both have a bottom bar with Beranda, Catatan, a round add button, Tanya and Lainnya."
+    caption: "Home and entries on a phone, in Indonesian"
+    description: "The same app on a phone, in Indonesian. Each entry keeps its date and time, its category and a button for its receipt, and the add button sits in the middle of the bottom bar."
   - src: answer.svg
     alt: "Diagram of how Yosan answers a question, marked “Built”. A question from the bot or the web app passes the gates (G1 to G5) and the language check, then the answer cache: a hit sends the kept answer with no model call; a miss passes the $3 cap and the load shedder to a PydanticAI agent on gpt-5-mini, capped at 6 model requests and 6 tool calls. The agent calls three tools, in-process or through mcp-gateway, which checks a fresh owner token and scans each result for injection: find_my_entries (SQL over the asker’s entries, with totals), search_my_help (the help pages in pgvector, top 3 sections) and list_photos (photo ids only). The answer streams with entry citations, then the grounding check, three fixed graders and a sampled AI judge; grounded answers go into the cache."
     caption: "How Yosan answers a question"
@@ -34,6 +52,19 @@ screenshots:
       - { term: "Block check, warning", meaning: "A failed block check stops the build. A warning, such as an unusual hourly volume, sends an alert and the run carries on." }
       - { term: "Dagster", meaning: "The scheduler that runs the jobs, retries what failed, and draws how each table depends on the others (ADR-002)." }
       - { term: "Span", meaning: "One timed step in a trace, such as one request or one table loaded. Spans hold no question, answer or entry." }
+  - src: reliability.webp
+    alt: "The Evidence dashboard’s Reliability page, on the synthetic week. A table of failure rates by kind of request (ask: 15.3k requests, 703 failed, 4.8%; attach: 6.5k, 36 failed, 0.6%); a stacked bar chart of refusals by day and reason, such as unknown_user, not_a_member, missing_transaction_fields, unsupported_file_type and missing_key, with one day far higher; and a table of how often retries rescued a step."
+    caption: "The dashboard: reliability"
+    description: "One of the dashboard’s pages, built from the marts. Its numbers come from the synthetic week that `docker compose up` loads, not from real use.\n\nRefused requests never ran: a gate stopped them. Each chart answers one question the page asks, such as which kind of request fails most."
+    terms:
+      - { term: "Evidence", meaning: "An open-source tool that builds dashboard pages from Markdown and SQL." }
+      - { term: "Refusal", meaning: "A request a gate turned away before any work, such as one from an unknown person." }
+  - src: speed.webp
+    alt: "The Evidence dashboard’s Speed page, on the synthetic week. A line chart of questions’ p95 time in seconds by hour, mostly between 5 and 15 s with a few spikes, and a line chart of requests by hour for asks and attachments, with a daily rhythm and one hour far above the rest: the 10x hour."
+    caption: "The dashboard: speed"
+    description: "Percentiles are worked out from the request rows, never by averaging other percentiles. The second chart shows the synthetic week’s daily rhythm, with the 10x hour standing out."
+    terms:
+      - { term: "p95", meaning: "The time within which 95 in 100 requests finished." }
 ---
 
 Yosan (予算, “budget”) keeps track of personal and small-business money. You write an entry the way you’d text it, such as “kopi 35rb”, on Telegram or in the web app, and ask questions that are answered from your own entries. Around it sits an observability pipeline: it reads only the metadata of each request, never the documents or the amounts, and turns it into a warehouse and a dashboard that show where Yosan is slow, costly or wrong.

@@ -11,6 +11,24 @@ links:
   - { label: 実地テスト, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/real-runs.md" }
   - { label: ベンチマーク, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/benchmark.md" }
 screenshots:
+  - src: home.webp
+    alt: "デスクトップで見たYosanのWebアプリのホーム画面。架空の人物「Sari Sample」の個人（Personal）のお金。濃い色のカードに「December · Left Rp8.111.929」、支出Rp1.388.071、収入+Rp9.500.000と、Total / Spent / Incomeの切り替え。横には「Where the money went」として、カテゴリ別のドーナツグラフ（Belanja 32%、Tagihan 25%、Hiburan 21%、Transport 8%、Makan 7%、Kesehatan 6%）。下には、記録の追加・Yosanへの質問・分析のボタン、最新の記録（Spotify、Coffee、Indomaret）、過去12か月の棒グラフ。"
+    caption: "ホーム：今月がひと目で"
+    description: "架空の人物Sari Sampleの、合成データによるホーム画面です。左上のメニューで、個人のお金と事業のお金を切り替えます。\n\n月のカードには、残り・支出・収入が、その人の基準通貨で表示されます。"
+  - src: draft.webp
+    alt: "デスクトップで見たYosanのAsk画面。メッセージ「kopi susu 35rb jam 8.15」が「Draft · not saved yet」の下書きカードになっている：Spending、kopi susu、Rp35.000、カテゴリMakan、8 Dec 08:15と、Save・Change・Don’t saveのボタン。"
+    caption: "メッセージから下書きへ"
+    description: "メッセージを送る感覚で「kopi susu 35rb jam 8.15」（ミルクコーヒー、3万5千ルピア、8時15分）と打つと、下書きになります。金額を読み取るのはモデルではなくルールで、カテゴリは保存前に変えられます。\n\nSaveを押すまで、何も保存されません。"
+  - src: ask.webp
+    alt: "デスクトップで見たYosanのAsk画面。質問「How much did I spend on Gojek in November, and which trips were they?」に「Total Gojek spending in November: Rp136.694」と回答し、Gojekの2回の乗車（28 Nov Rp81.257、10 Nov Rp55.437）とTransportの合計の表を示している。その下に「Answered from 2 of your entries」と「Only your entries」、引用した記録。注記には、Yosanは本人の記録だけを読み、写真やPDFをAIモデルに送らないとある。"
+    caption: "その人の記録を引用した回答"
+    description: "合成データの記録に対する回答です。回答はツールが返した記録を引用し、下の欄にその記録が並ぶので、金額を一つずつ記録と照らし合わせられます。\n\n右の履歴には話題が残り、その下の欄には、Yosanが答えることと断ることが書かれています。"
+    terms:
+      - { term: "引用", meaning: "回答から、その回答が使った記録へのリンク。Yosanのチェックが、引用された記録がツールの返したものかを確かめます。" }
+  - src: phone.webp
+    alt: "スマートフォンで見たYosanの2枚のスクリーンショットを横に並べたもの。インドネシア語表示。左はBeranda（ホーム）：Bulan ini / Bulan lalu / 3 bulanの切り替え、「Desember · Sisa Rp8.111.929」とKeluar Rp1.388.071、+Rp9,5 jtの濃い色のカード、Tambah・Tanya・Wawasanのボタン、カテゴリ別のドーナツグラフ、最新の記録。右はCatatan（記録）：Des 2026、Keluar / Masuk / Semuaの切り替え、「12 catatan」、日時・名前・カテゴリ・金額・領収書ボタンの並んだ記録一覧（Spotify Rp54.990、PLN electricity Rp345.119など）。どちらも下のバーにBeranda、Catatan、丸い追加ボタン、Tanya、Lainnya。"
+    caption: "スマートフォンのホームと記録一覧（インドネシア語）"
+    description: "同じアプリを、スマートフォンのインドネシア語表示で。記録ごとに日時、カテゴリ、領収書のボタンがあり、追加ボタンは下のバーの中央にあります。"
   - src: answer.svg
     alt: "Yosanが質問に答えるまでの図。「構築済み」の表示付き。ボットかWebアプリからの質問は、ゲート（G1〜G5）と言語の確認を通り、回答キャッシュに進みます。見つかれば保存した回答をモデルなしで返します。見つからなければ3ドルの上限と負荷制御を通り、gpt-5-miniのPydanticAIエージェント（モデル呼び出し6回、ツール呼び出し6回まで）に渡ります。エージェントは3つのツールを、プロセス内で、またはmcp-gatewayを通して呼びます。ゲートウェイは毎回新しい所有者トークンを確かめ、結果をインジェクション検査します。ツールはfind_my_entries（質問した人の記録をSQLで取得し合計も返す）、search_my_help（pgvectorのヘルプページから近い3節）、list_photos（写真のIDだけ）です。回答は記録を引用しながらストリーミングされ、根拠の確認、3つの固定の採点、一部はAIの審査員の採点を受けます。根拠のある回答はキャッシュに入ります。"
     caption: "Yosanが質問に答えるまで"
@@ -34,6 +52,19 @@ screenshots:
       - { term: "ブロック検査、警告", meaning: "ブロック検査が失敗するとビルドが止まります。1時間の件数が普段と違うなどの警告は、通知を送って実行を続けます。" }
       - { term: "Dagster", meaning: "ジョブを動かし、失敗したものをリトライし、テーブル同士の依存関係を描くスケジューラーです（ADR-002）。" }
       - { term: "スパン", meaning: "トレースの中の、時間を計った一つのステップです。たとえば一つのリクエストや、一つのテーブルの読み込み。スパンには質問、回答、記録は入りません。" }
+  - src: reliability.webp
+    alt: "合成データの1週間で見た、EvidenceダッシュボードのReliabilityページ。リクエストの種類別の失敗率の表（ask：15.3k件中703件失敗、4.8%／attach：6.5k件中36件失敗、0.6%）。拒否の日別・理由別の積み上げ棒グラフ（unknown_user、not_a_member、missing_transaction_fields、unsupported_file_type、missing_keyなど。1日だけ大きく高い）。リトライでステップが救われた割合の表。"
+    caption: "ダッシュボード：信頼性"
+    description: "マートから作られる、ダッシュボードのページの一つです。数字は `docker compose up` が読み込む合成データの1週間のもので、実際の利用ではありません。\n\n拒否されたリクエストは実行されていません。ゲートが止めたものです。グラフはそれぞれ、ページが立てる問い（どの種類のリクエストが一番失敗するか、など）に答えます。"
+    terms:
+      - { term: "Evidence", meaning: "MarkdownとSQLからダッシュボードのページを作る、オープンソースのツール。" }
+      - { term: "拒否", meaning: "ゲートが処理の前に断ったリクエスト。知らない人からのものなど。" }
+  - src: speed.webp
+    alt: "合成データの1週間で見た、EvidenceダッシュボードのSpeedページ。質問のp95時間（秒）の1時間ごとの折れ線グラフ（ほぼ5〜15秒で、数か所だけ跳ね上がる）と、askとattachの1時間ごとのリクエスト数の折れ線グラフ（1日のリズムがあり、1時間だけ飛び抜けて高い：10倍の時間帯）。"
+    caption: "ダッシュボード：速度"
+    description: "パーセンタイルはリクエストの行から計算し、パーセンタイル同士を平均することはしません。下のグラフには合成データの1日のリズムが見え、10倍の時間帯が飛び抜けています。"
+    terms:
+      - { term: "p95", meaning: "100件のリクエストのうち95件が、その時間内に終わった、という値。" }
 ---
 
 Yosan（予算）は、個人と小規模事業のお金を記録します。TelegramかWebアプリで「kopi 35rb」のようにメッセージを送る感覚で記録を書き、質問すると自分の記録から答えが返ってきます。そのまわりには可観測性のパイプラインがあります。パイプラインが読むのは各リクエストのメタデータだけで、書類や金額は読みません。それをデータウェアハウスとダッシュボードにまとめ、Yosanが遅い、費用がかかる、間違えるといった箇所を見えるようにします。

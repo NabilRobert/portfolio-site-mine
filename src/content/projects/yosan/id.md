@@ -11,6 +11,24 @@ links:
   - { label: Uji nyata, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/real-runs.md" }
   - { label: Benchmark, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/benchmark.md" }
 screenshots:
+  - src: home.webp
+    alt: "Halaman beranda aplikasi web Yosan di desktop, untuk orang rekaan bernama Sari Sample, menampilkan uang pribadi (Personal). Kartu gelap bertuliskan “December · Left Rp8.111.929”, dengan pengeluaran Rp1.388.071 dan pemasukan +Rp9.500.000, serta pengalih Total / Spent / Income. Di sebelahnya, “Where the money went”: diagram cincin per kategori (Belanja 32%, Tagihan 25%, Hiburan 21%, Transport 8%, Makan 7%, Kesehatan 6%). Di bawahnya, tombol untuk menambah catatan, bertanya ke Yosan atau membuka wawasan, catatan terbaru (Spotify, Coffee, Indomaret), dan diagram batang 12 bulan terakhir."
+    caption: "Beranda: bulan ini sekilas"
+    description: "Halaman beranda aplikasi web untuk orang rekaan, Sari Sample, dengan catatan sintetis. Menu di kiri atas berpindah antara uang pribadi dan uang usaha.\n\nKartu bulan menunjukkan sisa, uang keluar dan uang masuk, dalam mata uang utama orang itu."
+  - src: draft.webp
+    alt: "Halaman Ask Yosan di desktop. Pesan “kopi susu 35rb jam 8.15” menjadi kartu draf bertanda “Draft · not saved yet”: Spending, kopi susu, Rp35.000, kategori Makan, 8 Dec 08:15, dengan tombol Save, Change dan Don’t save."
+    caption: "Pesan yang dibaca menjadi draf"
+    description: "Ditulis seperti mengirim pesan, “kopi susu 35rb jam 8.15” menjadi draf. Yang membaca nominalnya adalah aturan, bukan model, dan kategorinya bisa diubah sebelum disimpan.\n\nTidak ada yang disimpan sampai Save ditekan."
+  - src: ask.webp
+    alt: "Halaman Ask Yosan di desktop. Pertanyaan “How much did I spend on Gojek in November, and which trips were they?” dijawab “Total Gojek spending in November: Rp136.694”, dengan tabel dua perjalanan Gojek (28 Nov Rp81.257, 10 Nov Rp55.437) dan total Transport. Di bawahnya, “Answered from 2 of your entries” dan “Only your entries”, dengan catatan yang dikutip. Sebuah keterangan menyebut Yosan hanya membaca catatanmu dan tidak pernah mengirim foto atau PDF ke model AI."
+    caption: "Jawaban yang mengutip catatan orang itu"
+    description: "Jawaban atas catatan sintetis. Jawaban itu mengutip catatan yang dikembalikan alat, dan panel di bawahnya mendaftar catatan tersebut, sehingga setiap nominal bisa dicocokkan dengan catatannya.\n\nRiwayat di kanan menyimpan topik orang itu; panel di bawahnya menjelaskan apa yang dijawab Yosan dan apa yang ditolaknya."
+    terms:
+      - { term: "Kutipan", meaning: "Tautan dari jawaban ke catatan yang dipakainya. Pemeriksaan Yosan memastikan setiap catatan yang dikutip memang dikembalikan oleh alat." }
+  - src: phone.webp
+    alt: "Dua tangkapan layar Yosan di ponsel, berdampingan, dalam bahasa Indonesia. Kiri, Beranda: pengalih Bulan ini / Bulan lalu / 3 bulan, kartu gelap bertuliskan “Desember · Sisa Rp8.111.929” dengan Keluar Rp1.388.071 dan +Rp9,5 jt, tombol Tambah, Tanya dan Wawasan, diagram cincin per kategori, dan catatan terbaru. Kanan, Catatan: Des 2026, pengalih Keluar / Masuk / Semua, “12 catatan”, dan daftar catatan dengan tanggal dan jam, nama, kategori, nominal dan tombol struk, seperti Spotify Rp54.990 dan PLN electricity Rp345.119. Keduanya punya bilah bawah berisi Beranda, Catatan, tombol tambah bundar, Tanya dan Lainnya."
+    caption: "Beranda dan catatan di ponsel, dalam bahasa Indonesia"
+    description: "Aplikasi yang sama di ponsel, dalam bahasa Indonesia. Setiap catatan menyimpan tanggal dan jamnya, kategorinya, dan tombol untuk struknya; tombol tambah ada di tengah bilah bawah."
   - src: answer.svg
     alt: "Diagram cara Yosan menjawab pertanyaan, bertanda “Dibangun”. Pertanyaan dari bot atau aplikasi web melewati gerbang (G1 sampai G5) dan pemeriksaan bahasa, lalu cache jawaban: jika ada, jawaban tersimpan dikirim tanpa memanggil model; jika tidak, pertanyaan melewati batas $3 dan pembatas beban menuju agen PydanticAI dengan gpt-5-mini, dibatasi 6 permintaan model dan 6 panggilan alat. Agen memanggil tiga alat, di dalam proses atau lewat mcp-gateway, yang memeriksa token pemilik baru dan memindai setiap hasil dari injeksi: find_my_entries (SQL atas catatan si penanya, dengan total), search_my_help (halaman bantuan di pgvector, 3 bagian teratas) dan list_photos (hanya id foto). Jawaban dialirkan dengan rujukan catatan, lalu cek dasar jawaban, tiga penilai tetap, dan juri AI untuk sebagian jawaban; jawaban yang berdasar masuk ke cache."
     caption: "Cara Yosan menjawab pertanyaan"
@@ -34,6 +52,19 @@ screenshots:
       - { term: "Cek pemblokir, peringatan", meaning: "Cek pemblokir yang gagal menghentikan build. Peringatan, misalnya volume per jam yang tidak biasa, mengirim pemberitahuan dan prosesnya berlanjut." }
       - { term: "Dagster", meaning: "Penjadwal yang menjalankan job, mencoba ulang yang gagal, dan menggambarkan ketergantungan antartabel (ADR-002)." }
       - { term: "Span", meaning: "Satu langkah yang diukur waktunya dalam sebuah trace, misalnya satu permintaan atau satu tabel yang dimuat. Span tidak berisi pertanyaan, jawaban, atau catatan." }
+  - src: reliability.webp
+    alt: "Halaman Reliability di dasbor Evidence, dengan minggu sintetis. Tabel tingkat kegagalan per jenis permintaan (ask: 15.3k permintaan, 703 gagal, 4.8%; attach: 6.5k, 36 gagal, 0.6%); diagram batang bertumpuk penolakan per hari dan alasan, seperti unknown_user, not_a_member, missing_transaction_fields, unsupported_file_type dan missing_key, dengan satu hari jauh lebih tinggi; dan tabel seberapa sering percobaan ulang menyelamatkan sebuah langkah."
+    caption: "Dasbor: keandalan"
+    description: "Salah satu halaman dasbor, dibangun dari mart. Angkanya berasal dari minggu sintetis yang dimuat `docker compose up`, bukan dari pemakaian nyata.\n\nPermintaan yang ditolak tidak pernah dijalankan: sebuah gerbang menghentikannya. Setiap diagram menjawab satu pertanyaan halaman itu, misalnya jenis permintaan mana yang paling sering gagal."
+    terms:
+      - { term: "Evidence", meaning: "Alat sumber terbuka yang membangun halaman dasbor dari Markdown dan SQL." }
+      - { term: "Penolakan", meaning: "Permintaan yang ditolak sebuah gerbang sebelum ada pekerjaan apa pun, misalnya dari orang yang tidak dikenal." }
+  - src: speed.webp
+    alt: "Halaman Speed di dasbor Evidence, dengan minggu sintetis. Diagram garis p95 waktu pertanyaan dalam detik per jam, kebanyakan antara 5 dan 15 detik dengan beberapa lonjakan, dan diagram garis jumlah permintaan per jam untuk ask dan attach, dengan ritme harian dan satu jam yang jauh melampaui yang lain: jam 10x."
+    caption: "Dasbor: kecepatan"
+    description: "Persentil dihitung dari baris permintaan, tidak pernah dengan merata-ratakan persentil lain. Diagram kedua memperlihatkan ritme harian minggu sintetis itu, dengan jam 10x yang menonjol."
+    terms:
+      - { term: "p95", meaning: "Waktu yang dalam batasnya 95 dari 100 permintaan selesai." }
 ---
 
 Yosan (予算, “anggaran”) mencatat uang pribadi dan usaha kecil. Pengguna menulis catatan seperti mengirim pesan, misalnya “kopi 35rb”, di Telegram atau di aplikasi web, lalu dapat bertanya dan mendapat jawaban dari catatannya sendiri. Di sekelilingnya ada pipeline observabilitas: pipeline ini hanya membaca metadata setiap permintaan, tidak pernah dokumen atau nominalnya, lalu mengolahnya menjadi gudang data dan dasbor yang menunjukkan di mana Yosan lambat, mahal, atau keliru.
