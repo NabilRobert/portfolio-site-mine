@@ -1,0 +1,13 @@
+cover.svg: an original illustration, drawn as SVG for this site in the style
+of the other covers ("YOSAN" at the top, "PIPELINE" letter-spaced at the
+bottom), using only the site's palette. It uses no outside material.
+
+It shows the project's two halves as its README and guide describe them
+(NabilRobert/ava-finance-agent, main at f5ce602): on the phone, a message
+becomes a draft card that is saved only with a tap on the tick (the cross
+discards it); the pipe carries the request metadata through three stations
+(ingest, warehouse, marts) to a dashboard. It is a picture of the idea, not
+a screenshot. The caption "A finance assistant" says what it is.
+
+Lettering: Cinzel (SIL Open Font License 1.1), converted to outlines, as on the
+other covers. Drawn on 8 December 2026.
