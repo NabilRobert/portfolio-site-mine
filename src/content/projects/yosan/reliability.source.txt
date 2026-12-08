@@ -1,0 +1,9 @@
+reliability.webp: a screenshot of the Evidence dashboard's Reliability page,
+on synthetic data: made-up people and entries ("Sari Sample"), on a local
+stack (localhost).
+
+Copied unchanged from docs/images/yosan-dashboard-reliability.webp in the
+public repository https://github.com/NabilRobert/ava-finance-agent (commit
+43a597c, on the branch fix/side-menu-and-small-fixes). WebP, 2000 x 1250.
+Checked before publishing: no domain, hostname, Telegram handle, token or real
+person on screen.

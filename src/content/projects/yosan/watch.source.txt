@@ -1,0 +1,17 @@
+watch.svg (English), watch.ja.svg (Japanese) and watch.id.svg (Indonesian):
+a diagram drawn for this site of how Yosan's observability pipeline runs.
+
+Drawn on 8 December 2026 from NabilRobert/ava-finance-agent, main at f5ce602:
+docs/guide.md ("The flow: one hour of data", "The flow on a schedule", "The
+flow of a trace"), src/pipeline/ingest/run.py and warehouse.py (dlt, the
+15-minute lookback, merge on key, deletions applied every run, D45),
+transform/models (staging block checks, the warning on hourly volume, the 8
+marts), src/pipeline/orchestration (hourly and nightly jobs, retries,
+alerts), dashboard/pages (the Evidence pages) and docs/bigquery.md with the
+slice plan (BigQuery from synthetic data only, 12 of 12 tables the same).
+
+The page's lesson about the schedules comes from main at a97b97f (PR #43,
+the D7 addendum in docs/planning/phase-5-decisions.md); the diagram itself
+is unchanged.
+
+Generated as SVG in the site's palette; plain text and shapes.

@@ -1,0 +1,20 @@
+answer.svg (English), answer.ja.svg (Japanese) and answer.id.svg (Indonesian):
+a diagram drawn for this site of how Yosan answers one question.
+
+Drawn on 8 December 2026 from NabilRobert/ava-finance-agent, main at f5ce602:
+docs/guide.md ("The flow inside Yosan"), src/ava/ask.py, ask_agent.py
+(ANSWER_LIMITS: 6 model requests, 6 tool calls), ask_tools.py (the three
+tools), help_index.py (one chunk per "##" section, cosine search filtered by
+context, RESULTS_PER_SEARCH = 3), settings.py (gpt-5-mini,
+text-embedding-3-small, the $3 cap), answer_cache.py, load_shedding.py,
+grounding.py, graders.py, judge.py and mcp_tools.py with
+ops/gateway/ava-routes.example.yaml (the gateway route). The design documents
+planned bge-m3 for embeddings; the code on main uses text-embedding-3-small,
+so the diagram shows that.
+
+The tools frame says "in-process or through mcp-gateway": the project's owner
+confirmed on 8 December 2026 that the server deployment runs the tools
+in-process, while the gateway path is built, tested and was used for the
+real runs.
+
+Generated as SVG in the site's palette; plain text and shapes.

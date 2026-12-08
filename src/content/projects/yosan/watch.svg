@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760">
+<!-- Drawn from ava-finance-agent main (f5ce602); see watch.source.txt. -->
+<rect width="640" height="760" fill="#1a222c"/>
+<g font-family="'Helvetica Neue', Helvetica, Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif">
+<text x="24" y="44" font-size="22" font-weight="700" fill="#ebd4c1">How Yosan is watched</text>
+<text x="24" y="70" font-size="14.5" fill="#f9b288">One hourly run, from Yosan’s database to the dashboard</text>
+<rect x="524" y="26" width="92" height="26" rx="4" fill="none" stroke="#ffea35" stroke-width="2"/>
+<text x="570" y="44" font-size="12.5" font-weight="700" letter-spacing="1.5" text-anchor="middle" fill="#ffea35">BUILT</text>
+<rect x="24" y="96" width="384" height="76" rx="8" fill="#ebd4c1"/>
+<text x="38" y="121" font-size="15.5" font-weight="700" fill="#1a222c">Yosan’s Postgres</text>
+<text x="38" y="141" font-size="13.5" fill="#1a222c">Metadata only: requests, steps,</text>
+<text x="38" y="161" font-size="13.5" fill="#1a222c">feedback, deletions</text>
+<line x1="216" y1="172" x2="216" y2="192" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M216 200 L211.5 191 L220.5 191 Z" fill="#ebd4c1"/>
+<text x="226" y="191.0" font-size="13" fill="#f9b288">read-only login</text>
+<rect x="24" y="200" width="384" height="96" rx="8" fill="#ffea35"/>
+<text x="38" y="225" font-size="15.5" font-weight="700" fill="#1a222c">dlt ingest, hourly</text>
+<text x="38" y="245" font-size="13.5" fill="#1a222c">From the last cursor, with a 15-min overlap;</text>
+<text x="38" y="265" font-size="13.5" fill="#1a222c">Parquet lake, then DuckDB, merged on</text>
+<text x="38" y="285" font-size="13.5" fill="#1a222c">each row’s key: no duplicates</text>
+<line x1="216" y1="296" x2="216" y2="312" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M216 320 L211.5 311 L220.5 311 Z" fill="#ebd4c1"/>
+<rect x="24" y="320" width="384" height="56" rx="8" fill="#f9b288"/>
+<text x="38" y="345" font-size="15.5" font-weight="700" fill="#1a222c">Deletions applied again</text>
+<text x="38" y="365" font-size="13.5" fill="#1a222c">Every run, in one transaction</text>
+<line x1="216" y1="376" x2="216" y2="392" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M216 400 L211.5 391 L220.5 391 Z" fill="#ebd4c1"/>
+<rect x="24" y="400" width="384" height="76" rx="8" fill="#2a4a84"/>
+<text x="38" y="425" font-size="15.5" font-weight="700" fill="#ebd4c1">dbt build</text>
+<text x="38" y="445" font-size="13.5" fill="#ebd4c1">Staging, intermediate, facts and dimensions;</text>
+<text x="38" y="465" font-size="13.5" fill="#ebd4c1">a failed block check stops the build</text>
+<line x1="216" y1="476" x2="216" y2="492" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M216 500 L211.5 491 L220.5 491 Z" fill="#ebd4c1"/>
+<rect x="24" y="500" width="384" height="96" rx="8" fill="#ebd4c1"/>
+<text x="38" y="525" font-size="15.5" font-weight="700" fill="#1a222c">8 marts</text>
+<text x="38" y="545" font-size="13.5" fill="#1a222c">Failure rate, retries, latency,</text>
+<text x="38" y="565" font-size="13.5" fill="#1a222c">cost, refusals, cache,</text>
+<text x="38" y="585" font-size="13.5" fill="#1a222c">accuracy, failure labels</text>
+<line x1="216" y1="596" x2="216" y2="612" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M216 620 L211.5 611 L220.5 611 Z" fill="#ebd4c1"/>
+<rect x="24" y="620" width="384" height="56" rx="8" fill="#3773a5"/>
+<text x="38" y="645" font-size="15.5" font-weight="700" fill="#ebd4c1">Evidence dashboard</text>
+<text x="38" y="665" font-size="13.5" fill="#ebd4c1">Reliability, speed, cost, answers</text>
+<rect x="425" y="201" width="190" height="154" rx="8" fill="none" stroke="#ebd4c1" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="438" y="225" font-size="15.5" font-weight="700" fill="#ebd4c1">Dagster</text>
+<text x="438" y="245" font-size="13.5" fill="#ebd4c1">Hourly at :05: ingest,</text>
+<text x="438" y="265" font-size="13.5" fill="#ebd4c1">dbt, health check</text>
+<text x="438" y="285" font-size="13.5" fill="#ebd4c1">Nightly: lake rewrite,</text>
+<text x="438" y="305" font-size="13.5" fill="#ebd4c1">deletion audit</text>
+<text x="438" y="325" font-size="13.5" fill="#ebd4c1">Retries up to 3 times</text>
+<line x1="424" y1="248" x2="416" y2="248" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M408 248 L417 243.5 L417 252.5 Z" fill="#ebd4c1"/>
+<line x1="520" y1="356" x2="520" y2="372" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M520 380 L515.5 371 L524.5 371 Z" fill="#ebd4c1"/>
+<rect x="424" y="380" width="192" height="96" rx="8" fill="#eb3230"/>
+<text x="438" y="405" font-size="15.5" font-weight="700" fill="#ebd4c1">Telegram alert</text>
+<text x="438" y="425" font-size="13.5" fill="#ebd4c1">To the admin only:</text>
+<text x="438" y="445" font-size="13.5" fill="#ebd4c1">the job and error</text>
+<text x="438" y="465" font-size="13.5" fill="#ebd4c1">types, never text</text>
+<rect x="425" y="501" width="190" height="94" rx="8" fill="none" stroke="#ebd4c1" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="438" y="525" font-size="15.5" font-weight="700" fill="#ebd4c1">BigQuery</text>
+<text x="438" y="545" font-size="13.5" fill="#ebd4c1">The same marts, from</text>
+<text x="438" y="565" font-size="13.5" fill="#ebd4c1">synthetic data only;</text>
+<text x="438" y="585" font-size="13.5" fill="#ebd4c1">12 of 12 tables match</text>
+<line x1="408" y1="548" x2="416" y2="548" stroke="#ebd4c1" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M424 548 L415 543.5 L415 552.5 Z" fill="#ebd4c1"/>
+<rect x="424" y="620" width="192" height="116" rx="8" fill="#f9b288"/>
+<text x="438" y="645" font-size="15.5" font-weight="700" fill="#1a222c">OpenTelemetry</text>
+<text x="438" y="665" font-size="13.5" fill="#1a222c">Spans from Yosan, the</text>
+<text x="438" y="685" font-size="13.5" fill="#1a222c">bot, the web app and</text>
+<text x="438" y="705" font-size="13.5" fill="#1a222c">the pipeline, sent to</text>
+<text x="438" y="725" font-size="13.5" fill="#1a222c">agent-observability</text>
+</g>
+</svg>
