@@ -18,3 +18,10 @@ in-process, while the gateway path is built, tested and was used for the
 real runs.
 
 Generated as SVG in the site's palette; plain text and shapes.
+
+Updated on 17 December 2026 from NabilRobert/ava-finance-agent, main at
+8307af7: the model is now gpt-5.4-mini (the D15 addendum), a fourth tool,
+holdings_worth, answers questions about holdings and net worth
+(ask_holdings.py), and a fourth fixed grader, no_advice, checks that an answer
+never tells anyone to buy, sell or hold (D56, metadata/vocabulary.py). The
+tools box grew by one row to fit the new tool.

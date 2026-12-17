@@ -16,10 +16,10 @@
 <text x="74" y="158" font-size="15.5" font-weight="700" fill="#ebd4c1">Security alerts  </text>
 <text x="616" y="158" font-size="12.5" font-weight="700" letter-spacing="1" text-anchor="end" fill="#ffea35">DONE</text>
 <text x="74" y="178" font-size="13.5" fill="#f9b288">Logins, sudo and new ports, tested</text>
-<circle cx="42" cy="212" r="16" fill="none" stroke="#ffea35" stroke-width="3"/>
-<text x="42" y="217.5" font-size="14" font-weight="700" text-anchor="middle" fill="#ffea35">2</text>
+<circle cx="42" cy="212" r="16" fill="#ffea35" stroke="#ffea35" stroke-width="3"/>
+<text x="42" y="217.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1a222c">2</text>
 <text x="74" y="208" font-size="15.5" font-weight="700" fill="#ebd4c1">Deploy on the server</text>
-<text x="616" y="208" font-size="12.5" font-weight="700" letter-spacing="1" text-anchor="end" fill="#ffea35">NEXT</text>
+<text x="616" y="208" font-size="12.5" font-weight="700" letter-spacing="1" text-anchor="end" fill="#ffea35">DONE</text>
 <text x="74" y="228" font-size="13.5" fill="#f9b288">Each alert fired once by hand</text>
 <circle cx="42" cy="262" r="16" fill="#ffea35" stroke="#ffea35" stroke-width="3"/>
 <text x="42" y="267.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1a222c">3</text>

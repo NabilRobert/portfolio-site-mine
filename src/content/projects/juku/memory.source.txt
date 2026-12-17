@@ -8,3 +8,7 @@ repository (branch docs/planning at b34b8a4): ADR-008 (proposed notes, the check
 Arthur settled these decisions on 27 October 2026 ("go with your
 recommendations"). Generated as SVG by a short script on 28 October 2026, in
 the site's palette.
+
+Updated on 17 December 2026 from NabilRobert/juku-agents-ai, main at d939c4f:
+consolidation runs nightly (ops/crontab), so the diagram now says "each night"
+rather than "each week".

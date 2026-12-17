@@ -15,7 +15,7 @@ screenshots:
     still: step1-still.webp
     alt: "Claude Code memuat skill query-database, memanggil list_tables dan describe_table, lalu menjawab dengan tiga film yang paling sering disewa."
     caption: "Ajukan pertanyaan"
-    description: "Demo dimulai di Claude Code, asisten AI yang berjalan di terminal, dengan pertanyaan sederhana tentang basis data contoh penyewaan film: tiga film mana yang paling sering disewa, dan berapa kali masing-masing? Claude memuat skill MCP-backbone, memeriksa tabel apa saja yang ada dan bagaimana strukturnya, serta meminta persetujuan pengguna sebelum setiap langkah dijalankan. Baru setelah itu Claude menulis satu kueri baca-saja. Jawabannya ditampilkan dalam bentuk tabel: Cat Coneheads (disewa 123 kali), Deer Virginian (112), dan Muscle Bright (107). Claude juga menjelaskan bahwa ia memeriksa dua film berikutnya untuk memastikan tidak ada nilai yang sama di peringkat ketiga."
+    description: "Demo dimulai di Claude Code, asisten AI yang berjalan di terminal, dengan pertanyaan sederhana tentang basis data contoh penyewaan film: tiga film mana yang paling sering disewa, dan berapa kali masing-masing? Claude memuat skill MCP-backbone, memeriksa tabel apa saja yang ada dan bagaimana strukturnya, serta meminta persetujuan pengguna sebelum pemeriksaan itu dijalankan. Baru setelah itu Claude menulis satu kueri baca-saja. Jawabannya ditampilkan dalam bentuk tabel: Cat Coneheads (disewa 123 kali), Deer Virginian (112), dan Muscle Bright (107). Claude juga menjelaskan bahwa ia memeriksa dua film berikutnya untuk memastikan tidak ada nilai yang sama di peringkat ketiga."
     terms:
       - { term: "MCP (Model Context Protocol)", meaning: "Standar terbuka yang memungkinkan asisten AI menggunakan alat dan data dari luar dengan cara yang seragam. MCP-backbone adalah server yang menyediakan basis data melalui standar ini." }
       - { term: "Claude Code", meaning: "Asisten AI buatan Anthropic yang bekerja di terminal. Di sini, Claude Code adalah AI yang menggunakan server." }
@@ -33,7 +33,7 @@ screenshots:
       - { term: "SELECT dan DELETE", meaning: "Perintah dalam SQL, bahasa basis data. SELECT membaca data; DELETE menghapusnya." }
       - { term: "Ditolak", meaning: "Server memeriksa setiap perintah sebelum mencapai basis data, dan menolak apa pun selain satu pernyataan SELECT." }
       - { term: "Batas per jam", meaning: "Batas jumlah kueri yang dapat dijalankan AI dalam satu jam, agar asisten yang terjebak dalam pengulangan tidak membebani basis data." }
-      - { term: "Hak tulis", meaning: "Izin untuk mengubah data. Akun basis data milik server sendiri tidak memilikinya, sehingga celah dalam pemeriksaannya pun tidak dapat mengubah data." }
+      - { term: "Hak tulis", meaning: "Izin untuk mengubah data. Login basis data demo tidak memilikinya, sehingga celah dalam pemeriksaannya pun tidak dapat mengubah data." }
   - src: step3.webp
     alt: "Jejak audit di konsol: DELETE yang ditolak ditampilkan dengan warna merah beserta alasannya, kueri yang berhasil beserta biayanya, dan grafik 14 hari."
     caption: "Periksa apa yang dijalankan"
@@ -51,6 +51,6 @@ Server MCP yang memungkinkan model AI menelusuri dan mengajukan kueri ke basis d
 
 - Setiap kueri diurai, diperiksa biayanya, dijalankan dalam mode baca saja, dan dicatat.
 - Basis data itu sendiri menolak operasi penulisan, sehingga kesalahan pada validator tidak dapat menyebabkan hilangnya data.
-- **Bukti:** rangkaian uji *red team* yang bersifat adversarial serta 141 pengujian terhadap basis data Postgres sungguhan. Dalam tolok ukur, `gpt-5-mini` menjawab 29 dari 30 pertanyaan dengan benar di bawah penilaian yang ketat.
+- **Bukti:** rangkaian uji *red team* yang bersifat adversarial serta 338 pengujian terhadap basis data Postgres sungguhan. Dalam tolok ukur, `gpt-5-mini` menjawab 29 dari 30 pertanyaan dengan benar di bawah penilaian yang ketat.
 
-Sistem ini menjadi fondasi bagi dua proyek lainnya. *Harness* evaluasi mengukur agen yang menggunakannya, dan skema alatnya diperbaiki setelah *harness* tersebut menemukan bahwa skema itu tidak kompatibel dengan mode ketat (*strict mode*) OpenAI.
+Inilah server basis data yang menjadi fondasi bagi empat proyek lain: *harness* evaluasi, gateway, proyek pelacakan, dan lingkungan analis SQL. *Harness* evaluasi mengukur agen yang menggunakannya, dan skema alatnya diperbaiki setelah *harness* tersebut menemukan bahwa skema itu tidak kompatibel dengan mode ketat (*strict mode*) OpenAI.

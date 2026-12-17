@@ -59,7 +59,7 @@ screenshots:
   - src: run-inspector-model-call.webp
     alt: "The Run Inspector with one of Anna’s model calls open, showing its token counts, cost and settings, and the full prompt and response."
     caption: "Inside one model call"
-    description: "Here one model call within Anna’s step has been expanded. It shows the call’s settings and token counts, then the full instructions the agent received and the full response it gave. Nothing in a report has to be taken on trust: any sentence can be traced back to the call that produced it."
+    description: "Here one model call within Anna’s step has been expanded, in the owner’s view. It shows the call’s settings and token counts, then the full instructions the agent received and the full response it gave, kept for 30 days. Nothing in a report has to be taken on trust: any sentence can be traced back to the call that produced it. The public demo shows each call’s figures, but not its text."
     terms:
       - { term: "Prompt", meaning: "Everything the agent was given: its instructions and the data." }
       - { term: "Response", meaning: "The agent’s full answer, exactly as returned." }
@@ -72,19 +72,19 @@ links:
   - { label: Repository, href: "https://github.com/NabilRobert/pitstop-crew-public" }
 ---
 
-An AI dashboard for Google Ads. Three agents analyse, recommend and summarise, and a fourth agent, the critic, reviews every output before it is shown. It ran unattended for approximately eleven weeks on synthetic advertising data.
+An AI dashboard for Google Ads. Three agents analyse, recommend and summarise, and a fourth agent, the critic, reviews each section of their daily and weekly reports before it is shown. It ran unattended for approximately eleven weeks on synthetic advertising data.
 
 ## The four agents
 
 - **Anna, analysis.** Reads the account's performance data and identifies trends, anomalies and standout segments, each backed by the figures behind it.
 - **Rico, recommendations.** Turns Anna's findings into plain-language suggestions. They remain suggestions: nothing is ever applied to the account automatically.
 - **Sammy, summaries.** Condenses the analysis and recommendations into a daily and weekly digest that is quick to read.
-- **Ciri, the critic.** Reviews every output before it is shown, checking for weak evidence and overconfident claims, and sends it back for revision when it falls short.
+- **Ciri, the critic.** Reviews each section of the daily and weekly reports before it is shown, checking for weak evidence and overconfident claims, and sends it back for revision when it falls short. Answers to follow-up questions are not reviewed, and 4 of 231 final outputs went out unreviewed; the Learning page marks them.
 
-Each agent works within its own guardrails: it stays within its role and the data it is given, treats that data as information rather than instructions, and cannot make changes to the advertising account.
+Each agent works within its own guardrails: it is instructed to stay within its role and the data it is given, and to treat that data as information rather than instructions, and it has no way to change the advertising account.
 
 ## The evidence
 
-- The case study is drawn from the system's own run records: 68 daily runs, 3 failures with their causes, approximately $0.15 per run, and the change in the critic's verdicts over time.
-- Every figure is produced by a published SQL query.
+- The case study is drawn from the system's own run records: 68 daily runs, 3 failures with their causes, about $0.15 per daily run (over the 7 runs that recorded a cost), and the change in the critic's verdicts over time.
+- Every figure in the case study’s tables is produced by a published SQL query.
 - The live demonstration is read-only, and has been verified to be unable to incur costs.

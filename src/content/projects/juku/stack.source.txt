@@ -8,3 +8,10 @@ repository (branch docs/planning at b34b8a4): the system overview diagram and AD
 Arthur settled these decisions on 27 October 2026 ("go with your
 recommendations"). Generated as SVG by a short script on 28 October 2026, in
 the site's palette.
+
+Updated on 17 December 2026 from NabilRobert/juku-agents-ai, main at d939c4f:
+the agents reach the dictionaries through Juku's own MCP tools (packages/juku-
+mcp), not through MCP-backbone, which has only a read-only login prepared on
+the same dictionary (ops/db/roles.sql). MCP-backbone is now drawn dashed, with
+no arrow from the gateway, and the footnote says tracing is sent only when it
+is switched on (JUKU_OTLP_ENDPOINT in ops/compose.yaml).

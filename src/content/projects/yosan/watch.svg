@@ -9,7 +9,7 @@
 <rect x="24" y="96" width="384" height="76" rx="8" fill="#ebd4c1"/>
 <text x="38" y="121" font-size="15.5" font-weight="700" fill="#1a222c">Yosan’s Postgres</text>
 <text x="38" y="141" font-size="13.5" fill="#1a222c">Metadata only: requests, steps,</text>
-<text x="38" y="161" font-size="13.5" fill="#1a222c">feedback, deletions</text>
+<text x="38" y="161" font-size="13.5" fill="#1a222c">feedback, price fetches, deletions</text>
 <line x1="216" y1="172" x2="216" y2="192" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M216 200 L211.5 191 L220.5 191 Z" fill="#ebd4c1"/>
 <text x="226" y="191.0" font-size="13" fill="#f9b288">read-only login</text>
@@ -32,7 +32,7 @@
 <line x1="216" y1="476" x2="216" y2="492" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M216 500 L211.5 491 L220.5 491 Z" fill="#ebd4c1"/>
 <rect x="24" y="500" width="384" height="96" rx="8" fill="#ebd4c1"/>
-<text x="38" y="525" font-size="15.5" font-weight="700" fill="#1a222c">8 marts</text>
+<text x="38" y="525" font-size="15.5" font-weight="700" fill="#1a222c">9 marts</text>
 <text x="38" y="545" font-size="13.5" fill="#1a222c">Failure rate, retries, latency,</text>
 <text x="38" y="565" font-size="13.5" fill="#1a222c">cost, refusals, cache,</text>
 <text x="38" y="585" font-size="13.5" fill="#1a222c">accuracy, failure labels</text>

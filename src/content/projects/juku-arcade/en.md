@@ -22,7 +22,7 @@ screenshots:
   - src: kanji.webp
     alt: "juku-arcade’s Kanji mode at level N5. One kanji card, 二, with its meaning “two; two radical (no. 7)”, above eight reading cards: ふた, ゼイ, むずか(しい), び, ニ, ふた(つ), あか(らめる) and よわ(まる). A panel on the left shows the kanji count (1 of 10), the score, the combo, Scout and End run, and three red lanterns sit beside the board."
     caption: "Kanji mode: every reading of one kanji"
-    description: "One kanji is dealt with eight readings, and the job is to pick every right one before pressing Play. For 二 they are ニ, ふた and ふた(つ); the other five belong to other kanji. Three wrong picks are allowed for each kanji. A kanji left with readings unfound puts out one of the three lanterns, and the run ends when all three are out. This mode doesn’t change your reviews."
+    description: "One kanji is dealt with eight readings, and the job is to pick every right one before pressing Play. For 二 they are ニ, ふた and ふた(つ); the other five belong to other kanji. Three wrong picks are allowed for each kanji. A kanji left with readings unfound puts out one of the three lanterns, and the run ends when all three are out. Each kanji has its own spaced reviews: one you miss comes back the next day."
     terms:
       - { term: "On and kun readings", meaning: "Most kanji have readings borrowed from Chinese (on, written in katakana, like ニ) and native Japanese ones (kun, in hiragana, like ふた)." }
       - { term: "Lanterns", meaning: "The run’s three lives. Each kanji left with readings unfound puts one out." }

@@ -59,7 +59,7 @@ screenshots:
   - src: run-inspector-model-call.webp
     alt: "Run Inspector dengan salah satu panggilan model Anna terbuka, yang menampilkan jumlah token, biaya, dan pengaturannya, serta prompt dan respons lengkapnya."
     caption: "Di dalam satu panggilan model"
-    description: "Di sini, satu panggilan model dalam langkah Anna dibuka. Tampilan ini menunjukkan pengaturan dan jumlah token panggilan tersebut, lalu instruksi lengkap yang diterima agen dan respons lengkap yang diberikannya. Isi laporan tidak perlu diterima begitu saja: setiap kalimat dapat ditelusuri kembali ke panggilan yang menghasilkannya."
+    description: "Di sini, dalam tampilan pemilik, satu panggilan model dalam langkah Anna dibuka. Tampilan ini menunjukkan pengaturan dan jumlah token panggilan tersebut, lalu instruksi lengkap yang diterima agen dan respons lengkap yang diberikannya, yang disimpan selama 30 hari. Isi laporan tidak perlu diterima begitu saja: setiap kalimat dapat ditelusuri kembali ke panggilan yang menghasilkannya. Demo publik menampilkan angka setiap panggilan, tetapi tidak teksnya."
     terms:
       - { term: "Prompt", meaning: "Semua yang diberikan kepada agen: instruksi dan datanya." }
       - { term: "Respons", meaning: "Jawaban lengkap agen, persis seperti yang dikembalikan." }
@@ -72,19 +72,19 @@ links:
   - { label: Repositori, href: "https://github.com/NabilRobert/pitstop-crew-public" }
 ---
 
-Dasbor AI untuk Google Ads. Tiga agen bertugas menganalisis, memberikan rekomendasi, dan meringkas, sementara agen keempat, yaitu agen pengkritik, meninjau setiap keluaran sebelum ditampilkan. Sistem ini berjalan tanpa pengawasan selama kurang lebih sebelas minggu dengan data iklan sintetis.
+Dasbor AI untuk Google Ads. Tiga agen bertugas menganalisis, memberikan rekomendasi, dan meringkas, sementara agen keempat, yaitu agen pengkritik, meninjau setiap bagian laporan harian dan mingguan sebelum ditampilkan. Sistem ini berjalan tanpa pengawasan selama kurang lebih sebelas minggu dengan data iklan sintetis.
 
 ## Empat agen
 
 - **Anna, analisis.** Membaca data kinerja akun iklan dan mengidentifikasi tren, anomali, serta segmen yang menonjol, masing-masing disertai angka yang mendukungnya.
 - **Rico, rekomendasi.** Mengubah temuan Anna menjadi saran dalam bahasa yang mudah dipahami. Saran tersebut hanya bersifat anjuran dan tidak pernah diterapkan pada akun secara otomatis.
 - **Sammy, ringkasan.** Merangkum analisis dan rekomendasi menjadi ringkasan harian dan mingguan yang dapat dibaca dengan cepat.
-- **Ciri, agen pengkritik.** Meninjau setiap keluaran sebelum ditampilkan untuk memeriksa bukti yang lemah dan klaim yang terlalu yakin, lalu mengembalikannya untuk direvisi apabila belum memenuhi standar.
+- **Ciri, agen pengkritik.** Meninjau setiap bagian laporan harian dan mingguan sebelum ditampilkan untuk memeriksa bukti yang lemah dan klaim yang terlalu yakin, lalu mengembalikannya untuk direvisi apabila belum memenuhi standar. Jawaban atas pertanyaan lanjutan tidak ditinjau, dan 4 dari 231 keluaran akhir tampil tanpa ditinjau; halaman Learning menandainya.
 
-Setiap agen bekerja dalam batasan pengamannya (guardrail) sendiri: agen hanya bekerja sesuai perannya dan dalam lingkup data yang diberikan kepadanya, memperlakukan data tersebut sebagai informasi, bukan sebagai perintah, dan tidak dapat melakukan perubahan apa pun pada akun iklan.
+Setiap agen bekerja dalam batasan pengamannya (guardrail) sendiri: agen diinstruksikan untuk bekerja sesuai perannya dan dalam lingkup data yang diberikan kepadanya, serta memperlakukan data tersebut sebagai informasi, bukan sebagai perintah; agen juga tidak punya cara untuk mengubah akun iklan.
 
 ## Bukti
 
-- Studi kasusnya disusun dari catatan operasional sistem itu sendiri: 68 eksekusi harian, 3 kegagalan beserta penyebabnya, biaya sekitar US$0,15 per eksekusi, serta perubahan penilaian agen pengkritik dari waktu ke waktu.
-- Setiap angka dihasilkan oleh kueri SQL yang dipublikasikan.
+- Studi kasusnya disusun dari catatan operasional sistem itu sendiri: 68 eksekusi harian, 3 kegagalan beserta penyebabnya, biaya sekitar US$0,15 per eksekusi harian (dari 7 eksekusi yang mencatat biaya), serta perubahan penilaian agen pengkritik dari waktu ke waktu.
+- Setiap angka dalam tabel studi kasus dihasilkan oleh kueri SQL yang dipublikasikan.
 - Demo daringnya bersifat baca saja dan telah diverifikasi tidak dapat menimbulkan biaya.
