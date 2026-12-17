@@ -43,7 +43,7 @@ Gateway keamanan yang ditempatkan di antara agen AI dan server yang menyediakan 
 - **Keterbatasan yang diungkapkan secara terbuka:**
   - Penyaringan bersifat upaya terbaik: penyaringan mendeteksi sekitar separuh serangan yang belum pernah dilihat, tidak seluruhnya.
   - Diukur pada gateway yang sedang berjalan di prosesor laptop, penyaringan keliru memblokir 2,5% keluaran normal, sebagian besar keluaran berukuran besar yang terlalu lama untuk dipindai.
-  - Gateway ini sudah dilalui lalu lintas AI sungguhan: 200 pertanyaan uji Yosan ke gpt-5-mini melewatinya dengan penyaringan aktif. Uji serangan tertanam dengan model sungguhan masih akan dilakukan.
+  - Gateway ini sudah dilalui lalu lintas AI sungguhan: 655 jalannya gpt-5-mini dari dua aplikasi. 200 pertanyaan uji Yosan melewatinya dengan penyaringan aktif, dan gateway menahan 6 keluaran alat yang membawa instruksi tertanam. 455 percobaan berbayar Juku melewatinya dengan aturan saja. Uji serangan tertanam dengan model sungguhan masih akan dilakukan.
 
 ## Apa yang dilindungi
 

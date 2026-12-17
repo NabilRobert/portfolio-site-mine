@@ -43,7 +43,7 @@ A security gateway that sits between AI agents and the servers that give them to
 - **Limitations, stated openly:**
   - Screening is best effort: it catches about half of unseen attacks, not all.
   - Measured through the running gateway on a laptop processor, it wrongly blocked 2.5% of normal outputs, mostly large ones that took too long to scan.
-  - It has carried real AI traffic: Yosan’s 200 test questions to gpt-5-mini went through it with screening on. Running the planted-attack test with a real model is still to come.
+  - It has carried real AI traffic: 655 gpt-5-mini runs from two apps. Yosan’s 200 test questions went through it with screening on, and it withheld 6 tool outputs that carried a planted instruction. Juku’s 455 paid trials went through it with rules only. Running the planted-attack test with a real model is still to come.
 
 ## What it protects against
 
