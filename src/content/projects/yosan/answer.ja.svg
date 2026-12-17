@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 944" width="640" height="944">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 992" width="640" height="992">
 <!-- Drawn from ava-finance-agent main (f5ce602); see answer.source.txt. -->
-<rect width="640" height="944" fill="#1a222c"/>
+<rect width="640" height="992" fill="#1a222c"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif">
 <text x="24" y="44" font-size="22" font-weight="700" fill="#ebd4c1">Yosanが質問に答えるまで</text>
 <text x="24" y="70" font-size="14.5" fill="#f9b288">一つの質問が、メッセージから確かめられた回答になるまで</text>
@@ -33,13 +33,13 @@
 <line x1="320" y1="432" x2="320" y2="448" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 456 L315.5 447 L324.5 447 Z" fill="#ebd4c1"/>
 <rect x="24" y="456" width="592" height="56" rx="8" fill="#3773a5"/>
-<text x="38" y="481" font-size="15.5" font-weight="700" fill="#ebd4c1">gpt-5-miniのPydanticAIエージェント</text>
+<text x="38" y="481" font-size="15.5" font-weight="700" fill="#ebd4c1">gpt-5.4-miniのPydanticAIエージェント</text>
 <text x="38" y="501" font-size="13.5" fill="#ebd4c1">モデル呼び出し6回、ツール呼び出し6回まで。誰のデータかは選べません</text>
 <line x1="320" y1="512" x2="320" y2="528" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 536 L315.5 527 L324.5 527 Z" fill="#ebd4c1"/>
-<rect x="25" y="537" width="590" height="202" rx="8" fill="none" stroke="#ebd4c1" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="25" y="537" width="590" height="250" rx="8" fill="none" stroke="#ebd4c1" stroke-width="2" stroke-dasharray="6 5"/>
 <text x="38" y="561" font-size="15.5" font-weight="700" fill="#ebd4c1">ツール（プロセス内か、mcp-gateway経由）</text>
-<text x="38" y="581" font-size="13.5" fill="#ebd4c1">ゲートウェイ経由なら：毎回新しい所有者トークン、3ツールだけ、結果を検査</text>
+<text x="38" y="581" font-size="13.5" fill="#ebd4c1">ゲートウェイ経由なら：毎回新しい所有者トークン、4ツールだけ、結果を検査</text>
 <rect x="40" y="604" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="52" y="628" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">find_my_entries</text>
 <text x="52" y="650" font-size="13" fill="#1a222c">質問した人の記録を</text>
 <text x="52" y="670" font-size="13" fill="#1a222c">SQLで取得し、合計も</text>
@@ -55,16 +55,18 @@
 <text x="428" y="670" font-size="13" fill="#1a222c">ファイルはYosanが</text>
 <text x="428" y="690" font-size="13" fill="#1a222c">直接送るので、モデル</text>
 <text x="428" y="710" font-size="13" fill="#1a222c">は写真を見ません</text>
-<line x1="320" y1="740" x2="320" y2="756" stroke="#ebd4c1" stroke-width="2.5"/>
-<path d="M320 764 L315.5 755 L324.5 755 Z" fill="#ebd4c1"/>
-<rect x="24" y="764" width="592" height="56" rx="8" fill="#ebd4c1"/>
-<text x="38" y="789" font-size="15.5" font-weight="700" fill="#1a222c">ストリーミングで回答</text>
-<text x="38" y="809" font-size="13.5" fill="#1a222c">少しずつ表示し、使った記録を[entry:id]で引用します</text>
-<line x1="320" y1="820" x2="320" y2="836" stroke="#ebd4c1" stroke-width="2.5"/>
-<path d="M320 844 L315.5 835 L324.5 835 Z" fill="#ebd4c1"/>
-<rect x="24" y="844" width="592" height="76" rx="8" fill="#ffea35"/>
-<text x="38" y="869" font-size="15.5" font-weight="700" fill="#1a222c">コードで確認</text>
-<text x="38" y="889" font-size="13.5" fill="#1a222c">根拠の確認、金額がツール由来か、漏えいがないか。一部はAIの審査員も採点。</text>
-<text x="38" y="909" font-size="13.5" fill="#1a222c">根拠のある回答だけをキャッシュします。</text>
+<rect x="40" y="736" width="552" height="36" rx="8" fill="#ebd4c1"/><text x="52" y="759" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">holdings_worth</text>
+<text x="196" y="759" font-size="13" fill="#1a222c">質問した人の保有資産と、ある日の純資産</text>
+<line x1="320" y1="788" x2="320" y2="804" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M320 812 L315.5 803 L324.5 803 Z" fill="#ebd4c1"/>
+<rect x="24" y="812" width="592" height="56" rx="8" fill="#ebd4c1"/>
+<text x="38" y="837" font-size="15.5" font-weight="700" fill="#1a222c">ストリーミングで回答</text>
+<text x="38" y="857" font-size="13.5" fill="#1a222c">少しずつ表示し、使った記録を[entry:id]で引用します</text>
+<line x1="320" y1="868" x2="320" y2="884" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M320 892 L315.5 883 L324.5 883 Z" fill="#ebd4c1"/>
+<rect x="24" y="892" width="592" height="76" rx="8" fill="#ffea35"/>
+<text x="38" y="917" font-size="15.5" font-weight="700" fill="#1a222c">コードで確認</text>
+<text x="38" y="937" font-size="13.5" fill="#1a222c">根拠の確認、金額がツール由来か、漏えいや助言がないか。一部はAIの審査員も採点。</text>
+<text x="38" y="957" font-size="13.5" fill="#1a222c">根拠のある回答だけをキャッシュします。</text>
 </g>
 </svg>

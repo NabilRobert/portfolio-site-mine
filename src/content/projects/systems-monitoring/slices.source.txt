@@ -11,3 +11,6 @@ deploy, is marked next; slice 3's line adds availability SLOs; slice 4's line
 says GlitchTip failed its memory gate and the fallback is in use.
 
 Generated as SVG in the site's palette; plain text and shapes, edited by hand.
+
+Updated on 17 December 2026: slice 2, the deploy on the server, was done on 6
+November 2026, so it is marked done.

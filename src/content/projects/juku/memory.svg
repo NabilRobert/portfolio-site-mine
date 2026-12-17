@@ -31,7 +31,7 @@
 <text x="40" y="413" font-size="14.5" font-weight="400" fill="#1a222c">With its evidence; they can remove it</text>
 <text x="40" y="434" font-size="14.5" font-weight="400" fill="#1a222c">or mark it wrong</text>
 <rect x="24" y="466" width="3" height="40" fill="#ebd4c1"/>
-<text x="38" y="482" font-size="14" fill="#ebd4c1">Each week, a note lapses once its evidence</text>
+<text x="38" y="482" font-size="14" fill="#ebd4c1">Each night, a note lapses once its evidence</text>
 <text x="38" y="502" font-size="14" fill="#ebd4c1">is over 30 days old and has not recurred.</text>
 <text x="24" y="540" font-size="13" fill="#f9b288">Source: juku-agents-ai, ADR-008.</text>
 </g>

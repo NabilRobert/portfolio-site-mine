@@ -27,17 +27,15 @@
 <rect x="25.5" y="353.5" width="589" height="67" rx="8" fill="none" stroke="#eb3230" stroke-width="3"/>
 <text x="40" y="381" font-size="16.5" font-weight="700" fill="#ebd4c1">mcp-security-gateway</text>
 <text x="40" y="402" font-size="14.5" font-weight="400" fill="#ebd4c1">キー、エージェントごとの許可リスト、検査、監査記録</text>
-<line x1="170" y1="410" x2="170" y2="431" stroke="#ebd4c1" stroke-width="2.5"/>
-<path d="M164 430 L170 440 L176 430 Z" fill="#ebd4c1"/>
 <line x1="470" y1="410" x2="470" y2="431" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M464 430 L470 440 L476 430 Z" fill="#ebd4c1"/>
-<rect x="24" y="440" width="286" height="70" rx="8" fill="#2a4a84"/>
+<rect x="25" y="441" width="284" height="68" rx="8" fill="none" stroke="#2a4a84" stroke-width="2" stroke-dasharray="6 5"/>
 <text x="40" y="469" font-size="16.5" font-weight="700" fill="#ebd4c1">MCP-backbone</text>
-<text x="40" y="490" font-size="14.5" font-weight="400" fill="#ebd4c1">読み取り専用のSQL</text>
+<text x="40" y="490" font-size="14.5" font-weight="400" fill="#ebd4c1">読み取り専用のログインのみ（未接続）</text>
 <rect x="330" y="440" width="286" height="70" rx="8" fill="#2a4a84"/>
 <text x="346" y="469" font-size="16.5" font-weight="700" fill="#ebd4c1">Juku専用のMCPサーバー</text>
-<text x="346" y="490" font-size="14.5" font-weight="400" fill="#ebd4c1">1人の学習者のみ、読み取り専用</text>
-<line x1="170" y1="498" x2="170" y2="519" stroke="#ebd4c1" stroke-width="2.5"/>
+<text x="346" y="490" font-size="14.5" font-weight="400" fill="#ebd4c1">辞書のツール。学習者は1人だけ</text>
+<line x1="170" y1="510" x2="170" y2="519" stroke="#ebd4c1" stroke-width="2.5" stroke-dasharray="4 4"/>
 <path d="M164 518 L170 528 L176 518 Z" fill="#ebd4c1"/>
 <line x1="470" y1="498" x2="470" y2="519" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M464 518 L470 528 L476 518 Z" fill="#ebd4c1"/>
@@ -48,7 +46,7 @@
 <rect x="330" y="528" width="286" height="70" rx="8" fill="#f9b288"/>
 <text x="346" y="557" font-size="16.5" font-weight="700" fill="#1a222c">学習者のデータ</text>
 <text x="346" y="578" font-size="14.5" font-weight="400" fill="#1a222c">進捗と記憶</text>
-<text x="24" y="620" font-size="14" fill="#ebd4c1">agent-observabilityで追跡し、agent-eval-harnessで品質を測定します。</text>
+<text x="24" y="620" font-size="14" fill="#ebd4c1">設定すればagent-observabilityで追跡。評価にはagent-eval-harnessを使います。</text>
 <text x="24" y="650" font-size="13" fill="#f9b288">出典：juku-agents-aiのアーキテクチャ決定記録</text>
 </g>
 </svg>

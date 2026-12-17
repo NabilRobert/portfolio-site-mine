@@ -45,8 +45,8 @@
 <text x="344" y="461" font-size="13.5" font-weight="400" fill="#1a222c">証明書、ディスクの残量、</text>
 <text x="344" y="481" font-size="13.5" font-weight="400" fill="#1a222c">GitHubのmainより古い稼働版</text>
 <rect x="24" y="524" width="3" height="40" fill="#ebd4c1"/>
-<text x="38" y="540" font-size="14" fill="#ebd4c1">すべての通知に、手順書、ルールのテスト、届くことのテストを用意します。</text>
-<text x="38" y="560" font-size="14" fill="#ebd4c1">Dockerで構築・テスト済みで、サーバーにはまだ展開していません。</text>
+<text x="38" y="540" font-size="14" fill="#ebd4c1">すべての通知に手順書とルールのテスト。セキュリティと「アプリ停止」は届くことも検証。</text>
+<text x="38" y="560" font-size="14" fill="#ebd4c1">Dockerで構築・テストし、2026年11月からサーバーで稼働中。</text>
 <text x="24" y="614" font-size="13" fill="#f9b288">出典：systems-monitoringのREADME、ADR-001、ADR-002（main）</text>
 </g>
 </svg>

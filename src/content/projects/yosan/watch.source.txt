@@ -15,3 +15,8 @@ the D7 addendum in docs/planning/phase-5-decisions.md); the diagram itself
 is unchanged.
 
 Generated as SVG in the site's palette; plain text and shapes.
+
+Updated on 17 December 2026 from NabilRobert/ava-finance-agent, main at
+8307af7: the ingest now reads five metadata tables, adding price fetches
+(src/pipeline/ingest/sources.py), and dbt builds 9 marts, adding price
+freshness.

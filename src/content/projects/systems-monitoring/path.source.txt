@@ -13,3 +13,9 @@ the line about links to agent-observability traces, not built yet, became
 "Built and tested in Docker; not yet deployed."
 
 Generated as SVG in the site's palette; plain text and shapes, edited by hand.
+
+Updated on 17 December 2026 from NabilRobert/systems-monitoring, main at
+95d1b83: the stack has run on the server since 6 November 2026, and only the
+security alerts and "app down" have an end-to-end test that they arrive (6 of
+20 alerts); every alert has a runbook and a rule test. The footnote now says
+so.
