@@ -25,7 +25,7 @@ screenshots:
   - src: screen-chart.svg
     alt: "Grafik batang tentang seberapa banyak teks serangan yang tertangkap oleh penyaringan. Aturan pola menangkap 100% serangan latihan yang menjadi sumber penyusunannya, tetapi hanya 14,6% dari 632 serangan baru. Aturan bersama pengklasifikasi AI menangkap 49,7% serangan baru. Keluaran normal yang keliru diblokir: 0,0% untuk aturan saja, 1,1% dengan pengklasifikasi."
     caption: "Seberapa banyak yang tertangkap"
-    description: "Penyaringan dinilai dengan serangan yang dipisahkan dari serangan sumber penyusunan aturannya. Pada set latihan tersebut, aturan menangkap semuanya; pada 632 serangan baru dengan susunan kalimat yang berbeda, aturan hanya menangkap 14,6%. Menambahkan pengklasifikasi AI berukuran kecil menaikkannya menjadi 49,7%, dengan konsekuensi 1,1% dari 1.119 keluaran normal keliru diblokir. Kedua skor pada serangan baru dipublikasikan sebagai ukuran yang jujur: penyaringan menangkap sekitar separuh serangan yang belum pernah dilihatnya, bukan semuanya."
+    description: "Penyaringan dinilai dengan serangan yang dipisahkan dari serangan sumber penyusunan aturannya. Pada set latihan tersebut, aturan menangkap semuanya; pada 632 serangan baru dengan susunan kalimat yang berbeda, aturan hanya menangkap 14,6%. Menambahkan pengklasifikasi AI berukuran kecil menaikkannya menjadi 49,7%, dengan konsekuensi sekitar 1,1% dari 1.119 keluaran normal keliru diblokir (hingga 1,6% pada laptop yang sibuk, ketika pemindaian yang lambat kehabisan waktu). Kedua skor pada serangan baru dipublikasikan sebagai ukuran yang jujur: penyaringan menangkap sekitar separuh serangan yang belum pernah dilihatnya, bukan semuanya."
     terms:
       - { term: "Set latihan, set uji baru", meaning: "Serangan yang dipakai saat menyusun aturan, dan serangan yang dipisahkan untuk menilainya secara adil, dengan susunan kalimat yang tidak dipakai saat menyusun aturan." }
       - { term: "Tertangkap", meaning: "Proporsi teks serangan yang ditandai oleh penyaringan sebagai injection." }
@@ -34,7 +34,7 @@ screenshots:
       - { term: "Pengklasifikasi AI", meaning: "Model kecil yang berjalan di mesin gateway itu sendiri, yang dilatih untuk mengenali teks sisipan." }
 ---
 
-Gateway keamanan yang ditempatkan di antara agen AI dan server yang menyediakan alat bagi agen tersebut (server MCP). Gateway ini memeriksa kunci API sebelum hal lain terjadi, hanya mengizinkan setiap pengguna memakai alat yang tercantum dalam kebijakannya, mencatat setiap pemanggilan dalam catatan yang memperlihatkan bila ada perubahan, serta menyaring keluaran alat dari *prompt injection*. Ukurannya sengaja dibuat kecil agar dapat dibaca secara utuh, dan setiap klaimnya dibuktikan lewat pengukuran.
+Gateway keamanan yang ditempatkan di antara agen AI dan server yang menyediakan alat bagi agen tersebut (server MCP). Gateway ini memeriksa kunci API sebelum hal lain terjadi, hanya mengizinkan setiap pengguna memakai alat yang tercantum dalam kebijakannya, mencatat setiap pemanggilan dalam catatan yang memperlihatkan bila ada perubahan, serta menyaring keluaran alat dari *prompt injection*. Ukurannya sengaja dibuat kecil agar dapat dibaca secara utuh (sekitar 2.700 baris Python), dan setiap klaimnya dibuktikan lewat pengukuran.
 
 - **Bukti:**
   - Serangan diuji dengan agen uji berskrip yang selalu mematuhi instruksi apa pun yang dibacanya. Tanpa penyaringan, 12 dari 12 serangan berhasil memberikan dampak; dengan penyaringan, jumlahnya turun menjadi 5 dari 12. Serangan mana yang akan dihentikan telah diprediksi dan dicatat sebelum pengujian, dan hasilnya sama persis dengan prediksi tersebut.
@@ -43,7 +43,7 @@ Gateway keamanan yang ditempatkan di antara agen AI dan server yang menyediakan 
 - **Keterbatasan yang diungkapkan secara terbuka:**
   - Penyaringan bersifat upaya terbaik: penyaringan mendeteksi sekitar separuh serangan yang belum pernah dilihat, tidak seluruhnya.
   - Diukur pada gateway yang sedang berjalan di prosesor laptop, penyaringan keliru memblokir 2,5% keluaran normal, sebagian besar keluaran berukuran besar yang terlalu lama untuk dipindai.
-  - Pengujian dengan model AI sungguhan masih akan dilakukan.
+  - Gateway ini sudah dilalui lalu lintas AI sungguhan: 200 pertanyaan uji Yosan ke gpt-5-mini melewatinya dengan penyaringan aktif. Uji serangan tertanam dengan model sungguhan masih akan dilakukan.
 
 ## Apa yang dilindungi
 
@@ -52,7 +52,7 @@ Agen AI membaca apa pun yang dikembalikan oleh alatnya, misalnya baris basis dat
 Gateway ini menambahkan pemeriksaan yang biasanya tidak dimiliki server:
 - **Siapa yang boleh terhubung:** kunci diperiksa sebelum proses apa pun.
 - **Apa yang boleh dilakukan setiap pengguna:** alat yang tidak tercantum disembunyikan, dan pemanggilannya ditolak sebelum mencapai server.
-- **Catatan yang memperlihatkan perubahan:** setiap baris catatan membawa sidik jari (*hash*) baris sebelumnya, sehingga baris yang diubah atau dihapus dapat terdeteksi.
+- **Catatan yang memperlihatkan perubahan:** setiap baris catatan membawa sidik jari (*hash*) baris sebelumnya, sehingga baris yang diubah atau dihapus dapat terdeteksi, kecuali di ujung akhir catatan.
 - **Penyaringan keluaran alat secara upaya terbaik:** aturan berbasis pola, lalu pengklasifikasi AI kecil yang berjalan di mesin gateway itu sendiri. Keluaran yang mencurigakan tidak diteruskan kepada agen. Diukur pada serangan yang disisihkan untuk evaluasi, penyaringan ini mendeteksi sekitar separuhnya.
 - **Deskripsi alat juga disaring:** alat yang deskripsinya terbaca seperti *prompt injection* disembunyikan dari agen, dan pemanggilannya ditolak. Ke-18 alat dari dua server sungguhan yang dilindunginya lolos semua.
 - **Batas per kunci:** batas opsional jumlah pemanggilan per menit atau per hari, sehingga satu kunci tidak dapat membanjiri gateway.

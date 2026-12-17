@@ -22,7 +22,7 @@ screenshots:
   - src: kanji.webp
     alt: "Mode Kanji juku-arcade pada level N5. Satu kartu kanji, 二, dengan artinya “two; two radical (no. 7)”, di atas delapan kartu cara baca: ふた, ゼイ, むずか(しい), び, ニ, ふた(つ), あか(らめる), dan よわ(まる). Panel di kiri menunjukkan jumlah kanji (1 dari 10), skor, kombo, Scout, dan End run, dan tiga lampion merah ada di samping papan."
     caption: "Mode Kanji: semua cara baca satu kanji"
-    description: "Satu kanji dibagikan bersama delapan cara baca, dan tugas pemain adalah memilih semua yang benar sebelum menekan Play. Untuk 二, jawabannya ニ, ふた, dan ふた(つ); lima lainnya milik kanji lain. Setiap kanji boleh salah pilih tiga kali. Kanji yang cara bacanya tidak ditemukan semua akan memadamkan satu dari tiga lampion, dan putaran berakhir ketika ketiganya padam. Mode ini tidak mengubah catatan ulasan."
+    description: "Satu kanji dibagikan bersama delapan cara baca, dan tugas pemain adalah memilih semua yang benar sebelum menekan Play. Untuk 二, jawabannya ニ, ふた, dan ふた(つ); lima lainnya milik kanji lain. Setiap kanji boleh salah pilih tiga kali. Kanji yang cara bacanya tidak ditemukan semua akan memadamkan satu dari tiga lampion, dan putaran berakhir ketika ketiganya padam. Setiap kanji punya ulasan berjarak sendiri: kanji yang terlewat muncul lagi keesokan harinya."
     terms:
       - { term: "Bacaan on dan kun", meaning: "Kebanyakan kanji punya cara baca yang diserap dari bahasa Tionghoa (on, ditulis dengan katakana, seperti ニ) dan cara baca asli Jepang (kun, dengan hiragana, seperti ふた)." }
       - { term: "Lampion", meaning: "Tiga nyawa dalam satu putaran. Setiap kanji yang cara bacanya tidak ditemukan semua memadamkan satu lampion." }

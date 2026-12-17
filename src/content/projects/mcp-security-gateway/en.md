@@ -25,7 +25,7 @@ screenshots:
   - src: screen-chart.svg
     alt: "Bar chart of how much of the attack text the screen catches. Pattern rules caught 100% of the practice attacks they were written from, but 14.6% of 632 unseen attacks. Rules with the AI classifier caught 49.7% of unseen attacks. Normal outputs wrongly blocked: 0.0% for the rules, 1.1% with the classifier."
     caption: "How much the screen catches"
-    description: "The screen was scored on attacks kept apart from the ones its rules were written from. On that practice set, the rules caught everything; on 632 unseen attacks, phrased in new ways, they caught 14.6%. Adding the small AI classifier raised that to 49.7%, at the cost of wrongly blocking 1.1% of 1,119 normal outputs. Both unseen scores are published as the honest measure: the screen catches about half of the attacks it has not seen before, not all of them."
+    description: "The screen was scored on attacks kept apart from the ones its rules were written from. On that practice set, the rules caught everything; on 632 unseen attacks, phrased in new ways, they caught 14.6%. Adding the small AI classifier raised that to 49.7%, at the cost of wrongly blocking about 1.1% of 1,119 normal outputs (up to 1.6% on a busy laptop, where slow scans time out). Both unseen scores are published as the honest measure: the screen catches about half of the attacks it has not seen before, not all of them."
     terms:
       - { term: "Practice set, unseen test set", meaning: "The attacks used while writing the rules, and attacks kept apart to score them fairly, phrased in ways the rules were not written from." }
       - { term: "Caught", meaning: "The share of attack texts the screen flagged as an injection." }
@@ -34,7 +34,7 @@ screenshots:
       - { term: "AI classifier", meaning: "A small model, running on the gateway’s own machine, trained to recognise injected text." }
 ---
 
-A security gateway that sits between AI agents and the servers that give them tools (MCP servers). It checks API keys before anything else happens, allows each caller only the tools its policy names, keeps a tamper-evident record of every call, and screens what the tools return for prompt injection. It was built to be small enough to read in full, and every claim it makes is measured.
+A security gateway that sits between AI agents and the servers that give them tools (MCP servers). It checks API keys before anything else happens, allows each caller only the tools its policy names, keeps a tamper-evident record of every call, and screens what the tools return for prompt injection. It was built to be small enough to read in full (about 2,700 lines of Python), and every claim it makes is measured.
 
 - **Evidence:**
   - Through the gateway, a scripted agent that obeys any instruction it reads had 12 of 12 planted attacks take effect with screening off, and 5 of 12 with it on. Which attacks would be stopped was predicted and committed before the run, and the result matched exactly.
@@ -43,7 +43,7 @@ A security gateway that sits between AI agents and the servers that give them to
 - **Limitations, stated openly:**
   - Screening is best effort: it catches about half of unseen attacks, not all.
   - Measured through the running gateway on a laptop processor, it wrongly blocked 2.5% of normal outputs, mostly large ones that took too long to scan.
-  - Tests with real AI models are still to come.
+  - It has carried real AI traffic: Yosan’s 200 test questions to gpt-5-mini went through it with screening on. Running the planted-attack test with a real model is still to come.
 
 ## What it protects against
 
@@ -52,7 +52,7 @@ An AI agent reads whatever its tools return: a database row, a file. If that tex
 The gateway adds the checks a server usually lacks:
 - **Who may connect:** a key, checked before anything else.
 - **What each caller may do:** tools not on its list are hidden, and calls to them are refused before reaching the server.
-- **A record that shows tampering:** each line of the log carries a fingerprint of the one before, so an edited or deleted line is detected.
+- **A record that shows tampering:** each line of the log carries a fingerprint of the one before, so an edited or deleted line is detected, except at the very end of the log.
 - **A best-effort screen on tool outputs:** pattern rules, then a small AI classifier running on the gateway's own machine. A suspicious output is withheld from the agent. Measured on held-out attacks, it catches about half.
 - **Tool descriptions screened too:** a tool whose description reads like an injection is hidden from the agent, and calls to it are refused. All 18 tools of the two real servers it protects passed.
 - **A limit per key:** an optional cap on calls per minute or per day, so one key can't flood the gateway.
