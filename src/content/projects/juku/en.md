@@ -1,5 +1,6 @@
 ---
 title: "Juku: an agent crew that coaches learners of Japanese"
+pitch: "A Japanese-learning app for Indonesian adults, where an AI tutor chats with the learner and other AI agents write their weekly reports."
 summary: A learning platform for Indonesian adults preparing for the JLPT, run by a small crew of AI agents behind this portfolio’s MCP security gateway.
 category: portfolio
 order: 6

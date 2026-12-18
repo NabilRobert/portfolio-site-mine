@@ -1,5 +1,6 @@
 ---
 title: "juku-arcade: a Japanese learning card game with score combos"
+pitch: "A card game for learning to read Japanese words."
 summary: An original arcade card game with score combos, in the same genre as Balatro, for learning the readings of Japanese words. In progress, and playable in the browser on laptops, tablets and phones held upright.
 category: other
 order: 10

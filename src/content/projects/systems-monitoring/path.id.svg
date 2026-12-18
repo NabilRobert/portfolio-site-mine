@@ -45,8 +45,8 @@
 <text x="344" y="461" font-size="13.5" font-weight="400" fill="#1a222c">Sertifikat, disk mulai penuh,</text>
 <text x="344" y="481" font-size="13.5" font-weight="400" fill="#1a222c">aplikasi tertinggal dari main</text>
 <rect x="24" y="524" width="3" height="40" fill="#ebd4c1"/>
-<text x="38" y="540" font-size="14" fill="#ebd4c1">Setiap peringatan punya panduan penanganan dan uji aturan; keamanan dan “app mati”</text>
-<text x="38" y="560" font-size="14" fill="#ebd4c1">juga diuji sampai. Berjalan di server sejak November 2026.</text>
+<text x="38" y="540" font-size="14" fill="#ebd4c1">Setiap peringatan punya panduan penanganan, uji aturan, dan uji bahwa ia sampai</text>
+<text x="38" y="560" font-size="14" fill="#ebd4c1">(sebagian dengan nilai pengganti). Berjalan di server sejak November 2026.</text>
 <text x="24" y="614" font-size="13" fill="#f9b288">Sumber: systems-monitoring, README, ADR-001 dan ADR-002 (main).</text>
 </g>
 </svg>

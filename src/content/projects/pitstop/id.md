@@ -1,8 +1,9 @@
 ---
 title: "Pitstop: pipeline agen yang telah beroperasi, beserta buktinya"
+pitch: "Tim penulis AI dan peninjau AI yang menulis laporan iklan harian dengan sendirinya."
 summary: Pipeline agen yang berjalan tanpa pengawasan selama sebelas minggu, didokumentasikan dari catatan operasionalnya sendiri.
 category: portfolio
-order: 3
+order: 2
 featured: true
 status: live
 stack: TypeScript · Node · Vue · Postgres

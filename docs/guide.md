@@ -12,8 +12,8 @@ single-page app: the browser downloads the site once, and moving between
 pages happens without a full reload. It comes in three languages: English at
 `/`, Japanese under `/ja` and Indonesian under `/id`.
 
-Every project is a folder of files, not code. The home page shows a cover
-for each project; a project's page has its write-up and a guided tour of its
+Every project is a folder of files, not code. The home page starts with who
+the author is and how to reach him, then shows a cover for each project; a project's page has its write-up and a guided tour of its
 screenshots and charts. Nothing is fetched from a server or a database: the
 build turns the content into files that a static web host can serve.
 
@@ -81,7 +81,8 @@ flowchart TD
 5. **The content becomes projects.** `src/content/index.ts: load` turns each
    file's front matter into a `Project` (`toProject`, with the cover found by
    `coverFor`), grouped by language and sorted by `order`. Pages read them
-   through `getProjects`, `getProject` and `getProjectsByCategory`.
+   through `getProjects`, `getProject`, `getProjectsByCategory` and
+   `getProjectsByStage`.
 6. **The app starts.** `src/main.ts` creates the Vue app with the router
    (`src/router/index.ts: createAppRouter`) and the head manager (@unhead/vue).
    `src/App.vue` is the frame every page shares: the header, the footer, and
@@ -112,11 +113,17 @@ flowchart TD
     the cover (`CoverImage`), the facts and links (`TextLink`), the write-up,
     and one `TourStop` per screenshot or chart.
 
-The home page works the same way, with less: `src/views/HomeView.vue` asks
-`getProjectsByCategory` for the projects, `ProjectGrid` shows a `ProjectCard`
-for each, and `AboutSection` adds the about paragraph and how the projects
-relate. No details are downloaded for it. `src/views/ProjectsView.vue` shows
-the same grids under a heading, without the about section.
+The home page works the same way, with less. `src/views/HomeView.vue` shows
+`AboutSection` first (who the author is, four results he can show, where he
+is, what he is looking for, and his email and CV), then `ApproachSection` (how
+he thinks about AI, and the parts of an AI system with the project that builds
+each one), then asks `getProjectsByStage` for the projects:
+"Start here" (the first finished projects by `order`), the other finished
+ones, then those in progress or planned. `ProjectGrid` shows a `ProjectCard`
+for each. No details are downloaded for it. `src/views/ProjectsView.vue`
+groups every project by category instead (`getProjectsByCategory`), without
+the about section. The header (`SiteHeader`) shows the email address and the
+CV on every page.
 
 An address that matches no route shows `src/views/NotFoundView.vue`. It is
 always in English, even under `/ja`, because the route that catches these
@@ -143,8 +150,8 @@ built here.
 - **Bundle:** the JavaScript files the build produces. Whatever is imported
   with `eager: true` goes in the main file, which every visitor downloads.
 - **Front matter:** the settings at the top of a Markdown file, between two
-  `---` lines, written in YAML. For a project: its title, summary, category,
-  order, status, links and tour.
+  `---` lines, written in YAML. For a project: its title, pitch, summary,
+  category, order, status, links and tour.
 - **Schema:** the rules front matter must follow, written with Zod in
   `src/content/schema.ts`. The TypeScript types in `src/content/types.ts` are
   built from it, so the rules and the types can't drift apart.
@@ -168,9 +175,15 @@ built here.
 - **Draft and published:** a project with `draft: true` in its front matter
   appears in `npm run dev`, tagged "Draft, not published", and is left out of
   production builds. Removing the line from all three files publishes it.
-- **Category:** the group a project sits in on the home page: `portfolio`,
-  `opensource` or `other` (`categories` in `src/content/constants.ts`). Empty
-  groups aren't shown.
+- **Pitch:** one sentence in plain words, for a reader who isn't an
+  engineer. The card shows it before the summary, which can be technical.
+- **Category:** the group a project sits in on the All projects page:
+  `portfolio`, `opensource` or `other` (`categories` in
+  `src/content/constants.ts`). Empty groups aren't shown.
+- **Stage:** the group a project sits in on the home page, worked out from
+  its status (`stages`, `finishedStatuses` and `START_HERE_COUNT` in
+  `src/content/constants.ts`). Live, CI and archived projects are finished;
+  the first three of them by `order` are "Start here".
 - **Featured:** `featured: true` adds a tag to a project's card. A test allows
   at most one.
 - **Status:** the label on a project page, such as "Live", "CI" or "In review".
@@ -224,9 +237,15 @@ See the table in the [README](../README.md). In short: content in
   `cover.source.txt`; without a cover, the card shows the project's initial.
   Start with `draft: true` and look at it in `npm run dev`. `npm run check`
   tells you about anything missing or different between the languages.
-- **Change "how the projects relate":** `flow.steps` in all three locale
-  files, one line per project slug. `flow.heading` says how many projects
-  there are, so update the number too.
+- **Change which projects come first:** their `order` in all three Markdown
+  files. The first three finished ones are "Start here"; to show more or
+  fewer, change `START_HERE_COUNT`.
+- **Change the about text, location or what the author is looking for:**
+  `about` in all three locale files. `about.proof` and `approach.parts` are
+  keyed by project slug and link to that project (`withProjects` in
+  `src/content/index.ts` skips a slug with no published project); keep each
+  line true to that project's page. The email and CV links come from
+  `src/content/profile.ts`.
 - **Translate a project:** edit its `ja.md` and `id.md`. The links, settings
   and images must match `en.md` (a test checks); only the words differ.
 - **Change interface text:** `src/content/locales/en.ts`, `ja.ts` and `id.ts`.

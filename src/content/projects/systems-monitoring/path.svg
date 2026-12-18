@@ -45,8 +45,8 @@
 <text x="344" y="461" font-size="13.5" font-weight="400" fill="#1a222c">Certificates, a filling disk,</text>
 <text x="344" y="481" font-size="13.5" font-weight="400" fill="#1a222c">a live app behind GitHub main</text>
 <rect x="24" y="524" width="3" height="40" fill="#ebd4c1"/>
-<text x="38" y="540" font-size="14" fill="#ebd4c1">Every alert has a runbook and a test of its rule; security and “app down”</text>
-<text x="38" y="560" font-size="14" fill="#ebd4c1">also have a test that they arrive. On the server since November 2026.</text>
+<text x="38" y="540" font-size="14" fill="#ebd4c1">Every alert has a runbook, a test of its rule and a test that it arrives</text>
+<text x="38" y="560" font-size="14" fill="#ebd4c1">(some fed stand-in values). On the server since November 2026.</text>
 <text x="24" y="614" font-size="13" fill="#f9b288">Source: systems-monitoring, README, ADR-001 and ADR-002 (main).</text>
 </g>
 </svg>

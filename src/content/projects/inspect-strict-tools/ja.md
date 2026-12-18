@@ -1,5 +1,6 @@
 ---
 title: "Inspect AI：strictモードのツールスキーマ問題を上流に報告"
+pitch: "広く使われているAI評価用のオープンソースツールで見つけた不具合を、開発元に報告しました。"
 summary: 本ポートフォリオの評価ハーネスが見つけた不具合を、自作のサーバーで修正し、オープンソースのInspect AIに報告したものです。
 category: opensource
 order: 7

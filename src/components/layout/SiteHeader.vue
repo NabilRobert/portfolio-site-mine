@@ -6,8 +6,9 @@ import LanguageSwitch from '@/components/ui/LanguageSwitch.vue'
 import { useLocale } from '@/composables/useLocale'
 
 // The masthead: page links on the left, the wordmark in the centre and the
-// language switch on the right, like a magazine cover. On a phone the three
-// stack, centred. On the home page the wordmark is the page's h1; elsewhere
+// contact and language switch on the right, like a magazine cover. Contact is
+// here, on every page and on phones too, so no one has to scroll to the footer
+// to reach the author. On a phone the three stack, centred. On the home page the wordmark is the page's h1; elsewhere
 // each page has its own. Links get padding offset by an equal negative
 // margin: a tap area of about 40 px on a phone, with nothing on screen moving.
 const route = useRoute()
@@ -65,8 +66,20 @@ const links = computed(() => [
     </nav>
 
     <div
-      class="flex items-center gap-x-7 justify-self-center text-sm whitespace-nowrap sm:justify-self-end lg:col-start-3 lg:row-start-1"
+      class="flex flex-wrap items-center justify-center gap-x-7 gap-y-3 justify-self-center text-sm whitespace-nowrap sm:justify-end sm:justify-self-end lg:col-start-3 lg:row-start-1"
     >
+      <a
+        v-if="profile.email"
+        :href="`mailto:${profile.email}`"
+        class="-mx-2 -my-2.5 px-2 py-2.5 text-cream underline-offset-[0.4em] transition-colors hover:text-yellow hover:underline"
+        >{{ profile.email }}</a
+      >
+      <a
+        v-if="profile.cv"
+        :href="profile.cv"
+        class="-mx-2 -my-2.5 px-2 py-2.5 text-yellow underline-offset-[0.4em] transition-colors hover:text-cream hover:underline"
+        >{{ t.contact.links.cv }}</a
+      >
       <a
         :href="profile.github"
         class="hidden text-cream underline-offset-[0.4em] transition-colors hover:text-yellow hover:underline sm:inline"

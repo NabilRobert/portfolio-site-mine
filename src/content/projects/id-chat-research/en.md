@@ -1,5 +1,6 @@
 ---
 title: "id-chat-research: tools for evaluating AI chat agents on Indonesian sales chats"
+pitch: "Tools for judging AI sales chat agents in Indonesian, starting with one that removes personal details from chats."
 summary: Open research tools for evaluating customer-facing AI chat agents on Indonesian sales conversations. The first, an anonymiser measured by what it misses, is built and tested on synthetic chats; a relationship rubric comes next.
 category: opensource
 order: 14

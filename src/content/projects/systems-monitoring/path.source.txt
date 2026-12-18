@@ -19,3 +19,9 @@ Updated on 17 December 2026 from NabilRobert/systems-monitoring, main at
 security alerts and "app down" have an end-to-end test that they arrive (6 of
 20 alerts); every alert has a runbook and a rule test. The footnote now says
 so.
+
+Updated on 17 December 2026 from NabilRobert/systems-monitoring, main at
+410d445 (PR #15): every one of the 20 alerts now has an end-to-end test (32 in
+all). Disk, memory, certificate and long-outage alerts are fed stand-in values
+(e2e/stand_ins.py), as docs/testing.md explains, so the footnote says "some
+fed stand-in values".

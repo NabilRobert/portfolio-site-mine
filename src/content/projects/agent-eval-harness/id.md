@@ -1,14 +1,19 @@
 ---
 title: "agent-eval-harness: apakah agen masih berfungsi?"
+pitch: "Menilai asisten AI pada serangkaian tugas tetap, dan menghentikan perubahan yang membuatnya lebih buruk."
 summary: Mengukur kinerja agen dan menggagalkan CI apabila suatu perubahan menurunkannya.
 category: portfolio
-order: 2
+order: 4
 status: ci
 stack: Python · Inspect AI · statistik
 links:
   - { label: Repositori, href: "https://github.com/NabilRobert/agent-eval-harness", primary: true }
   - { label: Hasil, href: "https://github.com/NabilRobert/agent-eval-harness/blob/main/RESULTS.md" }
 screenshots:
+  - src: loop.svg
+    alt: "Diagram lingkaran evaluasi dalam tujuh langkah: tulis tugasnya (40 soal basis data, 17 tugas berkas); jalankan agen, setiap tugas lima kali; nilai setiap jawaban secara otomatis dan ketat; ubah satu hal (satu baris prompt, sebuah alat, modelnya, batas pesan); bandingkan dengan baseline, dengan interval 95%; gerbang regresi menggagalkan build bila seluruh interval di bawah nol atau tugas yang selalu lolos kini selalu gagal; terbitkan yang tertangkap dan yang terlewat. Panah putus-putus kembali dari langkah terakhir ke perubahan berikutnya."
+    caption: "Lingkaran evaluasi"
+    description: "Cara harness ini dipakai. Tugasnya tetap, sehingga skor sebelum dan sesudah perubahan bisa dibandingkan. Setiap tugas dijalankan lima kali, karena agen tidak selalu menjawab sama, dan gerbang memperhitungkan variasi itu sebelum menyebut sebuah perubahan sebagai penurunan. Hasilnya lalu diterbitkan utuh: grafik berikutnya menunjukkan delapan perbandingan gerbang, termasuk tiga penurunan kecil yang terlewat."
   - src: gate-chart.svg
     alt: "Grafik delapan perbandingan pada gerbang regresi. Pada suite basis data, menjalankan agen yang sama dua kali mengubah tingkat kelulusan ketat sebesar +0,5 poin; penghapusan alat skema (−3,0), peralihan ke model yang lebih kecil (−4,5), dan penghapusan satu baris dari prompt (−2,5) diharapkan ditandai, tetapi tidak ada yang ditandai. Pada suite sistem berkas, pengulangan eksekusi tidak mengubah apa pun (±0,0), dan tiga perubahan ditandai sebagai regresi: penghapusan alat penemuan (−61,2), pemangkasan batas pesan dari 20 menjadi 12 (−20,0), dan peralihan ke model yang lebih kecil (−20,0)."
     caption: "Gerbang regresi"

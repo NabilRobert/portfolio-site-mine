@@ -1,5 +1,6 @@
 ---
 title: "MCP-backbone: a database server that an AI cannot misuse"
+pitch: "Lets an AI answer questions from a database, with no way to change the data."
 summary: An MCP server that allows an AI model to query Postgres safely.
 category: portfolio
 order: 1

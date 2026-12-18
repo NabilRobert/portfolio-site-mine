@@ -1,5 +1,6 @@
 ---
 title: "Juku: tim agen yang membimbing pelajar bahasa Jepang"
+pitch: "Aplikasi belajar bahasa Jepang untuk orang dewasa Indonesia: tutor AI mengobrol dengan pelajar, dan agen AI lain menulis laporan mingguannya."
 summary: Platform belajar untuk orang dewasa Indonesia yang mempersiapkan JLPT, dijalankan oleh tim kecil agen AI di balik gateway keamanan MCP milik portofolio ini.
 category: portfolio
 order: 6

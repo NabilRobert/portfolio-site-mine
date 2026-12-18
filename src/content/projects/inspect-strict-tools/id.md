@@ -1,5 +1,6 @@
 ---
 title: "Inspect AI: skema alat mode strict, dilaporkan ke hulu"
+pitch: "Bug yang saya temukan di alat sumber terbuka yang banyak dipakai untuk menguji AI, lalu saya laporkan kepada pembuatnya."
 summary: Bug yang ditemukan oleh harness evaluasi dalam portofolio ini, diperbaiki di servernya sendiri, lalu dilaporkan ke kerangka kerja sumber terbuka Inspect AI.
 category: opensource
 order: 7

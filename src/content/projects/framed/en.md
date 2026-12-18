@@ -1,5 +1,6 @@
 ---
 title: "Framed: portfolio pages anyone can make, with no code"
+pitch: "Lets anyone make a portfolio web page by arranging blocks, with no code."
 summary: A portfolio platform. Anyone can claim an address like framed.my.id/your-name and build a page from blocks, editing it in place in the browser, with no code.
 category: other
 order: 9

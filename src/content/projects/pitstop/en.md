@@ -1,8 +1,9 @@
 ---
 title: "Pitstop: an agent pipeline in operation, with the evidence"
+pitch: "A team of AI writers and an AI reviewer that wrote daily advertising reports on its own."
 summary: An agent pipeline that ran unattended for eleven weeks, documented from its own records.
 category: portfolio
-order: 3
+order: 2
 featured: true
 status: live
 stack: TypeScript · Node · Vue · Postgres

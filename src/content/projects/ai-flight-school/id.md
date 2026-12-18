@@ -1,5 +1,6 @@
 ---
 title: "AI Flight School: gerbang rilis untuk agen layanan pelanggan"
+pitch: "Tempat latihan di mana pelanggan simulasi menguji agen dukungan AI, dan kode memeriksa apakah agen itu mematuhi aturan."
 summary: Pelanggan simulasi bercakap dengan agen layanan pelanggan yang memanggil tool. Tool-tool itu tiruan yang dipegang oleh gerbang, dan setiap panggilan diperiksa oleh kode, bukan model, terhadap aturan tertulis. Masih dikembangkan.
 category: portfolio
 order: 12

@@ -31,6 +31,8 @@ const screenshot = z.strictObject({
 
 export const projectFrontMatter = z.strictObject({
   title: z.string().min(1),
+  /** One sentence in plain words, shown on the card before the summary. */
+  pitch: z.string().min(1),
   summary: z.string().min(1),
   category: z.enum(categories),
   order: z.number().int(),

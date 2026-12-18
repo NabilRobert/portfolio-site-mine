@@ -1,5 +1,6 @@
 ---
 title: "agent-observability: one trace across every agent project"
+pitch: "Shows every step one AI request took, how long each took and what it cost."
 summary: Follows a single AI agent request through every system it touches, with the time and cost of each step, in one small self-hosted viewer.
 category: portfolio
 order: 5
