@@ -30,6 +30,7 @@ const contacts = computed(() =>
         {{ t.about.lead }}
       </p>
       <p class="mt-5 max-w-[62ch] text-lg leading-relaxed text-skin">{{ t.about.experience }}</p>
+      <p class="mt-4 max-w-[62ch] text-lg leading-relaxed text-cream">{{ t.about.why }}</p>
 
       <h3 class="eyebrow mt-10 text-skin">{{ t.about.proofHeading }}</h3>
       <ul class="mt-4 grid gap-6 sm:grid-cols-2">
