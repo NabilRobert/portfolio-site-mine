@@ -23,7 +23,7 @@ export default {
     role: 'AI Fullstack Engineer',
     lead: 'Saya Nabil, seorang AI fullstack engineer. Saya membangun sistem AI yang bisa dipercaya, dan saya menunjukkan bukti bahwa sistem itu bekerja, termasuk di bagian yang belum berhasil.',
     experience:
-      'Saya belajar ilmu ekonomi dan memulai karier di analisis data, lalu beralih ke pengembangan frontend dan full-stack, kemudian ke agen AI. Sejak Agustus 2025, saya memegang produk dan rekayasa untuk integrasi AI di sebuah startup perangkat lunak AI.',
+      'Saya belajar ilmu ekonomi dan memulai karier di analisis data, lalu beralih ke pengembangan frontend dan full-stack. Saya mulai belajar AI pada Agustus 2025, di hari pertama saya bekerja sebagai frontend developer di sebuah perusahaan teknologi, dan sejak Januari 2026 saya memegang produk dan rekayasa untuk integrasi AI di sebuah startup perangkat lunak AI.',
     why: 'Saya suka membangun sesuatu, dan karena itulah saya menjadi AI engineer: saya senang membuat sesuatu bekerja, lalu menunjukkan bahwa ia memang bekerja.',
     facts: {
       skills: {

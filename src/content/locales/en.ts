@@ -20,7 +20,7 @@ export default {
     role: 'AI Fullstack Engineer',
     lead: 'I am Nabil, an AI fullstack engineer. I build AI systems that can be trusted, and I show the evidence that they work, including where they don’t.',
     experience:
-      'I studied economics and started in data analysis, moved to frontend and full-stack development, and then to AI agents. Since August 2025 I have owned product and engineering for AI integrations at an AI software startup.',
+      'I studied economics and started in data analysis, then moved to frontend and full-stack development. I began learning AI in August 2025, on my first day as a frontend developer at a tech company, and since January 2026 I have owned product and engineering for AI integrations at an AI software startup.',
     why: 'I love to build things, and that is why I became an AI engineer: I like to make something work, then show that it does.',
     facts: {
       skills: {
