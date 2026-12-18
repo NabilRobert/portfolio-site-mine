@@ -49,6 +49,8 @@ export default {
       strong: 'AI is strong at reading messy text, drafting, and choosing what to look up.',
       weak: 'It is weak at exact numbers, at knowing when it is wrong, and at resisting instructions hidden in what it reads.',
       rule: 'So I let AI propose and let code decide: code checks the query, reads the amount, screens the input and checks the answer against its sources.',
+      codeFirst:
+        'And I know where AI is not needed at all. In Yosan, rules read the amount, a question in another language is refused before any model runs, a repeated question on unchanged data is answered from a cache, and four fixed graders check every answer, so the model runs only where code cannot do the job.',
       measure: 'Then I measure it, and I publish where it falls short as well as where it works.',
     },
     workflow: {

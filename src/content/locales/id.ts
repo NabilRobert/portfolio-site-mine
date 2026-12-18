@@ -58,6 +58,8 @@ export default {
       strong: 'AI kuat dalam membaca teks yang berantakan, membuat draf, dan memilih apa yang perlu dicari.',
       weak: 'AI lemah dalam angka yang tepat, dalam menyadari kapan ia salah, dan dalam menolak instruksi yang tersembunyi di teks yang dibacanya.',
       rule: 'Jadi saya membiarkan AI mengusulkan dan kode yang memutuskan: kode memeriksa kueri, membaca nominal, menyaring masukan, dan mencocokkan jawaban dengan sumbernya.',
+      codeFirst:
+        'Saya juga tahu di mana AI sama sekali tidak diperlukan. Di Yosan, aturanlah yang membaca nominal, pertanyaan dalam bahasa lain ditolak sebelum model berjalan, pertanyaan yang sama dengan data yang tidak berubah dijawab dari cache, dan empat penilai tetap memeriksa setiap jawaban, sehingga model hanya berjalan di bagian yang tidak bisa dikerjakan kode.',
       measure: 'Lalu saya mengukurnya, dan saya menerbitkan bagian yang belum berhasil, bukan hanya yang berhasil.',
     },
     workflow: {
