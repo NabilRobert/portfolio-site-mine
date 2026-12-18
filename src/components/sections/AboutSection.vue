@@ -11,7 +11,7 @@ import { useLocale } from '@/composables/useLocale'
 // from content/profile.ts; empty ones are left out.
 const { lang, t, localePath } = useLocale()
 const proof = computed(() => withProjects(lang.value, t.value.about.proof))
-const facts = computed(() => Object.values(t.value.about.facts))
+const facts = computed(() => Object.entries(t.value.about.facts).map(([key, fact]) => ({ key, ...fact })))
 const contacts = computed(() =>
   [
     { key: 'email', href: profile.email && `mailto:${profile.email}`, label: profile.email, isPrimary: true },
@@ -44,11 +44,15 @@ const contacts = computed(() =>
         </li>
       </ul>
 
-      <dl class="mt-8 grid max-w-[62ch] gap-y-3 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-x-6">
-        <template v-for="f in facts" :key="f.label">
-          <dt class="eyebrow pt-1 text-skin">{{ f.label }}</dt>
-          <dd class="text-lg leading-relaxed text-yellow">{{ f.text }}</dd>
-        </template>
+      <!-- Side by side, so the facts fill the row instead of running down one
+           narrow column. The skills list is the longest: it has a row of its
+           own above the three short facts, and on a wide screen shares one
+           row with them, taking two of the five columns. -->
+      <dl class="mt-10 grid gap-x-8 gap-y-6 sm:grid-cols-3 xl:grid-cols-5">
+        <div v-for="f in facts" :key="f.key" :class="f.key === 'skills' && 'sm:col-span-3 xl:col-span-2'">
+          <dt class="eyebrow text-skin">{{ f.label }}</dt>
+          <dd class="mt-2 leading-relaxed text-yellow">{{ f.text }}</dd>
+        </div>
       </dl>
 
       <ul class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">

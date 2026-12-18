@@ -20,26 +20,37 @@ const workflowExamples = computed(() => withProjects(lang.value, t.value.approac
 <template>
   <section aria-labelledby="approach-heading" class="grid gap-x-12 gap-y-6 md:grid-cols-12">
     <SectionLabel id="approach-heading" class="md:col-span-3">{{ t.approach.heading }}</SectionLabel>
-    <div class="md:col-span-9 md:border-t md:border-rust md:pt-3">
-      <p class="display text-2xl text-yellow sm:text-3xl">{{ t.approach.motto }}</p>
-      <ul class="mt-6 grid max-w-[62ch] gap-3 text-lg leading-relaxed text-cream">
+    <!-- How he thinks and how he designs the experience sit side by side on a
+         wide screen, so neither leaves a tall empty column beside it. -->
+    <div class="grid gap-x-12 gap-y-8 md:col-span-9 md:border-t md:border-rust md:pt-3 lg:grid-cols-2">
+      <p class="display text-2xl text-yellow sm:text-3xl lg:col-span-2">{{ t.approach.motto }}</p>
+      <ul class="grid content-start gap-3 text-lg leading-relaxed text-cream">
         <li v-for="line in lines" :key="line">{{ line }}</li>
       </ul>
+      <div>
+        <p class="text-lg leading-relaxed text-cream">{{ t.approach.workflow.line }}</p>
+        <ul class="mt-4 grid gap-3">
+          <li v-for="e in workflowExamples" :key="e.project.slug">
+            <RouterLink
+              :to="localePath(`/projects/${e.project.slug}`)"
+              class="group block border-l-2 border-yellow pl-4"
+            >
+              <span class="eyebrow block text-skin decoration-yellow underline-offset-[0.25em] group-hover:underline">{{
+                shortTitle(e.project.title)
+              }}</span>
+              <span class="mt-1 block leading-relaxed text-skin">{{ e.value }}</span>
+            </RouterLink>
+          </li>
+        </ul>
+      </div>
+    </div>
 
-      <p class="mt-8 max-w-[62ch] text-lg leading-relaxed text-cream">{{ t.approach.workflow.line }}</p>
-      <ul class="mt-4 grid max-w-[62ch] gap-3">
-        <li v-for="e in workflowExamples" :key="e.project.slug">
-          <RouterLink :to="localePath(`/projects/${e.project.slug}`)" class="group block border-l-2 border-yellow pl-4">
-            <span class="eyebrow block text-skin decoration-yellow underline-offset-[0.25em] group-hover:underline">{{
-              shortTitle(e.project.title)
-            }}</span>
-            <span class="mt-1 block leading-relaxed text-skin">{{ e.value }}</span>
-          </RouterLink>
-        </li>
-      </ul>
-
-      <h3 class="mt-14 max-w-[52ch] text-lg leading-snug font-semibold text-cream">{{ t.approach.partsHeading }}</h3>
-      <ol class="mt-6 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+    <!-- The parts use the full width, with the heading as the first cell, so
+         seven parts and the heading fill two rows of four. role="list" keeps
+         the list a list for screen readers, which drop it under display: contents. -->
+    <div class="mt-10 grid gap-x-8 gap-y-8 sm:grid-cols-2 md:col-span-12 xl:grid-cols-4">
+      <h3 class="text-lg leading-snug font-semibold text-cream">{{ t.approach.partsHeading }}</h3>
+      <ol role="list" class="contents">
         <li v-for="(p, i) in parts" :key="p.project.slug">
           <RouterLink :to="localePath(`/projects/${p.project.slug}`)" class="group block border-l-2 border-red pl-4">
             <span class="eyebrow block text-skin tabular-nums">{{ String(i + 1).padStart(2, '0') }}</span>
