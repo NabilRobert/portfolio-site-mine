@@ -114,7 +114,7 @@ flowchart TD
     and one `TourStop` per screenshot or chart.
 
 The home page works the same way, with less. `src/views/HomeView.vue` shows
-`AboutSection` first (who the author is, three results he can show, where he
+`AboutSection` first (who the author is, four results he can show, where he
 is, what he is looking for, and his email and CV), then `ApproachSection` (how
 he thinks about AI, and the parts of an AI system with the project that builds
 each one), then asks `getProjectsByStage` for the projects:

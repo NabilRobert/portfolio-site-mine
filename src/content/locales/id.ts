@@ -46,6 +46,8 @@ export default {
       'mcp-security-gateway':
         'Dengan penyaringan gateway saya aktif, serangan tertanam pada agen uji yang menuruti apa pun yang dibacanya turun dari 12 dari 12 yang berhasil menjadi 5 dari 12.',
       pitstop: 'Alur kerja agen yang berjalan tanpa diawasi selama sekitar sebelas minggu, dengan data iklan sintetis.',
+      yosan:
+        'Pada asisten keuangan yang masih saya bangun, uji offline 32 pertanyaan yang masing-masing ditanyakan tiga kali menjawab benar 81 dari 81 jawaban yang bisa diperiksa, dan ke-96 jawaban hanya mengutip catatan dari alat. Data sintetis.',
     },
   },
   approach: {

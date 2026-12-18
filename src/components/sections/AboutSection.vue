@@ -4,10 +4,11 @@ import { profile, shortTitle, withProjects } from '@/content'
 import SectionLabel from '@/components/ui/SectionLabel.vue'
 import { useLocale } from '@/composables/useLocale'
 
-// Who the author is, at the top of the home page: what he does, three results
-// he can show, where he is, what he is looking for and how to reach him. A
-// recruiter needs this first and won't scroll for it, so it comes before the
-// projects. Contact details come from content/profile.ts; empty ones are left out.
+// Who the author is, at the top of the home page: what he does, four results
+// he can show (two by two, so each keeps a readable width), where he is, what
+// he is looking for and how to reach him. A recruiter needs this first and
+// won't scroll for it, so it comes before the projects. Contact details come
+// from content/profile.ts; empty ones are left out.
 const { lang, t, localePath } = useLocale()
 const proof = computed(() => withProjects(lang.value, t.value.about.proof))
 const facts = computed(() => Object.values(t.value.about.facts))
@@ -31,7 +32,7 @@ const contacts = computed(() =>
       <p class="mt-5 max-w-[62ch] text-lg leading-relaxed text-skin">{{ t.about.experience }}</p>
 
       <h3 class="eyebrow mt-10 text-skin">{{ t.about.proofHeading }}</h3>
-      <ul class="mt-4 grid gap-6 sm:grid-cols-3">
+      <ul class="mt-4 grid gap-6 sm:grid-cols-2">
         <li v-for="p in proof" :key="p.project.slug">
           <RouterLink :to="localePath(`/projects/${p.project.slug}`)" class="group block border-l-2 border-yellow pl-4">
             <span class="block leading-relaxed text-cream">{{ p.value }}</span>

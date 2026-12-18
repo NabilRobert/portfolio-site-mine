@@ -37,6 +37,8 @@ export default {
       'mcp-security-gateway':
         'With my gateway’s screening on, planted attacks on a test agent that obeys anything it reads fell from 12 of 12 taking effect to 5 of 12.',
       pitstop: 'An agent pipeline that ran unattended for about eleven weeks, on synthetic advertising data.',
+      yosan:
+        'In a money assistant I am still building, an offline test of 32 questions asked three times each got 81 of 81 checkable answers right, and all 96 cited only entries the tools returned. Synthetic data.',
     },
   },
   approach: {
