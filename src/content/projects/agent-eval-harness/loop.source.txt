@@ -1,0 +1,9 @@
+loop.svg (English), loop.ja.svg (Japanese) and loop.id.svg (Indonesian): a
+diagram drawn for this site of how agent-eval-harness is used, step by step.
+
+Drawn on 18 December 2026 from NabilRobert/agent-eval-harness, main: README.md
+(suites, five attempts per task, strict grading, the regression gate's rule)
+and RESULTS.md (the eight comparisons, and the declines the gate missed,
+published as unsuccessful proofs). Every label repeats what this site's
+agent-eval-harness page already says. Same style as
+systems-monitoring/path.svg: the site's colours, hand-written SVG.

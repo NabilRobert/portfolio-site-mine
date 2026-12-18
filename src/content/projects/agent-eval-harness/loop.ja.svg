@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 784" width="640" height="784">
+<!-- Drawn from agent-eval-harness main (README, RESULTS.md); see the matching .source.txt. -->
+<rect width="640" height="784" fill="#1a222c"/>
+<g font-family="'Helvetica Neue', Helvetica, Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif">
+<text x="24" y="44" font-size="22" font-weight="700" fill="#ebd4c1">評価のループ</text>
+<text x="24" y="70" font-size="14.5" fill="#f9b288">変更のたびに、同じ課題で測り直します</text>
+<rect x="24" y="100" width="540" height="64" rx="8" fill="#ebd4c1"/>
+<text x="38" y="127" font-size="15.5" font-weight="700" fill="#1a222c">1. 課題を書く</text>
+<text x="38" y="147" font-size="13.5" fill="#1a222c">答えの決まった課題：データベースの質問40問、ファイルの課題17問</text>
+<line x1="294.0" y1="164" x2="294.0" y2="181" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M294.0 190 L289.7 182.1 L298.3 182.1 Z" fill="#ebd4c1"/>
+<rect x="24" y="190" width="540" height="64" rx="8" fill="#ebd4c1"/>
+<text x="38" y="217" font-size="15.5" font-weight="700" fill="#1a222c">2. エージェントを実行</text>
+<text x="38" y="237" font-size="13.5" fill="#1a222c">各課題を5回。毎回同じ答えを返すとは限らないため</text>
+<line x1="294.0" y1="254" x2="294.0" y2="271" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M294.0 280 L289.7 272.1 L298.3 272.1 Z" fill="#ebd4c1"/>
+<rect x="24" y="280" width="540" height="64" rx="8" fill="#ebd4c1"/>
+<text x="38" y="307" font-size="15.5" font-weight="700" fill="#1a222c">3. すべての回答を採点</text>
+<text x="38" y="327" font-size="13.5" fill="#1a222c">厳格な採点で自動的に。完全に正しい割合が合格率</text>
+<line x1="294.0" y1="344" x2="294.0" y2="361" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M294.0 370 L289.7 362.1 L298.3 362.1 Z" fill="#ebd4c1"/>
+<rect x="24" y="370" width="540" height="64" rx="8" fill="#ffea35"/>
+<text x="38" y="397" font-size="15.5" font-weight="700" fill="#1a222c">4. 1か所だけ変える</text>
+<text x="38" y="417" font-size="13.5" fill="#1a222c">プロンプトの1行、ツール、モデル、メッセージ上限など</text>
+<line x1="294.0" y1="434" x2="294.0" y2="451" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M294.0 460 L289.7 452.1 L298.3 452.1 Z" fill="#ebd4c1"/>
+<rect x="24" y="460" width="540" height="64" rx="8" fill="#f9b288"/>
+<text x="38" y="487" font-size="15.5" font-weight="700" fill="#1a222c">5. ベースラインと比べる</text>
+<text x="38" y="507" font-size="13.5" fill="#1a222c">変化をポイントで示し、偶然の幅を95%区間で示す</text>
+<line x1="294.0" y1="524" x2="294.0" y2="541" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M294.0 550 L289.7 542.1 L298.3 542.1 Z" fill="#ebd4c1"/>
+<rect x="25.5" y="551.5" width="537" height="81" rx="8" fill="none" stroke="#eb3230" stroke-width="3"/>
+<text x="38" y="577" font-size="15.5" font-weight="700" fill="#ebd4c1">6. 回帰ゲート</text>
+<text x="38" y="597" font-size="13.5" fill="#ebd4c1">区間全体が0を下回るか、毎回通っていた課題が</text>
+<text x="38" y="617" font-size="13.5" fill="#ebd4c1">毎回失敗するようになると、ビルドを失敗させる</text>
+<line x1="294.0" y1="634" x2="294.0" y2="651" stroke="#ebd4c1" stroke-width="2.5"/>
+<path d="M294.0 660 L289.7 652.1 L298.3 652.1 Z" fill="#ebd4c1"/>
+<rect x="24" y="660" width="540" height="64" rx="8" fill="#2a4a84"/>
+<text x="38" y="687" font-size="15.5" font-weight="700" fill="#ebd4c1">7. 両方を公開</text>
+<text x="38" y="707" font-size="13.5" fill="#ebd4c1">捉えたものと見逃したものを、失敗した検証として公開</text>
+<path d="M564 692.0 H596 V402.0 H573" fill="none" stroke="#ffea35" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M564 402.0 L571.9 397.7 L571.9 406.3 Z" fill="#ffea35"/>
+<text transform="translate(614 547.0) rotate(-90)" font-size="13" text-anchor="middle" fill="#ffea35">次の変更へ</text>
+<text x="24" y="760" font-size="13" fill="#f9b288">出典：agent-eval-harnessのREADMEとRESULTS.md（main）</text>
+</g>
+</svg>

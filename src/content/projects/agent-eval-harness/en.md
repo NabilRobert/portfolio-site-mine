@@ -10,6 +10,10 @@ links:
   - { label: Repository, href: "https://github.com/NabilRobert/agent-eval-harness", primary: true }
   - { label: Results, href: "https://github.com/NabilRobert/agent-eval-harness/blob/main/RESULTS.md" }
 screenshots:
+  - src: loop.svg
+    alt: "Diagram of the evaluation loop in seven steps: write the tasks (40 database questions, 17 file tasks); run the agent, every task five times; grade every answer automatically under strict grading; change one thing (a line of the prompt, a tool, the model, the message cap); compare with the baseline, with a 95% interval; the regression gate fails the build if the whole interval lies below zero or a task that always passed now always fails; publish what the gate caught and what it missed. A dashed arrow leads from the last step back to the next change."
+    caption: "The evaluation loop"
+    description: "How the harness is meant to be used. The tasks stay fixed, so a score before a change and a score after it can be compared. Each task is run five times, because an agent does not always answer the same way, and the gate allows for that variation before it calls a change a decline. Then the results are published whole: the next chart shows the gate’s eight comparisons, including the three smaller declines it missed."
   - src: gate-chart.svg
     alt: "Chart of the regression gate’s eight comparisons. On the database suite, running the same agent twice changed the strict pass rate by +0.5 points; removing the schema tools (−3.0), switching to the smaller model (−4.5) and removing one line from the prompt (−2.5) were all expected to be flagged, but none was. On the filesystem suite, the repeat run changed nothing (±0.0), and three changes were flagged as regressions: removing the discovery tools (−61.2), cutting the message cap from 20 to 12 (−20.0) and switching to the smaller model (−20.0)."
     caption: "The regression gate"

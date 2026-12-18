@@ -25,6 +25,10 @@ export default {
     experience:
       'Saya belajar ilmu ekonomi dan memulai karier di analisis data, lalu beralih ke pengembangan frontend dan full-stack, kemudian ke agen AI. Sejak Januari 2026, saya memegang produk dan rekayasa untuk integrasi AI di sebuah startup perangkat lunak AI.',
     facts: {
+      skills: {
+        label: 'Yang saya kerjakan',
+        text: 'Server MCP · evaluasi agen (Inspect AI) · agen AI (PydanticAI) · retrieval (RAG) atas data sendiri, dengan SQL dan pencarian vektor (pgvector), di balik alat MCP · pertahanan terhadap prompt injection · tracing OpenTelemetry · Python dan FastAPI · Vue 3 dan TypeScript.',
+      },
       location: {
         label: 'Berdomisili di',
         text: 'Jakarta, Indonesia. Terbuka untuk kerja jarak jauh maupun pindah domisili.',
@@ -66,7 +70,7 @@ export default {
       },
       'agent-eval-harness': {
         part: 'Apakah masih bekerja',
-        line: 'Kualitas AI bisa turun setelah sebuah perubahan tanpa ada yang sadar. Harness menilainya pada tugas tetap dan menggagalkan build saat penurunannya lebih besar dari variasi biasa antar-jalannya.',
+        line: 'Kualitas AI bisa turun setelah sebuah perubahan tanpa ada yang sadar. Harness menilainya pada tugas tetap dan menggagalkan build saat penurunannya lebih besar dari variasi biasa antar-jalannya. Halamannya menggambarkan seluruh lingkarannya.',
       },
       'agent-observability': {
         part: 'Apa yang terjadi, dan berapa biayanya',
@@ -78,7 +82,7 @@ export default {
       },
       yosan: {
         part: 'Produk di atasnya',
-        line: 'Model bisa salah angka. Aturan, bukan model, yang membaca nominal, dan sebuah pemeriksaan memastikan setiap catatan yang dikutip berasal dari alat.',
+        line: 'Model bisa salah angka. Aturan, bukan model, yang membaca nominal. Jawabannya berasal dari retrieval atas data orang itu sendiri: SQL atas catatannya dan pencarian vektor atas halaman bantuan, di balik alat MCP, dan sebuah pemeriksaan memastikan setiap catatan yang dikutip berasal dari alat itu.',
       },
       'systems-monitoring': {
         part: 'Menjaganya tetap berjalan',

@@ -184,14 +184,16 @@ describe('screenshots', () => {
   })
 
   it('use a language’s own version of an image when there is one', async () => {
-    const src = async (lang: LocaleCode) => (await tour(lang, 'agent-eval-harness'))[0]?.src ?? ''
+    const src = async (lang: LocaleCode) =>
+      (await tour(lang, 'agent-eval-harness')).find((s) => s.src.includes('gate-chart'))?.src ?? ''
     expect(await src('ja')).toMatch(/gate-chart\.ja.*\.svg/)
     expect(await src('id')).toMatch(/gate-chart\.id.*\.svg/)
     expect(await src('en')).toMatch(/gate-chart(?!\.(ja|id))/)
   })
 
   it('pick up a phone-width version of a chart, in the right language', async () => {
-    const narrow = async (lang: LocaleCode) => (await tour(lang, 'agent-eval-harness'))[0]?.narrow ?? ''
+    const narrow = async (lang: LocaleCode) =>
+      (await tour(lang, 'agent-eval-harness')).find((s) => s.src.includes('gate-chart'))?.narrow ?? ''
     expect(await narrow('ja')).toMatch(/gate-chart-narrow\.ja.*\.svg/)
     expect(await narrow('en')).toMatch(/gate-chart-narrow(?!\.(ja|id))/)
   })

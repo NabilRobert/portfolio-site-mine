@@ -22,6 +22,10 @@ export default {
     experience:
       'I studied economics and started in data analysis, moved to frontend and full-stack development, and then to AI agents. Since January 2026 I have owned product and engineering for AI integrations at an AI software startup.',
     facts: {
+      skills: {
+        label: 'What I work with',
+        text: 'MCP servers · agent evaluation (Inspect AI) · AI agents (PydanticAI) · retrieval (RAG) over my own data, with SQL and vector search (pgvector), behind MCP tools · prompt-injection defence · OpenTelemetry tracing · Python and FastAPI · Vue 3 and TypeScript.',
+      },
       location: { label: 'Based in', text: 'Jakarta, Indonesia. Open to remote work and to relocating.' },
       languages: { label: 'Languages', text: 'Indonesian (native), English (IELTS 7.5) and Japanese (N4 level).' },
       seeking: { label: 'Looking for', text: 'AI engineering roles, full-time or contract, with one month’s notice.' },
@@ -56,7 +60,7 @@ export default {
       },
       'agent-eval-harness': {
         part: 'Does it still work',
-        line: 'An AI’s quality can slip after a change without anyone noticing. The harness scores it on fixed tasks and fails the build when the drop is bigger than ordinary variation between runs.',
+        line: 'An AI’s quality can slip after a change without anyone noticing. The harness scores it on fixed tasks and fails the build when the drop is bigger than ordinary variation between runs. Its page draws the whole loop.',
       },
       'agent-observability': {
         part: 'What happened, and what it cost',
@@ -68,7 +72,7 @@ export default {
       },
       yosan: {
         part: 'A product on top',
-        line: 'A model can get numbers wrong. Rules, not a model, read the amounts, and a check confirms that every cited entry came from the tools.',
+        line: 'A model can get numbers wrong. Rules, not a model, read the amounts. Answers come from retrieval over the person’s own data: SQL over their entries and vector search over the help pages, behind MCP tools, and a check confirms that every cited entry came from those tools.',
       },
       'systems-monitoring': {
         part: 'Keeping it running',
