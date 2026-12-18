@@ -1,14 +1,15 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { profile } from '@/content'
+import { profile, shortTitle, withProjects } from '@/content'
 import SectionLabel from '@/components/ui/SectionLabel.vue'
 import { useLocale } from '@/composables/useLocale'
 
-// Who the author is, at the top of the home page: what he does, where he is,
-// what he is looking for and how to reach him. A recruiter needs this first
-// and won't scroll for it, so it comes before the projects. Contact details
-// come from content/profile.ts; empty ones are left out.
-const { t } = useLocale()
+// Who the author is, at the top of the home page: what he does, three results
+// he can show, where he is, what he is looking for and how to reach him. A
+// recruiter needs this first and won't scroll for it, so it comes before the
+// projects. Contact details come from content/profile.ts; empty ones are left out.
+const { lang, t, localePath } = useLocale()
+const proof = computed(() => withProjects(lang.value, t.value.about.proof))
 const facts = computed(() => Object.values(t.value.about.facts))
 const contacts = computed(() =>
   [
@@ -28,6 +29,19 @@ const contacts = computed(() =>
         {{ t.about.lead }}
       </p>
       <p class="mt-5 max-w-[62ch] text-lg leading-relaxed text-skin">{{ t.about.experience }}</p>
+
+      <h3 class="eyebrow mt-10 text-skin">{{ t.about.proofHeading }}</h3>
+      <ul class="mt-4 grid gap-6 sm:grid-cols-3">
+        <li v-for="p in proof" :key="p.project.slug">
+          <RouterLink :to="localePath(`/projects/${p.project.slug}`)" class="group block border-l-2 border-yellow pl-4">
+            <span class="block leading-relaxed text-cream">{{ p.value }}</span>
+            <span
+              class="eyebrow mt-2 block text-skin decoration-yellow underline-offset-[0.25em] group-hover:underline"
+              >{{ shortTitle(p.project.title) }}</span
+            >
+          </RouterLink>
+        </li>
+      </ul>
 
       <dl class="mt-8 grid max-w-[62ch] gap-y-3 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-x-6">
         <template v-for="f in facts" :key="f.label">

@@ -114,8 +114,10 @@ flowchart TD
     and one `TourStop` per screenshot or chart.
 
 The home page works the same way, with less. `src/views/HomeView.vue` shows
-`AboutSection` first (who the author is, where, what he is looking for, and
-his email and CV), then asks `getProjectsByStage` for the projects:
+`AboutSection` first (who the author is, three results he can show, where he
+is, what he is looking for, and his email and CV), then `ApproachSection` (how
+he thinks about AI, and the parts of an AI system with the project that builds
+each one), then asks `getProjectsByStage` for the projects:
 "Start here" (the first finished projects by `order`), the other finished
 ones, then those in progress or planned. `ProjectGrid` shows a `ProjectCard`
 for each. No details are downloaded for it. `src/views/ProjectsView.vue`
@@ -239,7 +241,10 @@ See the table in the [README](../README.md). In short: content in
   files. The first three finished ones are "Start here"; to show more or
   fewer, change `START_HERE_COUNT`.
 - **Change the about text, location or what the author is looking for:**
-  `about` in all three locale files. The email and CV links come from
+  `about` in all three locale files. `about.proof` and `approach.parts` are
+  keyed by project slug and link to that project (`withProjects` in
+  `src/content/index.ts` skips a slug with no published project); keep each
+  line true to that project's page. The email and CV links come from
   `src/content/profile.ts`.
 - **Translate a project:** edit its `ja.md` and `id.md`. The links, settings
   and images must match `en.md` (a test checks); only the words differ.

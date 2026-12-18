@@ -16,6 +16,7 @@ import {
   splitTitle,
   stages,
   statuses,
+  withProjects,
 } from '../src/content'
 import { START_HERE_COUNT, finishedStatuses } from '../src/content/constants'
 import { projectFrontMatter } from '../src/content/schema'
@@ -117,6 +118,16 @@ describe('locale strings', () => {
 
   it.each(LANGS)('%s names every status', (lang) => {
     for (const s of statuses) expect(locales[lang].strings.status[s], s).toBeTruthy()
+  })
+
+  it('every proof point and part of a system points at a real project', () => {
+    const keyed = { ...locales.en.strings.about.proof, ...locales.en.strings.approach.parts }
+    for (const slug of Object.keys(keyed)) expect(slugs).toContain(slug)
+  })
+
+  it('pairs slug-keyed text with its project, skipping a slug with no project', () => {
+    const pairs = withProjects('en', { pitstop: 'a', 'no-such-project': 'b' })
+    expect(pairs.map((p) => [p.project.slug, p.value])).toEqual([['pitstop', 'a']])
   })
 
   it.each(LANGS)('%s names every stage of the home page', (lang) => {

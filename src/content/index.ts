@@ -175,3 +175,17 @@ export function getProjectsByStage(lang: LocaleCode): { id: Stage; projects: Pro
   }
   return stages.map((id) => ({ id, projects: byStage[id] })).filter((g) => g.projects.length)
 }
+
+/**
+ * Pairs locale text keyed by project slug with the project itself, in the
+ * text's order. A slug with no published project is skipped, so a draft or
+ * a renamed project can't leave a broken link on the page.
+ */
+export function withProjects<T>(lang: LocaleCode, bySlug: Record<string, T>): { project: Project; value: T }[] {
+  const pairs: { project: Project; value: T }[] = []
+  for (const [slug, value] of Object.entries(bySlug)) {
+    const project = getProject(lang, slug)
+    if (project) pairs.push({ project, value })
+  }
+  return pairs
+}
