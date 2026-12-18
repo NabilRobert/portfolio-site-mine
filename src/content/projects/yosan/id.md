@@ -1,5 +1,6 @@
 ---
 title: "Yosan: asisten keuangan di Telegram dan web, beserta pipeline yang mengawasinya"
+pitch: "Asisten keuangan: ceritakan pengeluaranmu, lalu tanyakan apa saja tentang catatanmu sendiri."
 summary: Asisten keuangan untuk uang pribadi dan usaha kecil yang menyimpan catatan hanya setelah dikonfirmasi dan menjawab pertanyaan dari catatan pengguna sendiri, dengan pipeline data yang mengawasi seberapa baik jawabannya. Masih dikembangkan.
 category: portfolio
 order: 15
@@ -37,7 +38,7 @@ screenshots:
       - { term: "Gerbang (G1 sampai G5)", meaning: "Pemeriksaan yang dilalui setiap permintaan sebelum diproses: kunci pemanggil dan kunci idempotensi, kolom catatan, orang yang dikenal dan tidak sedang dihapus, keanggotaan usaha, dan pencarian permintaan ulang." }
       - { term: "Retrieval", meaning: "Mengambil teks yang menjadi dasar jawaban model. Yosan memakai dua cara: SQL untuk catatan pengguna, dan pencarian berdasarkan makna untuk halaman bantuannya." }
       - { term: "pgvector", meaning: "Ekstensi Postgres yang menyimpan embedding, deretan angka yang menangkap makna sebuah teks, dan mencari yang paling dekat." }
-      - { term: "mcp-gateway", meaning: "Gateway milik Arthur untuk alat AI. Gateway ini hanya mengizinkan keempat alat ini, memeriksa token pemilik bertanda tangan pada setiap panggilan, mencatatnya, dan memindai hasil alat dari instruksi tersembunyi." }
+      - { term: "mcp-gateway", meaning: "Gateway milik Nabil untuk alat AI. Gateway ini hanya mengizinkan keempat alat ini, memeriksa token pemilik bertanda tangan pada setiap panggilan, mencatatnya, dan memindai hasil alat dari instruksi tersembunyi." }
       - { term: "Cek dasar jawaban", meaning: "Kode yang memastikan jawaban hanya merujuk catatan yang benar-benar dikembalikan alat, dan merujuk sebagian catatan setiap kali memakainya." }
       - { term: "Juri AI", meaning: "Model yang memberi skor 1 sampai 5 pada sebagian jawaban setelah dikirim. Hanya skornya yang disimpan." }
   - src: watch.svg

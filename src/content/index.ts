@@ -18,7 +18,15 @@
 import en from './locales/en'
 import ja from './locales/ja'
 import id from './locales/id'
-import { categories, localePrefixes, prefixedPath, statuses } from './constants'
+import {
+  START_HERE_COUNT,
+  categories,
+  finishedStatuses,
+  localePrefixes,
+  prefixedPath,
+  stages,
+  statuses,
+} from './constants'
 import type {
   Category,
   Locale,
@@ -28,11 +36,12 @@ import type {
   Project,
   ProjectDetails,
   ProjectScreenshot,
+  Stage,
   TourScreenshot,
 } from './types'
 
 export { profile } from './profile'
-export { categories, prefixedPath, statuses }
+export { categories, prefixedPath, stages, statuses }
 export { shortTitle, splitTitle } from './titles'
 export * from './pageHeads'
 export type * from './types'
@@ -90,6 +99,7 @@ function toProject(slug: string, fm: FrontMatterPart): Project {
   return {
     slug,
     title: fm.title,
+    pitch: fm.pitch,
     summary: fm.summary,
     category: fm.category,
     order: fm.order ?? 999,
@@ -152,4 +162,16 @@ export function getProjectsByCategory(lang: LocaleCode): { id: Category; project
   return categories
     .map((id) => ({ id, projects: all.filter((p) => p.category === id) }))
     .filter((c) => c.projects.length)
+}
+
+/** The home page's groups (see `stages` in constants.ts), leaving out any that are empty. */
+export function getProjectsByStage(lang: LocaleCode): { id: Stage; projects: Project[] }[] {
+  const all = getProjects(lang)
+  const finished = all.filter((p) => finishedStatuses.includes(p.status))
+  const byStage: Record<Stage, Project[]> = {
+    start: finished.slice(0, START_HERE_COUNT),
+    finished: finished.slice(START_HERE_COUNT),
+    progress: all.filter((p) => !finishedStatuses.includes(p.status)),
+  }
+  return stages.map((id) => ({ id, projects: byStage[id] })).filter((g) => g.projects.length)
 }

@@ -1,5 +1,6 @@
 ---
 title: "agent-bisect: finding the step that broke an agent run"
+pitch: "Finds the step where an AI agent's task went wrong, by replaying the task from points along the way."
 summary: "Planned, and built up to its benchmark on branches: a way to find which step made an AI agent’s run fail, by re-running the agent from points in the bad run, with a measurement of how well and how cheaply that works."
 category: portfolio
 order: 11

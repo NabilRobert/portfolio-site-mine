@@ -6,7 +6,18 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { parseMarkdown, typesetFrontMatter } from '../build/markdown'
 import { z } from 'zod'
-import { categories, getProject, loadProjectDetails, locales, splitTitle, statuses } from '../src/content'
+import {
+  categories,
+  getProject,
+  getProjects,
+  getProjectsByStage,
+  loadProjectDetails,
+  locales,
+  splitTitle,
+  stages,
+  statuses,
+} from '../src/content'
+import { START_HERE_COUNT, finishedStatuses } from '../src/content/constants'
 import { projectFrontMatter } from '../src/content/schema'
 import type { LocaleCode, ProjectFrontMatter } from '../src/content'
 
@@ -108,8 +119,34 @@ describe('locale strings', () => {
     for (const s of statuses) expect(locales[lang].strings.status[s], s).toBeTruthy()
   })
 
-  it('the "how they fit together" steps point at real projects', () => {
-    for (const slug of Object.keys(locales.en.strings.flow.steps)) expect(slugs).toContain(slug)
+  it.each(LANGS)('%s names every stage of the home page', (lang) => {
+    for (const s of stages) expect(locales[lang].strings.stages[s], s).toBeTruthy()
+  })
+})
+
+describe('home page groups', () => {
+  const groups = getProjectsByStage('en')
+  const slugsOf = (id: string) => (groups.find((g) => g.id === id)?.projects ?? []).map((p) => p.slug)
+
+  it('starts with the first finished projects by order', () => {
+    const finished = getProjects('en').filter((p) => finishedStatuses.includes(p.status))
+    expect(slugsOf('start')).toEqual(finished.slice(0, START_HERE_COUNT).map((p) => p.slug))
+  })
+
+  it('keeps every unfinished project out of the first two groups', () => {
+    const shown = [...slugsOf('start'), ...slugsOf('finished')]
+    for (const p of getProjects('en')) {
+      if (!finishedStatuses.includes(p.status)) expect(shown, p.slug).not.toContain(p.slug)
+    }
+  })
+
+  it('shows every project exactly once', () => {
+    const shown = groups.flatMap((g) => g.projects.map((p) => p.slug)).sort()
+    expect(shown).toEqual(
+      getProjects('en')
+        .map((p) => p.slug)
+        .sort(),
+    )
   })
 })
 
@@ -195,6 +232,7 @@ describe('typography', () => {
   it('typesets reader-facing front matter but not links or file names', () => {
     const data = typesetFrontMatter({
       title: `Pitstop: Anna's crew`,
+      pitch: 'A crew',
       summary: 'A "small" crew',
       category: 'portfolio',
       order: 1,

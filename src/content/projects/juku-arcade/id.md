@@ -1,5 +1,6 @@
 ---
 title: "juku-arcade: gim kartu belajar bahasa Jepang dengan kombo skor"
+pitch: "Permainan kartu untuk belajar membaca kata-kata bahasa Jepang."
 summary: Gim kartu arkade orisinal dengan kombo skor, satu genre dengan Balatro, untuk mempelajari cara baca kata-kata bahasa Jepang. Masih dikembangkan, tetapi sudah dapat dimainkan di peramban, di laptop, tablet, dan ponsel dalam posisi tegak.
 category: other
 order: 10

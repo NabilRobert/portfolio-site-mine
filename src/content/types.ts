@@ -1,6 +1,6 @@
 import type { z } from 'zod'
 import type en from './locales/en'
-import type { categories, localePrefixes, statuses } from './constants'
+import type { categories, localePrefixes, stages, statuses } from './constants'
 import type { projectFrontMatter } from './schema'
 
 /** Interface strings: every locale must have exactly the shape of English. */
@@ -18,6 +18,7 @@ export interface Locale {
 
 export type Category = (typeof categories)[number]
 export type ProjectStatus = (typeof statuses)[number]
+export type Stage = (typeof stages)[number]
 
 /** A project as written in its Markdown front matter: inferred from the schema in schema.ts. */
 export type ProjectFrontMatter = z.output<typeof projectFrontMatter>
@@ -42,6 +43,8 @@ export interface DetailsPart {
 export interface Project {
   slug: string
   title: string
+  /** One sentence in plain words, for a reader who is not an engineer. */
+  pitch: string
   summary: string
   category: Category
   order: number

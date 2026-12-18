@@ -21,21 +21,25 @@ export default {
     heading: 'Profil',
     name: 'Muhammad Nabil Rinaldi',
     role: 'AI Fullstack Engineer',
-    lead: 'Saya merancang dan membangun sistem AI, serta membuktikan bahwa sistem tersebut berfungsi. Portofolio ini menyajikan server basis data yang tidak dapat disalahgunakan oleh AI, harness yang mengukur apakah kinerja suatu agen meningkat atau menurun, pipeline agen yang berjalan tanpa pengawasan selama sebelas minggu, gateway pengaman alat agen AI yang setiap klaimnya dibuktikan lewat pengukuran, pelacakan yang mengikuti satu permintaan agen melalui semua sistem tersebut, platform belajar bahasa Jepang yang dijalankan oleh tim kecil agen AI, serta bug yang ditemukan oleh harness tersebut dan dilaporkan ke kerangka kerja sumber terbuka Inspect AI. Di luar AI, ada Framed, tempat siapa pun dapat membuat halaman portofolio tanpa kode, dan juku-arcade, gim kartu untuk belajar membaca kata-kata bahasa Jepang.',
-    seeking: 'Terbuka untuk posisi AI engineer.',
+    lead: 'Saya Nabil, seorang AI fullstack engineer. Saya membangun agen AI beserta bagian-bagian yang membuatnya bisa diandalkan: batas atas apa yang boleh disentuhnya, uji yang menangkap perubahan yang memperburuknya, dan catatan atas apa yang dilakukannya.',
+    experience:
+      'Saya telah membangun sistem AI secara profesional selama sekitar satu tahun, sebagai full-stack AI engineer dan product manager di sebuah startup perangkat lunak AI, setelah sebelumnya bekerja di bidang analisis data dan pengembangan frontend.',
+    facts: {
+      location: {
+        label: 'Berdomisili di',
+        text: 'Jakarta, Indonesia. Terbuka untuk kerja jarak jauh maupun pindah domisili.',
+      },
+      seeking: {
+        label: 'Mencari',
+        text: 'Peran AI engineering, penuh waktu atau kontrak, dengan pemberitahuan satu bulan.',
+      },
+    },
   },
   featured: { label: 'Unggulan', draft: 'Draf, belum diterbitkan' },
-  flow: {
-    heading: 'Keterkaitan ketujuh proyek',
-    steps: {
-      'mcp-backbone': 'Sistem yang digunakan oleh AI',
-      'agent-eval-harness': 'Mengukur sistem semacam itu',
-      pitstop: 'Satu sistem yang telah beroperasi, beserta buktinya',
-      'mcp-security-gateway': 'Mengamankan alat yang disediakan sistem semacam itu bagi AI',
-      'agent-observability': 'Melacak satu permintaan melalui semuanya, beserta waktu dan biayanya',
-      juku: 'Menerapkan semuanya bagi pelajar bahasa Jepang',
-      'inspect-strict-tools': 'Bug yang ditemukan harness, dilaporkan ke hulu',
-    },
+  stages: {
+    start: 'Mulai dari sini',
+    finished: 'Karya selesai lainnya',
+    progress: 'Sedang dikerjakan dan direncanakan',
   },
   categories: {
     portfolio: 'Proyek portofolio',

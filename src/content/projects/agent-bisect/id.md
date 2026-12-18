@@ -1,5 +1,6 @@
 ---
 title: "agent-bisect: menemukan langkah yang merusak jalannya agen"
+pitch: "Menemukan langkah tempat tugas agen AI mulai salah, dengan memutar ulang tugas itu dari titik-titik di sepanjang jalannya."
 summary: "Sudah direncanakan, dan dibangun hingga tahap tolok ukurnya di cabang-cabang lain: cara menemukan langkah yang membuat jalannya agen AI gagal, dengan menjalankan ulang agen dari titik-titik dalam jalannya yang gagal, beserta pengukuran seberapa tepat dan seberapa murah cara itu."
 category: portfolio
 order: 11

@@ -2,19 +2,27 @@
 import { computed } from 'vue'
 import ProjectGrid from '@/components/sections/ProjectGrid.vue'
 import AboutSection from '@/components/sections/AboutSection.vue'
-import { getProjectsByCategory, homeHead } from '@/content'
+import { getProjectsByStage, homeHead } from '@/content'
 import { useLocale } from '@/composables/useLocale'
 import { usePageHead } from '@/composables/usePageHead'
 
-// The cover: the projects first, as tall images, then who made them.
+// Who the author is first, then the projects: the best finished ones, the
+// rest of the finished ones, then the work still in progress or planned.
 const { lang, t } = useLocale()
-const groups = computed(() => getProjectsByCategory(lang.value))
+const groups = computed(() => getProjectsByStage(lang.value))
 usePageHead(() => homeHead(t.value))
 </script>
 
 <template>
   <div class="grid gap-24 md:gap-32">
-    <ProjectGrid v-for="(g, i) in groups" :key="g.id" :category="g.id" :projects="g.projects" :is-first="i === 0" />
     <AboutSection />
+    <ProjectGrid
+      v-for="(g, i) in groups"
+      :id="g.id"
+      :key="g.id"
+      :label="t.stages[g.id]"
+      :projects="g.projects"
+      :is-first="i === 0"
+    />
   </div>
 </template>

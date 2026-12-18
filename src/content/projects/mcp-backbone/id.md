@@ -1,5 +1,6 @@
 ---
 title: "MCP-backbone: server basis data yang tidak dapat disalahgunakan oleh AI"
+pitch: "Membuat AI bisa menjawab pertanyaan dari basis data, tanpa bisa mengubah datanya."
 summary: Server MCP yang memungkinkan model AI mengajukan kueri ke Postgres secara aman.
 category: portfolio
 order: 1

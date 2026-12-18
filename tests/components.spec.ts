@@ -12,6 +12,8 @@ import LanguageSwitch from '../src/components/ui/LanguageSwitch.vue'
 import ProjectCard from '../src/components/ui/ProjectCard.vue'
 import SiteHeader from '../src/components/layout/SiteHeader.vue'
 import ProjectArticle from '../src/components/sections/ProjectArticle.vue'
+import AboutSection from '../src/components/sections/AboutSection.vue'
+import { profile } from '../src/content'
 import ProjectView from '../src/views/ProjectView.vue'
 import { createHead } from '@unhead/vue/client'
 
@@ -173,6 +175,23 @@ describe('SiteHeader', () => {
     const { wrapper } = await withRouter(SiteHeader, '/projects')
     const current = wrapper.findAll('a[aria-current="page"]')
     expect(current.map((a) => a.text())).toEqual(['Work'])
+  })
+})
+
+describe('contact without scrolling', () => {
+  it('puts the email address and the CV in the header on every page', async () => {
+    const { wrapper } = await withRouter(SiteHeader, '/ja/projects')
+    const hrefs = wrapper.findAll('a').map((a) => a.attributes('href'))
+    expect(hrefs).toContain(`mailto:${profile.email}`)
+    expect(hrefs).toContain(profile.cv)
+    expect(wrapper.text()).toContain(profile.email)
+  })
+
+  it('shows the email address itself in the About block, not just a label', async () => {
+    const { wrapper } = await withRouter(AboutSection, '/')
+    const email = wrapper.find(`a[href="mailto:${profile.email}"]`)
+    expect(email.text()).toBe(profile.email)
+    expect(wrapper.find(`a[href="${profile.cv}"]`).exists()).toBe(true)
   })
 })
 

@@ -18,21 +18,19 @@ export default {
     heading: 'About',
     name: 'Muhammad Nabil Rinaldi',
     role: 'AI Fullstack Engineer',
-    lead: 'I design and build AI systems, and I demonstrate that they work. This portfolio presents a database server that an AI cannot misuse, a harness that measures whether an agent has improved or regressed, an agent pipeline that ran unattended for eleven weeks, a gateway that guards an AI agent’s tools with every claim measured, tracing that follows one agent request through all of these systems, a platform for learners of Japanese run by a small crew of AI agents, and a bug the harness found, reported to the open-source Inspect AI framework. Outside AI, Framed lets anyone build a portfolio page without code, and juku-arcade is a card game for learning to read Japanese words.',
-    seeking: 'Open to AI engineering roles.',
+    lead: 'I am Nabil, an AI fullstack engineer. I build AI agents and the parts that make them safe to rely on: limits on what they can touch, tests that catch a change for the worse, and a record of what they did.',
+    experience:
+      'I have built AI systems professionally for about a year, as a full-stack AI engineer and product manager at an AI software startup, after earlier work in data analysis and frontend development.',
+    facts: {
+      location: { label: 'Based in', text: 'Jakarta, Indonesia. Open to remote work and to relocating.' },
+      seeking: { label: 'Looking for', text: 'AI engineering roles, full-time or contract, with one month’s notice.' },
+    },
   },
   featured: { label: 'Featured', draft: 'Draft, not published' },
-  flow: {
-    heading: 'How the seven projects relate',
-    steps: {
-      'mcp-backbone': 'A system that an AI uses',
-      'agent-eval-harness': 'Measures systems of this kind',
-      pitstop: 'One such system in operation, with evidence',
-      'mcp-security-gateway': 'Guards the tools such a system offers an AI',
-      'agent-observability': 'Traces one request through all of them, with time and cost',
-      juku: 'Puts all of this to work for learners of Japanese',
-      'inspect-strict-tools': 'A bug the harness found, reported upstream',
-    },
+  stages: {
+    start: 'Start here',
+    finished: 'More finished work',
+    progress: 'In progress and planned',
   },
   categories: {
     portfolio: 'Portfolio projects',

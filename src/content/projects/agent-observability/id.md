@@ -1,5 +1,6 @@
 ---
 title: "agent-observability: satu jejak untuk seluruh proyek agen"
+pitch: "Menunjukkan setiap langkah yang dilalui satu permintaan AI, berapa lama, dan berapa biayanya."
 summary: Menelusuri satu permintaan agen AI melalui setiap sistem yang dilaluinya, beserta waktu dan biaya setiap langkah, dalam satu penampil kecil yang di-hosting sendiri.
 category: portfolio
 order: 5

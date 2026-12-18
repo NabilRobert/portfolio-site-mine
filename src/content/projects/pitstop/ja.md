@@ -1,8 +1,9 @@
 ---
 title: "Pitstop：無人で稼働したエージェントパイプラインとその実績"
+pitch: "AIの書き手とAIの査読者のチームが、広告の日次レポートを人の手を借りずに書きました。"
 summary: 11週間にわたり無人で稼働し、その稼働記録をもとに検証したエージェントパイプラインです。
 category: portfolio
-order: 3
+order: 2
 featured: true
 status: live
 stack: TypeScript · Node · Vue · Postgres

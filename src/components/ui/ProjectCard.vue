@@ -6,7 +6,7 @@ import CoverImage from '@/components/ui/CoverImage.vue'
 import { useLocale } from '@/composables/useLocale'
 
 // A project in a grid: its tall cover, then a caption with its number, short
-// name and summary. The whole card is one link; the cover is decorative
+// name, a line in plain words and the technical summary. The whole card is one link; the cover is decorative
 // because the caption already names the project.
 const props = defineProps<{
   project: Project
@@ -34,6 +34,7 @@ const name = computed(() => shortTitle(props.project.title))
         <span v-if="project.featured" class="eyebrow bg-yellow px-2 py-0.5 text-ink">{{ t.featured.label }}</span>
         <span v-if="project.draft" class="eyebrow bg-cream px-2 py-0.5 text-ink">{{ t.featured.draft }}</span>
       </div>
+      <p class="col-start-2 mt-1.5 leading-relaxed text-cream">{{ project.pitch }}</p>
       <p class="col-start-2 mt-1.5 text-[0.9375rem] leading-relaxed text-skin">{{ project.summary }}</p>
     </div>
   </RouterLink>

@@ -1,5 +1,6 @@
 ---
 title: "id-chat-research: perangkat untuk mengevaluasi agen chat AI pada chat penjualan berbahasa Indonesia"
+pitch: "Alat untuk menilai agen obrolan penjualan AI berbahasa Indonesia, dimulai dari alat yang menghapus data pribadi dari obrolan."
 summary: Perangkat riset terbuka untuk mengevaluasi agen chat AI yang melayani pelanggan dalam percakapan penjualan berbahasa Indonesia. Perangkat pertama, anonimiser yang diukur dari apa yang terlewat, sudah dibangun dan diuji pada chat sintetis; rubrik hubungan menyusul.
 category: opensource
 order: 14

@@ -1,5 +1,6 @@
 ---
 title: "AI Flight School: a release gate for customer-support agents"
+pitch: "A practice ground where simulated customers test an AI support agent, and code checks that it follows the rules."
 summary: Simulated customers talk to a support agent that calls tools. The tools are fakes held by the gate, and code, not a model, checks every call against written rules. In progress.
 category: portfolio
 order: 12

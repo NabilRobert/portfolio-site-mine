@@ -1,5 +1,6 @@
 ---
 title: "Inspect AI: strict tool schemas, reported upstream"
+pitch: "A bug I found in a widely used open-source tool for testing AI, and reported to its makers."
 summary: A bug found by this portfolio’s own evaluation harness, fixed in its own server, and reported to the open-source Inspect AI framework.
 category: opensource
 order: 7

@@ -1,5 +1,6 @@
 ---
 title: "systems-monitoring: is it working, and who gets told?"
+pitch: "Watches the live apps and their server, and messages a phone when something needs a person."
 summary: "Monitoring for three of the live apps in this portfolio, built and tested in Docker and running on the server since November 2026: security alerts, uptime and server health, and availability targets with error budgets, each alert sent to one phone with a runbook."
 category: portfolio
 order: 8

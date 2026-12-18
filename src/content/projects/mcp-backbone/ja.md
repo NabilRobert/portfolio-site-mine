@@ -1,5 +1,6 @@
 ---
 title: "MCP-backbone：AIによる誤用を防ぐデータベースサーバー"
+pitch: "AIがデータベースの情報をもとに質問に答えられるようにします。データを書き換えることはできません。"
 summary: AIがPostgresに安全に問い合わせを行うためのMCPサーバーです。
 category: portfolio
 order: 1

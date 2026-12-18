@@ -1,8 +1,9 @@
 ---
 title: "agent-eval-harness：エージェントは今も正しく動作しているか"
+pitch: "決まった課題でAIアシスタントを採点し、性能を下げる変更を止めます。"
 summary: エージェントの性能を測定し、変更によって悪化した場合にはCIを失敗させます。
 category: portfolio
-order: 2
+order: 4
 status: ci
 stack: Python · Inspect AI · 統計
 links:

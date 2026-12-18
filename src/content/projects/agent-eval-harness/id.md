@@ -1,8 +1,9 @@
 ---
 title: "agent-eval-harness: apakah agen masih berfungsi?"
+pitch: "Menilai asisten AI pada serangkaian tugas tetap, dan menghentikan perubahan yang membuatnya lebih buruk."
 summary: Mengukur kinerja agen dan menggagalkan CI apabila suatu perubahan menurunkannya.
 category: portfolio
-order: 2
+order: 4
 status: ci
 stack: Python · Inspect AI · statistik
 links:

@@ -1,8 +1,9 @@
 ---
 title: "agent-eval-harness: does the agent still work?"
+pitch: "Scores an AI assistant on a fixed set of tasks, and stops a change that makes it worse."
 summary: Measures agents, and fails CI when a change makes one worse.
 category: portfolio
-order: 2
+order: 4
 status: ci
 stack: Python · Inspect AI · statistics
 links:

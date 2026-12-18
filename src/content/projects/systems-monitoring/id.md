@@ -1,5 +1,6 @@
 ---
 title: "systems-monitoring: apakah berjalan, dan siapa yang diberi tahu?"
+pitch: "Mengawasi aplikasi yang berjalan dan servernya, lalu mengirim pesan ke ponsel saat ada yang perlu ditangani orang."
 summary: "Pemantauan untuk tiga aplikasi yang berjalan dalam portofolio ini, dibangun dan diuji di Docker dan berjalan di server sejak November 2026: peringatan keamanan, ketersediaan dan kesehatan server, serta sasaran ketersediaan dengan anggaran galat; setiap peringatan dikirim ke satu ponsel beserta panduan penanganannya."
 category: portfolio
 order: 8

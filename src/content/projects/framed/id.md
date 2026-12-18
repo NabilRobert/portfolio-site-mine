@@ -1,5 +1,6 @@
 ---
 title: "Framed: halaman portofolio yang dapat dibuat siapa saja, tanpa kode"
+pitch: "Siapa pun bisa membuat halaman portofolio dengan menyusun blok, tanpa kode."
 summary: Platform portofolio. Siapa pun dapat memiliki alamat seperti framed.my.id/nama-anda dan menyusun halamannya dari blok-blok, menyuntingnya langsung di peramban, tanpa kode.
 category: other
 order: 9

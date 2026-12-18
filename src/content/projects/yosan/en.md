@@ -1,5 +1,6 @@
 ---
 title: "Yosan: a finance assistant on Telegram and the web, and the pipeline that watches it"
+pitch: "A money assistant: you tell it what you spent, and ask it questions about your own records."
 summary: A finance assistant for personal and small-business money that saves entries only when you confirm them and answers questions from your own records, with a data pipeline that watches how well it answers. In progress.
 category: portfolio
 order: 15
@@ -37,7 +38,7 @@ screenshots:
       - { term: "Gates (G1 to G5)", meaning: "Checks every request passes before any work: the caller’s key and an idempotency key, the entry’s fields, a known person not being deleted, membership of the business, and a repeat lookup." }
       - { term: "Retrieval", meaning: "Fetching the text a model answers from. Yosan uses two kinds: SQL for the person’s entries, and search by meaning for its help pages." }
       - { term: "pgvector", meaning: "A Postgres extension that stores embeddings, lists of numbers that capture a text’s meaning, and finds the closest ones." }
-      - { term: "mcp-gateway", meaning: "Arthur’s gateway for AI tools. It allows only these four tools, checks a signed owner token on each call, records it, and scans what the tool returns for hidden instructions." }
+      - { term: "mcp-gateway", meaning: "Nabil’s gateway for AI tools. It allows only these four tools, checks a signed owner token on each call, records it, and scans what the tool returns for hidden instructions." }
       - { term: "Grounding check", meaning: "Code that confirms an answer cites only entries the tools actually returned, and cites some whenever it used them." }
       - { term: "AI judge", meaning: "A model that scores a sample of answers from 1 to 5 after they are sent. Only the score is kept." }
   - src: watch.svg
