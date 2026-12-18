@@ -27,7 +27,7 @@ export default {
     facts: {
       skills: {
         label: 'Yang saya kerjakan',
-        text: 'Server MCP · evaluasi agen (Inspect AI) · agen AI (PydanticAI) · retrieval (RAG) atas data sendiri, dengan SQL dan pencarian vektor (pgvector), di balik alat MCP · pertahanan terhadap prompt injection · tracing OpenTelemetry · Python dan FastAPI · Vue 3 dan TypeScript.',
+        text: 'Server MCP · evaluasi agen (Inspect AI) · agen AI (PydanticAI) · retrieval (RAG) atas data sendiri, dengan SQL dan pencarian vektor (pgvector), di balik alat MCP · pertahanan terhadap prompt injection · tracing OpenTelemetry · Python dan FastAPI · Vue 3 dan TypeScript · product thinking: alur kerja pengguna dan spesifikasi.',
       },
       location: {
         label: 'Berdomisili di',
@@ -56,6 +56,16 @@ export default {
       weak: 'AI lemah dalam angka yang tepat, dalam menyadari kapan ia salah, dan dalam menolak instruksi yang tersembunyi di teks yang dibacanya.',
       rule: 'Jadi saya membiarkan AI mengusulkan dan kode yang memutuskan: kode memeriksa kueri, membaca nominal, menyaring masukan, dan mencocokkan jawaban dengan sumbernya.',
       measure: 'Lalu saya mengukurnya, dan saya menerbitkan bagian yang belum berhasil, bukan hanya yang berhasil.',
+    },
+    workflow: {
+      line: 'Saya juga merancang pengalaman di sekitar AI. Saya mulai dari alur kerja orangnya, lalu merencanakan apa yang ditanyakan AI, apa yang dikonfirmasi orangnya, apa yang ditolak AI, dan apa yang terjadi saat AI salah.',
+      examples: {
+        yosan:
+          'Tidak ada yang disimpan sampai orangnya mengonfirmasi, sebuah panel menyebutkan apa yang dijawab dan ditolak Yosan, dan pesan yang tampak seperti nomor kartu ditolak dan tidak pernah disimpan.',
+        pitstop:
+          'Saran tetap saran: tidak ada yang diterapkan ke akun secara otomatis, dan “Why this?” menelusuri setiap bagian dari draf ke kritik hingga teks yang disetujui.',
+        juku: 'Pelajar bisa melihat setiap catatan yang disimpan AI tentang mereka, beserta buktinya, lalu menghapusnya atau menandainya salah.',
+      },
     },
     partsHeading:
       'Fitur AI lebih dari sekadar prompt. Inilah bagian-bagiannya, dan saya sudah membangun serta menguji masing-masing.',

@@ -24,7 +24,7 @@ export default {
     facts: {
       skills: {
         label: 'What I work with',
-        text: 'MCP servers · agent evaluation (Inspect AI) · AI agents (PydanticAI) · retrieval (RAG) over my own data, with SQL and vector search (pgvector), behind MCP tools · prompt-injection defence · OpenTelemetry tracing · Python and FastAPI · Vue 3 and TypeScript.',
+        text: 'MCP servers · agent evaluation (Inspect AI) · AI agents (PydanticAI) · retrieval (RAG) over my own data, with SQL and vector search (pgvector), behind MCP tools · prompt-injection defence · OpenTelemetry tracing · Python and FastAPI · Vue 3 and TypeScript · product thinking: user workflows and specs.',
       },
       location: { label: 'Based in', text: 'Jakarta, Indonesia. Open to remote work and to relocating.' },
       languages: { label: 'Languages', text: 'Indonesian (native), English (IELTS 7.5) and Japanese (N4 level).' },
@@ -47,6 +47,16 @@ export default {
       weak: 'It is weak at exact numbers, at knowing when it is wrong, and at resisting instructions hidden in what it reads.',
       rule: 'So I let AI propose and let code decide: code checks the query, reads the amount, screens the input and checks the answer against its sources.',
       measure: 'Then I measure it, and I publish where it falls short as well as where it works.',
+    },
+    workflow: {
+      line: 'I also design the experience around the AI. I start from the person’s workflow, then plan what the AI asks, what the person confirms, what it refuses, and what happens when it is wrong.',
+      examples: {
+        yosan:
+          'Nothing is saved until the person confirms it, a panel says what Yosan answers and what it refuses, and a message that looks like a card number is refused and never stored.',
+        pitstop:
+          'Suggestions stay suggestions: nothing is applied to the account automatically, and “Why this?” traces each section from draft to critique to the approved text.',
+        juku: 'Learners can see every note the AI keeps about them, with its evidence, and remove it or mark it wrong.',
+      },
     },
     partsHeading: 'An AI feature is more than a prompt. These are the parts, and I have built and tested each one.',
     parts: {

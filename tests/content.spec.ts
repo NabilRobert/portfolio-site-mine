@@ -120,8 +120,12 @@ describe('locale strings', () => {
     for (const s of statuses) expect(locales[lang].strings.status[s], s).toBeTruthy()
   })
 
-  it('every proof point and part of a system points at a real project', () => {
-    const keyed = { ...locales.en.strings.about.proof, ...locales.en.strings.approach.parts }
+  it('every proof point, part of a system and workflow example points at a real project', () => {
+    const keyed = {
+      ...locales.en.strings.about.proof,
+      ...locales.en.strings.approach.parts,
+      ...locales.en.strings.approach.workflow.examples,
+    }
     for (const slug of Object.keys(keyed)) expect(slugs).toContain(slug)
   })
 
