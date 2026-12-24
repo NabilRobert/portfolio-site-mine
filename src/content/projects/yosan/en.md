@@ -9,6 +9,7 @@ stack: Python · FastAPI · PydanticAI · Postgres · pgvector · Vue 3 · dlt �
 coverAlt: "Illustration: a phone showing a message and a draft card with a tick and a cross, joined by a pipe through three stations to a dashboard of bars, under the word “Yosan”, captioned “A finance assistant”, with “Pipeline” spelled out below."
 links:
   - { label: Repository, href: "https://github.com/NabilRobert/ava-finance-agent", primary: true }
+  - { label: Web app, href: "https://yosanapp.my.id" }
   - { label: Real runs, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/real-runs.md" }
   - { label: Benchmark, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/benchmark.md" }
 screenshots:
