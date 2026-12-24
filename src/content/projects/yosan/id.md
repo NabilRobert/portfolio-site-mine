@@ -9,6 +9,7 @@ stack: Python · FastAPI · PydanticAI · Postgres · pgvector · Vue 3 · dlt �
 coverAlt: "Ilustrasi: sebuah ponsel yang menampilkan pesan dan kartu draf dengan tanda centang dan silang, tersambung lewat pipa yang melewati tiga stasiun ke dasbor berisi diagram batang, di bawah tulisan “Yosan”, dengan keterangan “A finance assistant”, dan tulisan “Pipeline” di bagian bawah."
 links:
   - { label: Repositori, href: "https://github.com/NabilRobert/ava-finance-agent", primary: true }
+  - { label: Aplikasi web, href: "https://yosanapp.my.id" }
   - { label: Uji nyata, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/real-runs.md" }
   - { label: Benchmark, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/benchmark.md" }
 screenshots:
