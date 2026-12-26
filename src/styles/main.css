@@ -1,16 +1,17 @@
 @import 'tailwindcss';
 @import './theme.css';
 @import './prose.css';
+@import './motion.css';
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    color-scheme: dark;
-    background: var(--color-ink);
+    background: var(--color-night);
   }
+  /* The page is a night-blue sky (SkyBackdrop); text that sits straight on it
+     is parchment, and panels switch to navy ink. */
   body {
-    background: var(--color-ink);
-    color: var(--color-cream);
+    color: var(--color-parchment);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -42,17 +43,24 @@
     word-break: auto-phrase;
     font-feature-settings: 'palt';
   }
-  :focus-visible {
-    outline: 2px solid var(--color-yellow);
-    outline-offset: 4px;
-  }
   ::selection {
-    background: var(--color-yellow);
-    color: var(--color-ink);
+    background: var(--color-gold-light);
+    color: var(--color-navy);
   }
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
     }
   }
+}
+
+/* A navy ring with a gold halo either side: the navy shows on the light
+   panels, the gold on the dark sky. Outside any layer on purpose, so a
+   component's own shadow utility cannot hide the halo while it has focus.
+   Elements focused only by script (tabindex -1, like <main> after the skip
+   link or a page change) get no ring: it would frame the whole page. */
+:focus-visible:not([tabindex='-1']) {
+  outline: 3px solid var(--color-navy);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 7px var(--color-gold-light);
 }

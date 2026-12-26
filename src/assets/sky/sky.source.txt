@@ -1,0 +1,8 @@
+sky.webp: the site's background painting, made for this site with Google
+Gemini's image generator from a written prompt (no reference images were
+uploaded). A night-blue sky, a warm horizon and a sea of clouds with a few
+floating islands. It shows no people, text, logos or buildings.
+
+This copy is 640 × 1493 px. Replace it with the full-size export when there is
+one, at least 1440 px wide; if the shape changes, update the 94vh ratio in
+src/styles/motion.css.

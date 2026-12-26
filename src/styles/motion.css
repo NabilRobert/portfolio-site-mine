@@ -1,0 +1,71 @@
+/* The two pieces of motion on the site, both driven by scrolling rather than
+   by time, both written in CSS alone.
+
+   1. The sky (SkyBackdrop) stays behind the page and slides from the top of
+      the painting to its bottom as the reader scrolls, so every page reads as
+      a descent from the night sky into the sea of clouds, however long it is.
+   2. A project card turns over from its back as it scrolls into view.
+
+   Each runs only where the browser supports scroll-driven animations and the
+   reader has not asked for reduced motion. Anywhere else the sky stays still
+   at its top and the cards simply show their faces: nothing depends on the
+   motion to be readable. */
+
+.sky-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  /* The painting's own colours, shown while it loads. */
+  background: linear-gradient(var(--color-night), #2f6fb8 45%, #f3dcc4 60%, #7fa3d4);
+}
+
+/* As wide as the screen, or wider on a tall narrow screen, so the painting is
+   at least 2.2 screens tall there and the descent is long enough to notice.
+   94vh = 2.2 × the painting's width-to-height ratio (640 / 1493 = 0.43). */
+.sky-backdrop-image {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: max(100vw, 94vh);
+  max-width: none;
+  height: auto;
+  transform: translateX(-50%);
+}
+
+@keyframes sky-descend {
+  to {
+    transform: translate(-50%, calc(100vh - 100%));
+  }
+}
+
+.card-back {
+  position: absolute;
+  inset: 0;
+  transform: rotateY(180deg);
+  backface-visibility: hidden;
+}
+.card-face {
+  backface-visibility: hidden;
+}
+
+@keyframes card-turn {
+  from {
+    transform: rotateY(-180deg);
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sky-backdrop-image {
+      animation: sky-descend linear both;
+      animation-timeline: scroll(root block);
+    }
+    .card-turn {
+      transform-style: preserve-3d;
+      animation: card-turn linear both;
+      animation-timeline: view();
+      animation-range: entry 15% cover 40%;
+    }
+  }
+}

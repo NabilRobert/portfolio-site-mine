@@ -3,7 +3,7 @@ import type { RouteLocationRaw } from 'vue-router'
 import TextLink from '@/components/ui/TextLink.vue'
 import { useLocale } from '@/composables/useLocale'
 
-// "Not found", centred, with one way back.
+// "Not found", centred on a parchment panel, with one way back.
 defineProps<{
   text: string
   back: RouteLocationRaw
@@ -13,10 +13,10 @@ const { t } = useLocale()
 </script>
 
 <template>
-  <section class="mx-auto max-w-xl py-16 text-center md:py-24">
-    <p class="eyebrow text-skin">404</p>
-    <h1 class="mt-4 text-4xl font-semibold text-cream [font-stretch:112%] sm:text-5xl">{{ t.notFound.heading }}</h1>
-    <p class="mt-5 text-lg text-skin">{{ text }}</p>
+  <section class="panel ornate relative mx-auto my-8 max-w-xl px-6 py-14 text-center md:my-16">
+    <p class="eyebrow text-gold-ink">404</p>
+    <h1 class="display mt-4 text-4xl sm:text-5xl">{{ t.notFound.heading }}</h1>
+    <p class="mt-5 text-lg text-slate">{{ text }}</p>
     <p class="mt-8">
       <TextLink :to="back" accent>{{ backLabel }}</TextLink>
     </p>

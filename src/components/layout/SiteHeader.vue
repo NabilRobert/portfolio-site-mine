@@ -5,20 +5,17 @@ import { profile } from '@/content'
 import LanguageSwitch from '@/components/ui/LanguageSwitch.vue'
 import { useLocale } from '@/composables/useLocale'
 
-// The masthead: page links on the left, the wordmark in the centre and the
-// contact and language switch on the right, like a magazine cover. Contact is
-// here, on every page and on phones too, so no one has to scroll to the footer
-// to reach the author. On a phone the three stack, centred. On the home page the wordmark is the page's h1; elsewhere
-// each page has its own. Links get padding offset by an equal negative
-// margin: a tap area of about 40 px on a phone, with nothing on screen moving.
+// The masthead, on the dark top of the sky: page links on the left, contact
+// and the language switch on the right. Contact is here, on every page and on
+// phones too, so no one has to scroll to reach the author. The home page opens
+// with the author's character sheet, which carries his name as the page's h1,
+// so the small wordmark here appears only on the other pages, as a way home.
+// Links get padding offset by an equal negative margin: a tap area of about
+// 44 px on a phone, with nothing on screen moving.
 const route = useRoute()
 const { t, localePath } = useLocale()
 const page = computed(() => String(route.name ?? ''))
 const isHome = computed(() => page.value.startsWith('home-'))
-// The full name is too long for one line of wide capitals on a phone, so it
-// may wrap, but only between its parts ("Muhammad Nabil / Rinaldi"), never
-// inside one. A Japanese part keeps its "・" at its end.
-const nameParts = computed(() => t.value.about.name.split(/(?<=・)|\s+/).filter(Boolean))
 // Only "Work" is a page of its own; the other two are places on a page.
 const links = computed(() => [
   { key: 'work', to: localePath('/projects'), label: t.value.nav.work, current: page.value.startsWith('projects-') },
@@ -28,62 +25,48 @@ const links = computed(() => [
 </script>
 
 <template>
-  <header
-    class="frame grid items-center gap-y-5 pt-8 pb-12 sm:grid-cols-2 sm:gap-y-8 lg:grid-cols-[1fr_auto_1fr] lg:pt-10 lg:pb-16"
-  >
-    <component
-      :is="isHome ? 'h1' : 'p'"
-      class="mb-3 justify-self-center sm:col-span-2 sm:mb-0 lg:col-span-1 lg:col-start-2 lg:row-start-1"
-    >
-      <RouterLink :to="localePath('/')" class="block text-center">
-        <span
-          class="display block pl-[0.14em] text-[1.6rem] leading-[1.15] tracking-[0.14em] text-balance text-cream sm:text-[2rem] lg:text-[2.4rem]"
+  <header class="frame flex flex-wrap items-center justify-between gap-x-8 gap-y-4 pt-6 pb-8 lg:pt-8 lg:pb-10">
+    <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
+      <p v-if="!isHome">
+        <RouterLink
+          :to="localePath('/')"
+          class="display -mx-1 -my-2 block px-1 py-2 text-lg text-parchment transition-colors hover:text-gold-light"
+          >{{ t.about.name }}</RouterLink
         >
-          <template v-for="(part, i) in nameParts" :key="i"
-            ><span class="inline-block">{{ part }}</span
-            >{{ i < nameParts.length - 1 && !part.endsWith('・') ? ' ' : '' }}</template
-          >
-        </span>
-        <span class="display mt-2.5 block pl-[0.4em] text-xs font-medium tracking-[0.4em] text-skin">{{
-          t.about.role
-        }}</span>
-      </RouterLink>
-    </component>
+      </p>
+      <nav :aria-label="t.nav.label">
+        <ul class="flex gap-x-1 text-[0.9375rem] font-bold whitespace-nowrap">
+          <li v-for="l in links" :key="l.key">
+            <RouterLink
+              :to="l.to"
+              :aria-current="l.current ? 'page' : undefined"
+              active-class=""
+              exact-active-class=""
+              class="inline-block rounded-full px-3.5 py-2.5 text-parchment transition-colors hover:bg-parchment/15 aria-[current=page]:bg-gold-light aria-[current=page]:text-navy"
+              >{{ l.label }}</RouterLink
+            >
+          </li>
+        </ul>
+      </nav>
+    </div>
 
-    <nav :aria-label="t.nav.label" class="justify-self-center sm:justify-self-start lg:col-start-1 lg:row-start-1">
-      <ul class="flex gap-x-6 text-sm whitespace-nowrap sm:gap-x-7">
-        <li v-for="l in links" :key="l.key">
-          <RouterLink
-            :to="l.to"
-            :aria-current="l.current ? 'page' : undefined"
-            active-class=""
-            exact-active-class=""
-            class="-mx-2 -my-2.5 inline-block px-2 py-2.5 text-cream aria-[current=page]:text-yellow underline-offset-[0.4em] transition-colors hover:text-yellow hover:underline"
-            >{{ l.label }}</RouterLink
-          >
-        </li>
-      </ul>
-    </nav>
-
-    <div
-      class="flex flex-wrap items-center justify-center gap-x-7 gap-y-3 justify-self-center text-sm whitespace-nowrap sm:justify-end sm:justify-self-end lg:col-start-3 lg:row-start-1"
-    >
+    <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.9375rem] font-bold">
       <a
         v-if="profile.email"
         :href="`mailto:${profile.email}`"
-        class="-mx-2 -my-2.5 px-2 py-2.5 text-cream underline-offset-[0.4em] transition-colors hover:text-yellow hover:underline"
+        class="-my-2.5 py-2.5 break-all text-parchment underline decoration-gold-light/60 underline-offset-[0.3em] hover:text-gold-light"
         >{{ profile.email }}</a
       >
       <a
         v-if="profile.cv"
         :href="profile.cv"
-        class="-mx-2 -my-2.5 px-2 py-2.5 text-yellow underline-offset-[0.4em] transition-colors hover:text-cream hover:underline"
+        class="-my-2.5 py-2.5 whitespace-nowrap text-gold-light underline decoration-gold-light/60 underline-offset-[0.3em] hover:text-parchment"
         >{{ t.contact.links.cv }}</a
       >
       <a
         :href="profile.github"
-        class="hidden text-cream underline-offset-[0.4em] transition-colors hover:text-yellow hover:underline sm:inline"
-        >GitHub</a
+        class="-my-2.5 hidden py-2.5 text-parchment underline decoration-gold-light/60 underline-offset-[0.3em] hover:text-gold-light sm:inline"
+        >{{ t.contact.links.github }}</a
       >
       <LanguageSwitch />
     </div>

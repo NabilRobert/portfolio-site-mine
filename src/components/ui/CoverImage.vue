@@ -1,6 +1,6 @@
 <script setup lang="ts">
-// A tall 5:7 cover. Without an image it falls back to a coloured block with a
-// large initial, so a new project still looks finished before it has a cover.
+// A tall 5:7 cover. Without an image it falls back to a navy block with a
+// large gold initial, so a new project still looks finished before it has a cover.
 withDefaults(
   defineProps<{
     src: string | null
@@ -14,7 +14,7 @@ withDefaults(
 </script>
 
 <template>
-  <div class="aspect-[5/7] overflow-hidden bg-blue-deep">
+  <div class="aspect-[5/7] overflow-hidden rounded-md bg-navy">
     <img
       v-if="src"
       :src
@@ -24,9 +24,9 @@ withDefaults(
       :loading="eager ? 'eager' : 'lazy'"
       :fetchpriority="eager ? 'high' : undefined"
       decoding="async"
-      class="size-full object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-out motion-safe:group-hover:scale-[1.03]"
+      class="size-full object-cover"
     />
-    <span v-else aria-hidden="true" class="display grid size-full place-items-center text-[9rem] text-yellow">{{
+    <span v-else aria-hidden="true" class="display grid size-full place-items-center text-[9rem] text-gold-light">{{
       glyph
     }}</span>
   </div>

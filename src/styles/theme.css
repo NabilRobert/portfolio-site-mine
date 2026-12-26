@@ -1,59 +1,120 @@
-/* Design tokens. Arthur's palette, taken from the reference drawing, with no
-   whites or greys (Tailwind's default colours are switched off). The page is
-   ink and the text cream. WCAG contrast on ink:
-     cream 11.2:1 · skin 9.0:1 · yellow 13.0:1   (body text and links)
-     red 3.8:1 · rust 3.5:1                     (large type, rules and decoration only)
-   On coloured blocks: ink on yellow 13.0:1 · cream on deep blue 6.1:1. */
+/* Design tokens: the sky-fantasy look. A night-blue sky behind cream
+   (parchment) panels framed in gold; navy ink on the panels. Tailwind's default
+   colours are switched off, so only these exist. WCAG contrast:
+     on parchment: navy 14.6:1 · slate 9.3:1 · gold-ink 6.7:1 · azure 5.9:1
+     on vellum (the panels' inner boxes): navy 12.9:1 · slate 8.3:1 · gold-ink 6.0:1 · azure 5.2:1
+     on navy or night: parchment 14.6:1 / 16.4:1 · gold-light 10.5:1 / 11.8:1
+     navy on gold-light 10.5:1
+   Plain gold (3.1:1 on parchment) is for frames, rules and ornaments only. */
 @theme {
   --color-*: initial;
-  --color-ink: #1a222c;
-  --color-cream: #ebd4c1;
-  --color-skin: #f9b288;
-  --color-yellow: #ffea35;
-  --color-red: #eb3230;
-  --color-red-deep: #952a25;
-  --color-rust: #c2523d;
-  --color-blue: #3773a5;
-  --color-blue-deep: #2a4a84;
+  --color-night: #0b1a36;
+  --color-navy: #1b2340;
+  --color-slate: #3a4260;
+  --color-parchment: #fff8ea;
+  --color-vellum: #f6ead0;
+  --color-mist: #e6d3a8;
+  --color-gold: #b8862b;
+  --color-gold-light: #f3d27a;
+  --color-gold-ink: #7a4f10;
+  --color-azure: #1d5fb8;
+  --color-sky: #4f9be3;
+  --color-silver: #9aa7b8;
+  --color-bronze: #a8693a;
 
-  /* Archivo (self-hosted, variable width) for Latin; Japanese falls through
-     to the system's Japanese gothic. */
-  --font-sans: 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif;
+  /* Cinzel (classical capitals) for headings, Nunito for text, Zen Maru
+     Gothic for Japanese; all self-hosted, all SIL Open Font License 1.1. */
+  --font-display: 'Cinzel Variable', 'Zen Maru Gothic', Georgia, serif;
+  --font-sans: 'Nunito Variable', 'Zen Maru Gothic', 'Helvetica Neue', Arial, sans-serif;
   --font-ja:
-    'Archivo Variable', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+    'Nunito Variable', 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'Hiragino Sans', 'Yu Gothic', sans-serif;
 }
 
-/* Small letter-spaced capitals: labels, captions, the masthead's links. */
+/* Small letter-spaced capitals: labels, captions, tags. */
 @utility eyebrow {
-  font-size: 0.75rem;
-  font-weight: 500;
-  font-stretch: 112%;
-  letter-spacing: 0.2em;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
   line-height: 1.4;
   text-transform: uppercase;
   &:lang(ja) {
-    letter-spacing: 0.08em;
+    letter-spacing: 0.04em;
   }
 }
 
-/* Wide capitals for the wordmark and display headings. */
+/* Cinzel headings. Its lower case is small capitals, so names keep their case. */
 @utility display {
-  font-stretch: 125%;
-  font-weight: 600;
-  line-height: 1;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  &:lang(ja) {
+    letter-spacing: 0;
+  }
 }
 
 /* The page's width and side margins, shared by the masthead, main and footer. */
 @utility frame {
   width: 100%;
-  max-width: 100rem;
+  max-width: 80rem;
   margin-inline: auto;
-  padding-inline: 1.25rem;
+  padding-inline: 1rem;
   @media (width >= 40rem) {
     padding-inline: 2rem;
   }
   @media (width >= 80rem) {
-    padding-inline: 3rem;
+    padding-inline: 2.5rem;
+  }
+}
+
+/* A parchment panel with a gold frame: everything with text on it sits in
+   one, so text never depends on which part of the sky is behind it. */
+@utility panel {
+  background-color: var(--color-parchment);
+  color: var(--color-navy);
+  border: 2px solid var(--color-gold);
+  border-radius: 0.5rem;
+  box-shadow: 0 1.5rem 3.5rem rgb(11 26 54 / 0.28);
+}
+
+/* Gold corner brackets and a fine inner rule, for the larger panels. Needs a
+   positioned element (`relative`). Decorative only. */
+@utility ornate {
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0.55rem;
+    border: 1px solid rgb(184 134 43 / 0.5);
+    border-radius: 0.2rem;
+    pointer-events: none;
+  }
+  &::after {
+    --corner: linear-gradient(var(--color-gold), var(--color-gold));
+    content: '';
+    position: absolute;
+    inset: 0.2rem;
+    pointer-events: none;
+    background-image:
+      var(--corner), var(--corner), var(--corner), var(--corner), var(--corner), var(--corner), var(--corner),
+      var(--corner);
+    background-repeat: no-repeat;
+    background-size:
+      1.75rem 3px,
+      3px 1.75rem,
+      1.75rem 3px,
+      3px 1.75rem,
+      1.75rem 3px,
+      3px 1.75rem,
+      1.75rem 3px,
+      3px 1.75rem;
+    background-position:
+      left top,
+      left top,
+      right top,
+      right top,
+      left bottom,
+      left bottom,
+      right bottom,
+      right bottom;
   }
 }

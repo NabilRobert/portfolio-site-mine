@@ -164,17 +164,26 @@ describe('ProjectView', () => {
 })
 
 describe('SiteHeader', () => {
-  it('makes the wordmark the h1 on the home page only', async () => {
+  it('leaves the h1 to the page and shows the wordmark only away from home', async () => {
     const home = await withRouter(SiteHeader, '/id')
-    expect(home.wrapper.find('h1').text()).toContain('Muhammad Nabil Rinaldi')
+    expect(home.wrapper.find('h1').exists()).toBe(false)
+    expect(home.wrapper.text()).not.toContain('Muhammad Nabil Rinaldi')
     const other = await withRouter(SiteHeader, '/id/projects')
     expect(other.wrapper.find('h1').exists()).toBe(false)
+    expect(other.wrapper.find('a[href="/id"]').text()).toContain('Muhammad Nabil Rinaldi')
   })
 
   it('marks "Work" as the current page on the project list', async () => {
     const { wrapper } = await withRouter(SiteHeader, '/projects')
     const current = wrapper.findAll('a[aria-current="page"]')
     expect(current.map((a) => a.text())).toEqual(['Work'])
+  })
+})
+
+describe('AboutSection', () => {
+  it("makes the author's name the h1 of the home page", async () => {
+    const { wrapper } = await withRouter(AboutSection, '/ja')
+    expect(wrapper.find('h1').text()).toContain('ナビル')
   })
 })
 
