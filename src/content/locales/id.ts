@@ -48,7 +48,7 @@ export default {
         'Dengan penyaringan gateway saya aktif, serangan tertanam pada agen uji yang menuruti apa pun yang dibacanya turun dari 12 dari 12 yang berhasil menjadi 5 dari 12.',
       pitstop: 'Alur kerja agen yang berjalan tanpa diawasi selama sekitar sebelas minggu, dengan data iklan sintetis.',
       yosan:
-        'Pada asisten keuangan yang masih saya bangun, uji offline 32 pertanyaan yang masing-masing ditanyakan tiga kali menjawab benar 81 dari 81 jawaban yang bisa diperiksa, dan ke-96 jawaban hanya mengutip catatan dari alat. Data sintetis.',
+        'Pada asisten keuangan yang masih saya bangun, uji offline 32 pertanyaan yang masing-masing ditanyakan tiga kali, dengan model yang dipakainya saat itu, menjawab benar 81 dari 81 jawaban yang bisa diperiksa, dan ke-96 jawaban hanya mengutip catatan dari alat. Data sintetis.',
     },
   },
   approach: {
@@ -59,7 +59,7 @@ export default {
       weak: 'AI lemah dalam angka yang tepat, dalam menyadari kapan ia salah, dan dalam menolak instruksi yang tersembunyi di teks yang dibacanya.',
       rule: 'Jadi saya membiarkan AI mengusulkan dan kode yang memutuskan: kode memeriksa kueri, membaca nominal, menyaring masukan, dan mencocokkan jawaban dengan sumbernya.',
       codeFirst:
-        'Saya juga tahu di mana AI sama sekali tidak diperlukan. Di Yosan, aturanlah yang membaca nominal, pertanyaan dalam bahasa lain ditolak sebelum model berjalan, pertanyaan yang sama dengan data yang tidak berubah dijawab dari cache, dan empat penilai tetap memeriksa setiap jawaban, sehingga model hanya berjalan di bagian yang tidak bisa dikerjakan kode.',
+        'Saya juga tahu di mana AI sama sekali tidak diperlukan. Di Yosan, aturanlah yang membaca nominal, pertanyaan dalam bahasa lain ditolak sebelum model berjalan, router di kode menjawab saran, rahasia, dan pertanyaan di luar topik dengan balasan tetap, pertanyaan yang sama dengan data yang tidak berubah dijawab dari cache, dan empat penilai tetap memeriksa setiap jawaban, sehingga model hanya berjalan di bagian yang tidak bisa dikerjakan kode.',
       measure: 'Lalu saya mengukurnya, dan saya menerbitkan bagian yang belum berhasil, bukan hanya yang berhasil.',
     },
     workflow: {
