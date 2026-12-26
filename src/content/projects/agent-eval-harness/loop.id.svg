@@ -6,7 +6,7 @@
 <text x="24" y="70" font-size="14.5" fill="#f9b288">Setiap perubahan diukur ulang pada tugas yang sama</text>
 <rect x="24" y="100" width="540" height="64" rx="8" fill="#ebd4c1"/>
 <text x="38" y="127" font-size="15.5" font-weight="700" fill="#1a222c">1. Tulis tugasnya</text>
-<text x="38" y="147" font-size="13.5" fill="#1a222c">Tugas tetap berjawaban pasti: 40 soal basis data, 17 tugas berkas</text>
+<text x="38" y="147" font-size="13.5" fill="#1a222c">Tugas tetap berjawaban pasti: 40 soal database, 17 tugas file</text>
 <line x1="294.0" y1="164" x2="294.0" y2="181" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M294.0 190 L289.7 182.1 L298.3 182.1 Z" fill="#ebd4c1"/>
 <rect x="24" y="190" width="540" height="64" rx="8" fill="#ebd4c1"/>
@@ -21,7 +21,7 @@
 <path d="M294.0 370 L289.7 362.1 L298.3 362.1 Z" fill="#ebd4c1"/>
 <rect x="24" y="370" width="540" height="64" rx="8" fill="#ffea35"/>
 <text x="38" y="397" font-size="15.5" font-weight="700" fill="#1a222c">4. Ubah satu hal</text>
-<text x="38" y="417" font-size="13.5" fill="#1a222c">Satu baris prompt, sebuah alat, modelnya, batas pesan</text>
+<text x="38" y="417" font-size="13.5" fill="#1a222c">Satu baris prompt, sebuah tool, modelnya, batas pesan</text>
 <line x1="294.0" y1="434" x2="294.0" y2="451" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M294.0 460 L289.7 452.1 L298.3 452.1 Z" fill="#ebd4c1"/>
 <rect x="24" y="460" width="540" height="64" rx="8" fill="#f9b288"/>
@@ -30,7 +30,7 @@
 <line x1="294.0" y1="524" x2="294.0" y2="541" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M294.0 550 L289.7 542.1 L298.3 542.1 Z" fill="#ebd4c1"/>
 <rect x="25.5" y="551.5" width="537" height="81" rx="8" fill="none" stroke="#eb3230" stroke-width="3"/>
-<text x="38" y="577" font-size="15.5" font-weight="700" fill="#ebd4c1">6. Gerbang regresi</text>
+<text x="38" y="577" font-size="15.5" font-weight="700" fill="#ebd4c1">6. Regression gate</text>
 <text x="38" y="597" font-size="13.5" fill="#ebd4c1">Menggagalkan build bila seluruh interval di bawah nol,</text>
 <text x="38" y="617" font-size="13.5" fill="#ebd4c1">atau tugas yang selalu lolos kini selalu gagal</text>
 <line x1="294.0" y1="634" x2="294.0" y2="651" stroke="#ebd4c1" stroke-width="2.5"/>

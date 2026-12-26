@@ -1,9 +1,13 @@
-ask.webp: a screenshot of Yosan's Ask page on a desktop, with an answer cited
-from the person's entries, on synthetic data: made-up people and entries
-("Sari Sample"), on a local stack (localhost).
+ask.webp: the Ask page on a desktop, with "What was my biggest expense this
+month?" answered and its cited entry listed, in English,
+on synthetic data: one made-up person, "Sari Sample", with 12 months of made-up
+entries, a made-up shop and made-up holdings, seeded into a throwaway local
+database (localhost).
 
-Copied unchanged from docs/images/yosan-ask-cited-answer.webp in the public
-repository https://github.com/NabilRobert/ava-finance-agent (commit 43a597c,
-on the branch fix/side-menu-and-small-fixes). WebP, 2000 x 1250. Checked
-before publishing: no domain, hostname, Telegram handle, token or real person
-on screen.
+Taken on 26 December 2026 from NabilRobert/ava-finance-agent, main at d34051e0,
+at 1440 x 900 CSS px and 2x (desktop-ask-cited-answer.png). Scaled to 2000 x 1250 and saved as WebP at
+quality 85. No other edits. Checked before publishing: no domain, hostname,
+Telegram handle, phone number, token or real person on screen.
+
+The answer came from the real answer model (gpt-5.4-mini), and was checked against
+the database: correct.

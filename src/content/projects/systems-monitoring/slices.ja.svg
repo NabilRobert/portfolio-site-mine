@@ -30,7 +30,7 @@
 <text x="42" y="317.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1a222c">4</text>
 <text x="74" y="308" font-size="15.5" font-weight="700" fill="#ebd4c1">エラー</text>
 <text x="616" y="308" font-size="12.5" font-weight="700" letter-spacing="1" text-anchor="end" fill="#ffea35">完了</text>
-<text x="74" y="328" font-size="13.5" fill="#f9b288">GlitchTipはメモリの関門を通らず、代替策を採用</text>
+<text x="74" y="328" font-size="13.5" fill="#f9b288">GlitchTipはメモリゲートを通らず、代替策を採用</text>
 <line x1="24" y1="362" x2="616" y2="362" stroke="#f9b288" stroke-width="2" stroke-dasharray="6 5"/>
 <rect x="64" y="348" width="512" height="30" rx="4" fill="#1a222c"/>
 <text x="320" y="368" font-size="14" font-weight="700" text-anchor="middle" fill="#f9b288">チェックポイント: Jukuの最初の利用者より前にサーバーを監視</text>

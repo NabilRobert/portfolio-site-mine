@@ -25,3 +25,13 @@ holdings_worth, answers questions about holdings and net worth
 (ask_holdings.py), and a fourth fixed grader, no_advice, checks that an answer
 never tells anyone to buy, sell or hold (D56, metadata/vocabulary.py). The
 tools box grew by one row to fit the new tool.
+
+Updated on 26 December 2026 from NabilRobert/ava-finance-agent, main at d34051e0:
+questions now also come from WhatsApp (docs/guide/whatsapp.md); a router row sits
+between the gates and the cache (D64, src/ava/ask/router.py, which answers advice,
+secrets, off-topic questions and small talk with a fixed reply and no model); the
+cache keeps an answer for an hour (answer_cache.py: CACHE_LIFETIME); and the $3 cap
+became a $10 monthly budget spent in daily slices with a per-person share, plus 30
+questions a day per person (D65, D66; settings.py: monthly_budget_usd,
+limits/budget.py: FAIR_SHARE, limits/rate_limits.py: QUESTIONS_PER_DAY). Everything
+below the gates moved down one row to fit the router.

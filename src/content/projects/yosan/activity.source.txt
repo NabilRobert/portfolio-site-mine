@@ -1,0 +1,12 @@
+activity.webp: the admin's "Yosan at work" page on a desktop, with the latest
+requests, their steps, times, grades and model cost, in English,
+on synthetic data: one made-up person, "Sari Sample", with 12 months of made-up
+entries, a made-up shop and made-up holdings, seeded into a throwaway local
+database (localhost).
+
+Taken on 26 December 2026 from NabilRobert/ava-finance-agent, main at d34051e0,
+at 1440 x 900 CSS px and 2x (desktop-admin-activity.png). Scaled to 2000 x 1250 and saved as WebP at
+quality 85. No other edits. Checked before publishing: no domain, hostname,
+Telegram handle, phone number, token or real person on screen.
+
+The person's id and the request and entry ids on screen are made up.

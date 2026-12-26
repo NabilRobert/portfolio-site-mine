@@ -39,7 +39,7 @@ export default {
         'With my gateway’s screening on, planted attacks on a test agent that obeys anything it reads fell from 12 of 12 taking effect to 5 of 12.',
       pitstop: 'An agent pipeline that ran unattended for about eleven weeks, on synthetic advertising data.',
       yosan:
-        'In a money assistant I am still building, an offline test of 32 questions asked three times each got 81 of 81 checkable answers right, and all 96 cited only entries the tools returned. Synthetic data.',
+        'In a money assistant I am still building, an offline test of 32 questions asked three times each, on the model it used then, got 81 of 81 checkable answers right, and all 96 cited only entries the tools returned. Synthetic data.',
     },
   },
   approach: {
@@ -50,7 +50,7 @@ export default {
       weak: 'It is weak at exact numbers, at knowing when it is wrong, and at resisting instructions hidden in what it reads.',
       rule: 'So I let AI propose and let code decide: code checks the query, reads the amount, screens the input and checks the answer against its sources.',
       codeFirst:
-        'And I know where AI is not needed at all. In Yosan, rules read the amount, a question in another language is refused before any model runs, a repeated question on unchanged data is answered from a cache, and four fixed graders check every answer, so the model runs only where code cannot do the job.',
+        'And I know where AI is not needed at all. In Yosan, rules read the amount, a question in another language is refused before any model runs, a router in code answers advice, secrets and off-topic questions with a fixed reply, a repeated question on unchanged data is answered from a cache, and four fixed graders check every answer, so the model runs only where code cannot do the job.',
       measure: 'Then I measure it, and I publish where it falls short as well as where it works.',
     },
     workflow: {

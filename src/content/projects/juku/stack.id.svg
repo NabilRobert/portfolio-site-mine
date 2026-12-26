@@ -3,7 +3,7 @@
 <rect width="640" height="666" fill="#1a222c"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif">
 <text x="24" y="44" font-size="22" font-weight="700" fill="#ebd4c1">Susunan Juku secara keseluruhan</text>
-<text x="24" y="70" font-size="14.5" fill="#f9b288">Setiap pemanggilan alat melewati gateway keamanan</text>
+<text x="24" y="70" font-size="14.5" fill="#f9b288">Setiap tool call melewati gateway keamanan</text>
 <rect x="24" y="100" width="592" height="70" rx="8" fill="#ebd4c1"/>
 <text x="40" y="129" font-size="16.5" font-weight="700" fill="#1a222c">Ponsel pelajar</text>
 <text x="40" y="150" font-size="14.5" font-weight="400" fill="#1a222c">Halaman web yang ringan</text>
@@ -20,21 +20,21 @@
 <text x="250" y="302" font-size="14.5" font-weight="400" fill="#1a222c">Keiko, Nikki, Tadashi</text>
 <rect x="450" y="216" width="166" height="72" rx="8" fill="#f9b288"/>
 <text x="466" y="245" font-size="16.5" font-weight="700" fill="#1a222c">Model AI</text>
-<text x="466" y="266" font-size="14.5" font-weight="400" fill="#1a222c">melalui satu penyedia</text>
+<text x="466" y="266" font-size="14.5" font-weight="400" fill="#1a222c">melalui satu provider</text>
 <line x1="434" y1="252" x2="442" y2="252" stroke="#ebd4c1" stroke-width="2.5"/><path d="M440 246 L450 252 L440 258 Z" fill="#ebd4c1"/>
 <line x1="229" y1="322" x2="229" y2="343" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M223 342 L229 352 L235 342 Z" fill="#ebd4c1"/>
 <rect x="25.5" y="353.5" width="589" height="67" rx="8" fill="none" stroke="#eb3230" stroke-width="3"/>
 <text x="40" y="381" font-size="16.5" font-weight="700" fill="#ebd4c1">mcp-security-gateway</text>
-<text x="40" y="402" font-size="14.5" font-weight="400" fill="#ebd4c1">Kunci, daftar izin per agen, penyaringan, dan catatan audit</text>
+<text x="40" y="402" font-size="14.5" font-weight="400" fill="#ebd4c1">Kunci, daftar izin per agen, filter, dan catatan audit</text>
 <line x1="470" y1="410" x2="470" y2="431" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M464 430 L470 440 L476 430 Z" fill="#ebd4c1"/>
 <rect x="25" y="441" width="284" height="68" rx="8" fill="none" stroke="#2a4a84" stroke-width="2" stroke-dasharray="6 5"/>
 <text x="40" y="469" font-size="16.5" font-weight="700" fill="#ebd4c1">MCP-backbone</text>
-<text x="40" y="490" font-size="14.5" font-weight="400" fill="#ebd4c1">Login baca-saja, belum dipasang</text>
+<text x="40" y="490" font-size="14.5" font-weight="400" fill="#ebd4c1">Login read-only, belum dipasang</text>
 <rect x="330" y="440" width="286" height="70" rx="8" fill="#2a4a84"/>
 <text x="346" y="469" font-size="16.5" font-weight="700" fill="#ebd4c1">Server MCP Juku</text>
-<text x="346" y="490" font-size="14.5" font-weight="400" fill="#ebd4c1">Alat kamus; satu pelajar saja</text>
+<text x="346" y="490" font-size="14.5" font-weight="400" fill="#ebd4c1">Tool kamus; satu pelajar saja</text>
 <line x1="170" y1="510" x2="170" y2="519" stroke="#ebd4c1" stroke-width="2.5" stroke-dasharray="4 4"/>
 <path d="M164 518 L170 528 L176 518 Z" fill="#ebd4c1"/>
 <line x1="470" y1="498" x2="470" y2="519" stroke="#ebd4c1" stroke-width="2.5"/>
@@ -45,8 +45,8 @@
 <text x="40" y="578" font-size="14.5" font-weight="400" fill="#1a222c">JMdict, KANJIDIC2, Tatoeba</text>
 <rect x="330" y="528" width="286" height="70" rx="8" fill="#f9b288"/>
 <text x="346" y="557" font-size="16.5" font-weight="700" fill="#1a222c">Data pelajar</text>
-<text x="346" y="578" font-size="14.5" font-weight="400" fill="#1a222c">Kemajuan dan ingatan</text>
-<text x="24" y="620" font-size="14" fill="#ebd4c1">Jejak ke agent-observability jika dinyalakan; evaluasi memakai agent-eval-harness.</text>
+<text x="346" y="578" font-size="14.5" font-weight="400" fill="#1a222c">Kemajuan dan memory</text>
+<text x="24" y="620" font-size="14" fill="#ebd4c1">Trace ke agent-observability jika dinyalakan; evaluasi memakai agent-eval-harness.</text>
 <text x="24" y="650" font-size="13" fill="#f9b288">Sumber: juku-agents-ai, keputusan arsitektur.</text>
 </g>
 </svg>

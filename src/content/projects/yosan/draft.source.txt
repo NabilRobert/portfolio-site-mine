@@ -1,9 +1,10 @@
-draft.webp: a screenshot of Yosan's Ask page on a desktop, with a message read
-into a draft card, on synthetic data: made-up people and entries ("Sari
-Sample"), on a local stack (localhost).
+draft.webp: the Ask page on a desktop, with "kopi susu 35rb jam 8.15" read into
+a draft card, in English,
+on synthetic data: one made-up person, "Sari Sample", with 12 months of made-up
+entries, a made-up shop and made-up holdings, seeded into a throwaway local
+database (localhost).
 
-Copied unchanged from docs/images/yosan-draft-card.webp in the public
-repository https://github.com/NabilRobert/ava-finance-agent (commit 43a597c,
-on the branch fix/side-menu-and-small-fixes). WebP, 2000 x 1250. Checked
-before publishing: no domain, hostname, Telegram handle, token or real person
-on screen.
+Taken on 26 December 2026 from NabilRobert/ava-finance-agent, main at d34051e0,
+at 1440 x 900 CSS px and 2x (desktop-draft-card.png). Scaled to 2000 x 1250 and saved as WebP at
+quality 85. No other edits. Checked before publishing: no domain, hostname,
+Telegram handle, phone number, token or real person on screen.
