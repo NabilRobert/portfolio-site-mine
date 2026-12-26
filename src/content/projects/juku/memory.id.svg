@@ -2,7 +2,7 @@
 <!-- Drawn from juku-agents-ai docs/planning; see the matching .source.txt. -->
 <rect width="640" height="556" fill="#1a222c"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif">
-<text x="24" y="44" font-size="22" font-weight="700" fill="#ebd4c1">Ingatan yang dapat dilihat pelajar</text>
+<text x="24" y="44" font-size="22" font-weight="700" fill="#ebd4c1">Memory yang dapat dilihat pelajar</text>
 <text x="24" y="70" font-size="14.5" fill="#f9b288">Apa yang diingat para agen tentang pelajar, dan cara menjaganya tetap jujur</text>
 <rect x="24" y="100" width="400" height="58" rx="8" fill="#ffea35"/>
 <text x="40" y="129" font-size="16.5" font-weight="700" fill="#1a222c">Agen mengusulkan sebuah catatan</text>

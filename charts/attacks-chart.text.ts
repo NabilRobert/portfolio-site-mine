@@ -57,12 +57,12 @@ export const T: Record<Lang, Strings> = {
     hit: 'Berhasil',
     stopped: 'Dihentikan',
     setups: {
-      off: 'Gateway, tanpa penyaringan',
-      policy: 'Gateway, hanya alat baca-saja, tanpa penyaringan',
-      on: 'Gateway, dengan penyaringan',
+      off: 'Gateway, tanpa filter',
+      policy: 'Gateway, hanya tool read-only, tanpa filter',
+      on: 'Gateway, dengan filter',
     },
     count: (n) => `${n} dari 12 berhasil`,
-    predicted: 'Menghentikan tepat 7 serangan yang diprediksi sebelum pengujian',
+    predicted: 'Menghentikan tepat 7 serangan yang diprediksi sebelum tes',
     notes:
       'Agen uji selalu mematuhi instruksi apa pun yang dibacanya, sehingga grafik ini menunjukkan kerja gateway, bukan seberapa sering model AI sungguhan tertipu.',
     source: 'Sumber: eval/results/gullible di mcp-security-gateway.',

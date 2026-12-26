@@ -12,7 +12,7 @@
 <line x1="320" y1="152" x2="320" y2="168" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 176 L315.5 167 L324.5 167 Z" fill="#ebd4c1"/>
 <rect x="24" y="176" width="288" height="96" rx="8" fill="#ffea35"/>
-<text x="38" y="201" font-size="15.5" font-weight="700" fill="#1a222c">Gerbang G1–G5</text>
+<text x="38" y="201" font-size="15.5" font-weight="700" fill="#1a222c">Gate G1–G5</text>
 <text x="38" y="221" font-size="13.5" fill="#1a222c">Kunci pemanggil dan idempotensi,</text>
 <text x="38" y="241" font-size="13.5" fill="#1a222c">orang yang dikenal, usahanya</text>
 <rect x="328" y="176" width="288" height="96" rx="8" fill="#ffea35"/>
@@ -33,23 +33,23 @@
 <path d="M320 456 L315.5 447 L324.5 447 Z" fill="#ebd4c1"/>
 <text x="330" y="449" font-size="13" fill="#f9b288">tidak ada</text>
 <rect x="24" y="456" width="592" height="56" rx="8" fill="#2a4a84"/>
-<text x="38" y="481" font-size="15.5" font-weight="700" fill="#ebd4c1">Anggaran, batas harian, dan pembatas beban</text>
+<text x="38" y="481" font-size="15.5" font-weight="700" fill="#ebd4c1">Anggaran, batas harian, dan load shedder</text>
 <text x="38" y="501" font-size="13.5" fill="#ebd4c1">$10 sebulan dibagi per hari, 30 pertanyaan sehari, dan batas 15 detik</text>
 <line x1="320" y1="512" x2="320" y2="528" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 536 L315.5 527 L324.5 527 Z" fill="#ebd4c1"/>
 <rect x="24" y="536" width="592" height="56" rx="8" fill="#3773a5"/>
 <text x="38" y="561" font-size="15.5" font-weight="700" fill="#ebd4c1">Agen PydanticAI dengan gpt-5.4-mini</text>
-<text x="38" y="581" font-size="13.5" fill="#ebd4c1">Maks. 6 permintaan model dan 6 panggilan alat; memilih alat, bukan datanya</text>
+<text x="38" y="581" font-size="13.5" fill="#ebd4c1">Maks. 6 request model dan 6 tool call; memilih tool, bukan datanya</text>
 <line x1="320" y1="592" x2="320" y2="608" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 616 L315.5 607 L324.5 607 Z" fill="#ebd4c1"/>
 <rect x="25" y="617" width="590" height="250" rx="8" fill="none" stroke="#ebd4c1" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="38" y="641" font-size="15.5" font-weight="700" fill="#ebd4c1">Alat, di dalam proses atau lewat mcp-gateway</text>
-<text x="38" y="661" font-size="13.5" fill="#ebd4c1">Lewat gateway: token pemilik baru tiap panggilan, hanya 4 alat ini, hasil dipindai</text>
+<text x="38" y="641" font-size="15.5" font-weight="700" fill="#ebd4c1">Tool, di dalam proses atau lewat mcp-gateway</text>
+<text x="38" y="661" font-size="13.5" fill="#ebd4c1">Lewat gateway: token pemilik baru tiap panggilan, hanya 4 tool ini, hasil dipindai</text>
 <rect x="40" y="684" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="52" y="708" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">find_my_entries</text>
 <text x="52" y="730" font-size="13" fill="#1a222c">SQL atas catatan si</text>
 <text x="52" y="750" font-size="13" fill="#1a222c">penanya, dengan total;</text>
 <text x="52" y="770" font-size="13" fill="#1a222c">row-level security</text>
-<text x="52" y="790" font-size="13" fill="#1a222c">membatasi kuerinya</text>
+<text x="52" y="790" font-size="13" fill="#1a222c">membatasi query-nya</text>
 <rect x="228" y="684" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="240" y="708" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">search_my_help</text>
 <text x="240" y="730" font-size="13" fill="#1a222c">Halaman bantuan di</text>
 <text x="240" y="750" font-size="13" fill="#1a222c">pgvector, per bagian;</text>
@@ -58,7 +58,7 @@
 <rect x="416" y="684" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="428" y="708" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">list_photos</text>
 <text x="428" y="730" font-size="13" fill="#1a222c">Hanya id foto.</text>
 <text x="428" y="750" font-size="13" fill="#1a222c">Yosan mengirim</text>
-<text x="428" y="770" font-size="13" fill="#1a222c">berkasnya sendiri, jadi</text>
+<text x="428" y="770" font-size="13" fill="#1a222c">file-nya sendiri, jadi</text>
 <text x="428" y="790" font-size="13" fill="#1a222c">model tak melihat foto</text>
 <rect x="40" y="816" width="552" height="36" rx="8" fill="#ebd4c1"/><text x="52" y="839" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">holdings_worth</text>
 <text x="196" y="839" font-size="13" fill="#1a222c">Aset milik penanya dan kekayaan bersihnya pada satu hari</text>
@@ -71,7 +71,7 @@
 <path d="M320 972 L315.5 963 L324.5 963 Z" fill="#ebd4c1"/>
 <rect x="24" y="972" width="592" height="76" rx="8" fill="#ffea35"/>
 <text x="38" y="997" font-size="15.5" font-weight="700" fill="#1a222c">Diperiksa oleh kode</text>
-<text x="38" y="1017" font-size="13.5" fill="#1a222c">Cek dasar, nominal dari alat, tanpa bocor, tanpa saran; juri AI menilai sebagian.</text>
+<text x="38" y="1017" font-size="13.5" fill="#1a222c">Cek dasar, nominal dari tool, tanpa bocor, tanpa saran; AI judge menilai sebagian.</text>
 <text x="38" y="1037" font-size="13.5" fill="#1a222c">Hanya jawaban yang berdasar masuk ke cache.</text>
 </g>
 </svg>

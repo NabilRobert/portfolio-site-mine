@@ -2,8 +2,8 @@
 <!-- Drawn from systems-monitoring main (README, docs); see the matching .source.txt. -->
 <rect width="640" height="696" fill="#1a222c"/>
 <g font-family="'Helvetica Neue', Helvetica, Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif">
-<text x="24" y="44" font-size="22" font-weight="700" fill="#ebd4c1">Dibangun dalam irisan</text>
-<text x="24" y="70" font-size="14.5" fill="#f9b288">Setiap irisan berjalan utuh, dari sinyal hingga pesan di ponsel</text>
+<text x="24" y="44" font-size="22" font-weight="700" fill="#ebd4c1">Dibangun dalam slice</text>
+<text x="24" y="70" font-size="14.5" fill="#f9b288">Setiap slice berjalan utuh, dari sinyal hingga pesan di ponsel</text>
 <rect x="486" y="26" width="130" height="26" rx="4" fill="none" stroke="#ffea35" stroke-width="2"/>
 <text x="551" y="44" font-size="12.5" font-weight="700" letter-spacing="1.5" text-anchor="middle" fill="#ffea35">DALAM PROSES</text>
 <circle cx="42" cy="112" r="16" fill="#ffea35" stroke="#ffea35" stroke-width="3"/>
@@ -13,14 +13,14 @@
 <text x="74" y="128" font-size="13.5" fill="#f9b288">Masalah, kebutuhan, keputusan</text>
 <circle cx="42" cy="162" r="16" fill="#ffea35" stroke="#ffea35" stroke-width="3"/>
 <text x="42" y="167.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1a222c">1</text>
-<text x="74" y="158" font-size="15.5" font-weight="700" fill="#ebd4c1">Peringatan keamanan  </text>
+<text x="74" y="158" font-size="15.5" font-weight="700" fill="#ebd4c1">Alert keamanan  </text>
 <text x="616" y="158" font-size="12.5" font-weight="700" letter-spacing="1" text-anchor="end" fill="#ffea35">SELESAI</text>
 <text x="74" y="178" font-size="13.5" fill="#f9b288">Login, sudo, dan port baru, beserta uji</text>
 <circle cx="42" cy="212" r="16" fill="#ffea35" stroke="#ffea35" stroke-width="3"/>
 <text x="42" y="217.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1a222c">2</text>
 <text x="74" y="208" font-size="15.5" font-weight="700" fill="#ebd4c1">Pemasangan di server</text>
 <text x="616" y="208" font-size="12.5" font-weight="700" letter-spacing="1" text-anchor="end" fill="#ffea35">SELESAI</text>
-<text x="74" y="228" font-size="13.5" fill="#f9b288">Setiap peringatan dipicu sekali secara manual</text>
+<text x="74" y="228" font-size="13.5" fill="#f9b288">Setiap alert dipicu sekali secara manual</text>
 <circle cx="42" cy="262" r="16" fill="#ffea35" stroke="#ffea35" stroke-width="3"/>
 <text x="42" y="267.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1a222c">3</text>
 <text x="74" y="258" font-size="15.5" font-weight="700" fill="#ebd4c1">Metrik dan probe</text>
@@ -28,16 +28,16 @@
 <text x="74" y="278" font-size="13.5" fill="#f9b288">Waktu aktif, sertifikat, memori, disk, SLO ketersediaan</text>
 <circle cx="42" cy="312" r="16" fill="#ffea35" stroke="#ffea35" stroke-width="3"/>
 <text x="42" y="317.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1a222c">4</text>
-<text x="74" y="308" font-size="15.5" font-weight="700" fill="#ebd4c1">Galat</text>
+<text x="74" y="308" font-size="15.5" font-weight="700" fill="#ebd4c1">Error</text>
 <text x="616" y="308" font-size="12.5" font-weight="700" letter-spacing="1" text-anchor="end" fill="#ffea35">SELESAI</text>
-<text x="74" y="328" font-size="13.5" fill="#f9b288">GlitchTip gagal di batas memori; cadangannya dipakai</text>
+<text x="74" y="328" font-size="13.5" fill="#f9b288">GlitchTip gagal di batas memori; fallback-nya dipakai</text>
 <line x1="24" y1="362" x2="616" y2="362" stroke="#f9b288" stroke-width="2" stroke-dasharray="6 5"/>
 <rect x="64" y="348" width="512" height="30" rx="4" fill="#1a222c"/>
 <text x="320" y="368" font-size="14" font-weight="700" text-anchor="middle" fill="#f9b288">Titik periksa: Server dipantau sebelum pengguna pertama Juku</text>
 <circle cx="42" cy="410" r="16" fill="none" stroke="#ffea35" stroke-width="3"/>
 <text x="42" y="415.5" font-size="14" font-weight="700" text-anchor="middle" fill="#ffea35">5</text>
 <text x="74" y="406" font-size="15.5" font-weight="700" fill="#ebd4c1">SLO Juku</text>
-<text x="74" y="426" font-size="13.5" fill="#f9b288">Anggaran galat dan peringatan laju pemakaian</text>
+<text x="74" y="426" font-size="13.5" fill="#f9b288">Error budget dan alert laju pemakaian</text>
 <circle cx="42" cy="460" r="16" fill="none" stroke="#ffea35" stroke-width="3"/>
 <text x="42" y="465.5" font-size="14" font-weight="700" text-anchor="middle" fill="#ffea35">6</text>
 <text x="74" y="456" font-size="15.5" font-weight="700" fill="#ebd4c1">Sinyal khas AI</text>
@@ -51,7 +51,7 @@
 <text x="74" y="556" font-size="15.5" font-weight="700" fill="#ebd4c1">Penulisan</text>
 <text x="74" y="576" font-size="13.5" fill="#f9b288">Panduan, laporan bulanan, postmortem</text>
 <rect x="24" y="610" width="3" height="20" fill="#ebd4c1"/>
-<text x="38" y="626" font-size="14" fill="#ebd4c1">Semuanya tanpa biaya. Irisan 5 hingga 8 menunggu hingga Juku berjalan.</text>
+<text x="38" y="626" font-size="14" fill="#ebd4c1">Semuanya tanpa biaya. Slice 5 hingga 8 menunggu hingga Juku berjalan.</text>
 <text x="24" y="680" font-size="13" fill="#f9b288">Sumber: systems-monitoring, slice-plan.md dan README (main).</text>
 </g>
 </svg>
