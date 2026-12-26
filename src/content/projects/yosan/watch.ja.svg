@@ -53,7 +53,7 @@
 <line x1="520" y1="356" x2="520" y2="372" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M520 380 L515.5 371 L524.5 371 Z" fill="#ebd4c1"/>
 <rect x="424" y="380" width="192" height="96" rx="8" fill="#eb3230"/>
-<text x="438" y="405" font-size="15.5" font-weight="700" fill="#ebd4c1">Telegramの警告</text>
+<text x="438" y="405" font-size="15.5" font-weight="700" fill="#ebd4c1">Telegramアラート</text>
 <text x="438" y="425" font-size="13.5" fill="#ebd4c1">管理者だけに。</text>
 <text x="438" y="445" font-size="13.5" fill="#ebd4c1">ジョブ名とエラー</text>
 <text x="438" y="465" font-size="13.5" fill="#ebd4c1">の種類、本文なし</text>

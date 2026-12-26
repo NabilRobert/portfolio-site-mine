@@ -33,7 +33,7 @@
 <path d="M320 456 L315.5 447 L324.5 447 Z" fill="#ebd4c1"/>
 <text x="330" y="449" font-size="13" fill="#f9b288">ない場合</text>
 <rect x="24" y="456" width="592" height="56" rx="8" fill="#2a4a84"/>
-<text x="38" y="481" font-size="15.5" font-weight="700" fill="#ebd4c1">予算、1日の上限、負荷制御</text>
+<text x="38" y="481" font-size="15.5" font-weight="700" fill="#ebd4c1">予算、1日の上限、ロードシェディング</text>
 <text x="38" y="501" font-size="13.5" fill="#ebd4c1">月10ドルを日割りで、1日30問まで。15秒の基準を過ぎそうなら断ります</text>
 <line x1="320" y1="512" x2="320" y2="528" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 536 L315.5 527 L324.5 527 Z" fill="#ebd4c1"/>
@@ -71,7 +71,7 @@
 <path d="M320 972 L315.5 963 L324.5 963 Z" fill="#ebd4c1"/>
 <rect x="24" y="972" width="592" height="76" rx="8" fill="#ffea35"/>
 <text x="38" y="997" font-size="15.5" font-weight="700" fill="#1a222c">コードで確認</text>
-<text x="38" y="1017" font-size="13.5" fill="#1a222c">根拠の確認、金額がツール由来か、漏えいや助言がないか。一部はAIの審査員も採点。</text>
+<text x="38" y="1017" font-size="13.5" fill="#1a222c">根拠の確認、金額がツール由来か、漏えいや助言がないか。一部はAIジャッジも採点。</text>
 <text x="38" y="1037" font-size="13.5" fill="#1a222c">根拠のある回答だけをキャッシュします。</text>
 </g>
 </svg>
