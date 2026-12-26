@@ -76,6 +76,30 @@ Vitest) is the one Arthur uses across his projects.
   text, but needs a new dependency and every component made safe to run
   outside a browser.
 
+### Fonts: Cinzel, Nunito and Zen Maru Gothic through Fontsource
+
+- **Does:** the sky redesign's type (see design-notes.md), imported in
+  `src/main.ts` from `@fontsource-variable/cinzel`,
+  `@fontsource-variable/nunito` and `@fontsource/zen-maru-gothic`.
+- **Replaced:** Archivo, through `@fontsource-variable/archivo`.
+- **Why:** classical capitals for the fantasy headlines and a rounded text
+  face that stays easy to read, with a rounded Japanese face to match. All
+  are SIL Open Font License 1.1 and self-hosted as before, and Zen Maru
+  Gothic's Unicode-range split keeps Japanese pages light.
+- **Weighed against:** keeping Archivo (its wide grotesque capitals fit the
+  magazine look, not the fantasy one) and leaving Japanese to the system
+  gothic (its square forms clash with the rounded Latin text).
+
+### Scroll animations: CSS scroll timelines
+
+- **Does:** pans the sky picture with the page's scroll
+  (`animation-timeline: scroll()`) and turns each project card as it comes
+  into view (`animation-timeline: view()`), in `src/styles/motion.css`.
+- **Why:** no JavaScript and no dependency; browsers without support, and
+  visitors who prefer reduced motion, simply get a still sky and plain cards.
+- **Weighed against:** GSAP ScrollTrigger (a dependency for two effects) and
+  a scroll listener (code to throttle and test for the same result).
+
 ## Declined
 
 ### vue-i18n for interface strings
