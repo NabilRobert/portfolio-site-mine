@@ -31,7 +31,7 @@ npm run check
 | `src/views/`              | One component per route: home, all projects, a project, not found.                                            |
 | `src/components/`         | `layout/` (masthead, footer), `sections/` (page sections), `ui/` (cards, links, tour stops).                   |
 | `src/router/`             | Routes, with `/ja` and `/id` prefixes for the other languages.                                                |
-| `src/styles/`             | The palette and type (`theme.css`), base styles (`main.css`) and write-up styles (`prose.css`).               |
+| `src/styles/`             | The palette and type (`theme.css`), base styles (`main.css`), write-up styles (`prose.css`) and scroll animations (`motion.css`). |
 | `build/`                  | The Vite plugins that turn Markdown into data, check it against the schema, drop drafts, and write the sitemap and each page's HTML. |
 | `charts/`                 | The result charts as Vega-Lite specs; `npm run charts` draws them into the project folders.                  |
 | `tests/`                  | Content, component, chart and site tests (Vitest).                                                            |

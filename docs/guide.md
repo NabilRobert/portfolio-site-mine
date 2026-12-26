@@ -13,7 +13,7 @@ pages happens without a full reload. It comes in three languages: English at
 `/`, Japanese under `/ja` and Indonesian under `/id`.
 
 Every project is a folder of files, not code. The home page starts with who
-the author is and how to reach him, then shows a cover for each project; a project's page has its write-up and a guided tour of its
+the author is and how to reach him, then shows a card for each project; a project's page has its write-up and a guided tour of its
 screenshots and charts. Nothing is fetched from a server or a database: the
 build turns the content into files that a static web host can serve.
 
@@ -123,7 +123,14 @@ ones, then those in progress or planned. `ProjectGrid` shows a `ProjectCard`
 for each. No details are downloaded for it. `src/views/ProjectsView.vue`
 groups every project by category instead (`getProjectsByCategory`), without
 the about section. The header (`SiteHeader`) shows the email address and the
-CV on every page.
+CV on every page. The home page's h1 is the author's name in `AboutSection`;
+on other pages the header shows the name as a link home.
+
+Behind every page sits a painted sky (`src/components/layout/SkyBackdrop.vue`,
+picture in `src/assets/sky/`). It stays fixed while the page scrolls, and
+`src/styles/motion.css` pans it from the top of the painting to the bottom as
+the reader goes down the page. Text never sits straight on the sky: it is on
+parchment panels, plaques or the navy header.
 
 An address that matches no route shows `src/views/NotFoundView.vue`. It is
 always in English, even under `/ja`, because the route that catches these
@@ -167,11 +174,23 @@ built here.
   `useLocale` (the current language and its strings) and `usePageHead` (the
   page's head).
 - **Tailwind tokens:** the named colours and fonts in `src/styles/theme.css`
-  (`ink`, `cream`, `yellow`, …), used in class names such as `text-cream` or
-  `bg-ink`. Tailwind's own colours are switched off, so only these exist.
+  (`navy`, `parchment`, `gold`, `azure`, …), used in class names such as
+  `text-navy` or `bg-parchment`. Tailwind's own colours are switched off, so
+  only these exist.
 - **Utilities:** the site's own Tailwind classes, also in `theme.css`:
-  `eyebrow` (small spaced capitals), `display` (wide capitals) and `frame`
-  (the page's width and margins).
+  `eyebrow` (small spaced capitals), `display` (Cinzel capitals), `frame`
+  (the page's width and margins), `panel` (a parchment card with a gold edge)
+  and `ornate` (gold corner pieces on a panel; it needs `relative`).
+- **Card frame:** the metal round a project card's cover, like a collectible
+  card's rarity: gold for "Start here", silver for the other finished work,
+  bronze for work in progress (`src/components/ui/cardFrame.ts`). On the All
+  projects page, where groups are categories, each card takes it from its own
+  status.
+- **Scroll animations:** the sky's pan and the card turning over from its
+  back as it comes into view (`src/styles/motion.css`). They run on the
+  browser's scroll position, with no JavaScript, and only where the browser
+  supports scroll-driven animations and the visitor has not asked for reduced
+  motion; everyone else sees a still sky and plain cards.
 - **Draft and published:** a project with `draft: true` in its front matter
   appears in `npm run dev`, tagged "Draft, not published", and is left out of
   production builds. Removing the line from all three files publishes it.
@@ -189,8 +208,8 @@ built here.
 - **Status:** the label on a project page, such as "Live", "CI" or "In review".
   The allowed values are in `src/content/constants.ts` (`statuses`); each needs
   a label in every language.
-- **Cover:** the 5:7 picture for a project (`cover.svg`). Covers are drawn by
-  hand as SVG, in the site's palette, with the lettering (Cinzel, and Noto
+- **Cover:** the 5:7 picture for a project (`cover.svg`), shown inside the
+  card frame. Covers are drawn by hand as SVG, with the lettering (Cinzel, and Noto
   Serif JP for kanji) converted to outlines so they need no font files. There
   is no cover generator in this repository; edit the SVG.
 - **Source record:** a `<name>.source.txt` beside every image, saying where it
@@ -257,10 +276,14 @@ See the table in the [README](../README.md). In short: content in
   `charts/<name>.text.ts`. Add a new chart to the `charts` list in
   `charts/render.ts`. Then run `npm run charts` and commit the SVGs it writes.
   A new chart also needs a `.source.txt` and a `screenshots:` entry.
-- **Change the palette or fonts:** `src/styles/theme.css`. The chart colours
+- **Change the palette or fonts:** `src/styles/theme.css`; the fonts are
+  loaded in `src/main.ts` from Fontsource packages. The chart colours
   are in `charts/theme.ts` (`C`); after changing them, run `npm run charts`.
   The contrast notes at the top of `theme.css` say which colours are dark or
   light enough for text.
+- **Change the sky:** replace `src/assets/sky/sky.webp` and update its
+  `sky.source.txt`. If the new picture has a different shape, change the
+  width and height in `SkyBackdrop.vue` and the `94vh` in `motion.css`.
 - **Add a page:** add a view in `src/views/` that calls `usePageHead`, add it
   to `pageRoutes` in `src/router/index.ts` (it then exists in all three
   languages), add its strings to the locale files, give it a title and
