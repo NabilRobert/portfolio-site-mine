@@ -10,6 +10,7 @@ coverAlt: "イラスト：メッセージと、チェックとバツの付いた
 links:
   - { label: リポジトリ, href: "https://github.com/NabilRobert/ava-finance-agent", primary: true }
   - { label: Webアプリ, href: "https://yosanapp.my.id" }
+  - { label: "ケーススタディ（PDF、英語）", href: "/yosan-case-study-nabil-robert.pdf" }
   - { label: 実地テスト, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/real-runs.md" }
   - { label: ベンチマーク, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/benchmark.md" }
 screenshots:

@@ -274,6 +274,9 @@ See the table in the [README](../README.md). In short: content in
   empty contact value is left out of the page.
 - **Replace the CV:** put the PDF in `public/`. If its name changes, update
   `cv` in `src/content/profile.ts`; a test checks the file exists.
+- **Attach a PDF to a project:** put it in `public/` and add a link to
+  `/<name>.pdf` under `links:` in all three Markdown files, saying in the
+  label when the PDF is only in English. A test checks the file exists.
 - **Change the site's title or description:** `meta` in the locale files, and
   the same English text in `index.html` (a test checks they match).
 - **Before committing:** run `npm run check`. It runs the type check, ESLint

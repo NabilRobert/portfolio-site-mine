@@ -10,6 +10,7 @@ coverAlt: "Ilustrasi: sebuah ponsel yang menampilkan pesan dan kartu draf dengan
 links:
   - { label: Repositori, href: "https://github.com/NabilRobert/ava-finance-agent", primary: true }
   - { label: Aplikasi web, href: "https://yosanapp.my.id" }
+  - { label: "Studi kasus (PDF, bahasa Inggris)", href: "/yosan-case-study-nabil-robert.pdf" }
   - { label: Uji nyata, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/real-runs.md" }
   - { label: Benchmark, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/benchmark.md" }
 screenshots:

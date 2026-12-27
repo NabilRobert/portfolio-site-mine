@@ -35,7 +35,7 @@ npm run check
 | `build/`                  | The Vite plugins that turn Markdown into data, check it against the schema, drop drafts, and write the sitemap and each page's HTML. |
 | `charts/`                 | The result charts as Vega-Lite specs; `npm run charts` draws them into the project folders.                  |
 | `tests/`                  | Content, component, chart and site tests (Vitest).                                                            |
-| `public/`                 | Files served as they are: the favicon, the touch icon and the CV.                                             |
+| `public/`                 | Files served as they are: the favicon, the touch icon, the CV and case-study PDFs.                            |
 | `docs/planning/`          | Design notes and the record of library decisions.                                                             |
 
 ## Common changes

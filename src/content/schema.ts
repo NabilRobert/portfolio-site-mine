@@ -4,9 +4,12 @@
 import { z } from 'zod'
 import { categories, statuses } from './constants.ts'
 
+/** Another site, or a PDF in `public/`, written as `/name.pdf`. */
+const LINK_TARGET = /^(https:\/\/|\/[\w-]+\.pdf$)/
+
 const link = z.strictObject({
   label: z.string().min(1),
-  href: z.string().startsWith('https://', 'links must use https://'),
+  href: z.string().regex(LINK_TARGET, 'links must use https://, or name a PDF in public/ as /name.pdf'),
   primary: z.boolean().optional(),
 })
 

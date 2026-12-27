@@ -10,6 +10,7 @@ coverAlt: "Illustration: a phone showing a message and a draft card with a tick 
 links:
   - { label: Repository, href: "https://github.com/NabilRobert/ava-finance-agent", primary: true }
   - { label: Web app, href: "https://yosanapp.my.id" }
+  - { label: "Case study (PDF)", href: "/yosan-case-study-nabil-robert.pdf" }
   - { label: Real runs, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/real-runs.md" }
   - { label: Benchmark, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/benchmark.md" }
 screenshots:
