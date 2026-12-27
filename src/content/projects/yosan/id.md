@@ -1,10 +1,10 @@
 ---
 title: "Yosan: asisten keuangan di Telegram, WhatsApp, dan web, beserta pipeline yang mengawasinya"
 pitch: "Asisten keuangan: kamu memberi tahu pengeluaranmu, bertanya tentang catatanmu sendiri, dan melihat apa yang kamu miliki dan utangkan."
-summary: Asisten keuangan untuk uang pribadi dan usaha kecil yang menyimpan catatan hanya setelah kamu konfirmasi, menjawab pertanyaan dari catatanmu sendiri, dan mencatat apa yang kamu miliki, dengan pipeline data yang mengawasi seberapa baik ia menjawab. Masih dikembangkan.
+summary: Asisten keuangan untuk uang pribadi dan usaha kecil yang menyimpan catatan hanya setelah kamu konfirmasi, menjawab pertanyaan dari catatanmu sendiri, dan mencatat apa yang kamu miliki, dengan pipeline data yang mengawasi seberapa baik ia menjawab. Sudah live sejak 26 Desember 2026.
 category: portfolio
 order: 15
-status: wip
+status: live
 stack: Python · FastAPI · PydanticAI · Postgres · pgvector · Vue 3 · TypeScript · WAHA · dlt · dbt · DuckDB · Dagster · OpenTelemetry
 coverAlt: "Ilustrasi: sebuah ponsel yang menampilkan pesan dan kartu draf dengan tanda centang dan silang, tersambung lewat pipa yang melewati tiga stasiun ke dashboard berisi diagram batang, di bawah tulisan “Yosan”, dengan keterangan “A finance assistant”, dan tulisan “Pipeline” di bagian bawah."
 links:
@@ -91,7 +91,7 @@ Yosan (予算, “anggaran”), yang diberi nama sandi Project Ava saat masih di
 - **Apa yang kamu miliki dan utangkan:** aset dan utang, kekayaan bersih, porsi likuid dan tidak likuid, dan garis riwayat, dengan harga yang diambil setiap 6 jam. Google Sheet milik orang itu sendiri bisa dijaga tetap terbaru, dengan laju 50 panggilan per menit. Yosan tidak pernah menyarankan siapa pun untuk membeli, menjual, atau menahan, dan sebuah aturan, sebuah grader, dan satu set pertanyaan pancingan memeriksanya (D56).
 - **Mode usaha:** usaha kecil punya pembukuan dan percakapan Ask sendiri. Hanya admin yang membuat usaha, dan pemiliknya menyetujui setiap anggota yang meminta bergabung lewat link undangan.
 - **Aturan privasi:** Yosan menggantikan [pencatat keuangan WhatsApp](https://github.com/NabilRobert/financed-the-tracker) yang dibangun sebelumnya, kini dibekukan, dan mengambil alih 17 aturan privasi dan keamanannya (D38). Tidak ada yang disimpan tentang pendatang baru sampai mereka menyetujui perjanjian pengguna. Sejak D78, pendatang baru langsung bisa masuk setelah menyetujuinya, admin diberi tahu, dan Blokir menutup akunnya lalu menghapusnya seminggu kemudian kecuali blokirnya dibuka. Seseorang bisa menjeda akunnya dan tetap bisa membaca, mengoreksi, mengekspor, dan menghapus. Foto dienkripsi, row-level security Postgres menjadi tembok kedua di belakang filter pemilik setiap query, penghapusan bisa dibatalkan selama 3 hari, dan backup dienkripsi dengan latihan pemulihan.
-- **Status:** masih dikembangkan. Yosan, bot, aplikasi web, layanan WhatsApp, pipeline, dan target BigQuery sudah dibangun. Masuk lewat email, pendaftaran di web, dan kotak laporan sudah dibangun di balik pengaturan yang mati secara bawaan. Ada lebih dari 4.600 tes Python, 1.035 tes web, dan 44 perjalanan browser yang dijalankan di Chromium dan WebKit. Pengukurannya memakai data sintetis: eval suite dan benchmark berjalan pada orang dan catatan rekaan, dan 200 uji nyata berupa pertanyaan yang sudah disiapkan. Pipeline-nya juga direncanakan sebagai proyek akhir Data Engineering Zoomcamp.
+- **Status:** sudah di-deploy. Yosan 1.0 live pada 26 Desember 2026 sebagai aplikasi web, bot Telegram, dan obrolan WhatsApp, dalam bahasa Indonesia, Inggris, dan Jepang, dan terus diperbarui sejak itu. Versi 1.2 sedang dikerjakan. Pipeline dan target BigQuery sudah dibangun. Masuk lewat email, pendaftaran di web, dan kotak laporan sudah dibangun di balik pengaturan yang mati secara bawaan. Ada lebih dari 4.600 tes Python, 1.035 tes web, dan 44 perjalanan browser yang dijalankan di Chromium dan WebKit. Pengukurannya memakai data sintetis: eval suite dan benchmark berjalan pada orang dan catatan rekaan, dan 200 uji nyata berupa pertanyaan yang sudah disiapkan. Pipeline-nya juga direncanakan sebagai proyek akhir Data Engineering Zoomcamp.
 
 ## Cara Yosan menjawab pertanyaan
 

@@ -1,10 +1,10 @@
 ---
 title: "Yosan: a finance assistant on Telegram, WhatsApp and the web, and the pipeline that watches it"
 pitch: "A money assistant: you tell it what you spent, ask it about your own records, and see what you own and owe."
-summary: A finance assistant for personal and small-business money that saves entries only when you confirm them, answers questions from your own records, and keeps track of what you own, with a data pipeline that watches how well it answers. In progress.
+summary: A finance assistant for personal and small-business money that saves entries only when you confirm them, answers questions from your own records, and keeps track of what you own, with a data pipeline that watches how well it answers. Live since 26 December 2026.
 category: portfolio
 order: 15
-status: wip
+status: live
 stack: Python · FastAPI · PydanticAI · Postgres · pgvector · Vue 3 · TypeScript · WAHA · dlt · dbt · DuckDB · Dagster · OpenTelemetry
 coverAlt: "Illustration: a phone showing a message and a draft card with a tick and a cross, joined by a pipe through three stations to a dashboard of bars, under the word “Yosan”, captioned “A finance assistant”, with “Pipeline” spelled out below."
 links:
@@ -91,7 +91,7 @@ Yosan (予算, “budget”), codenamed Project Ava while it was in early produc
 - **What you own and owe:** holdings and debts, net worth, liquid and non-liquid shares, and a history line, with prices fetched every 6 hours. A Google Sheet of the person’s own can be kept up to date, paced at 50 calls a minute. Yosan never advises anyone to buy, sell or hold, and a rule, a grader and a set of bait questions check that (D56).
 - **Business mode:** a small business keeps its own books and its own Ask conversation. Only the admin creates a business, and its owner approves each member who asks to join through an invite link.
 - **Privacy rules:** Yosan replaces [the WhatsApp finance tracker](https://github.com/NabilRobert/financed-the-tracker) built before it, now frozen, and takes over its 17 privacy and safety rules (D38). Nothing is kept about a newcomer until they accept the user agreement. Since D78, a newcomer is let in once they accept it, the admin is told, and a Block shuts the account and deletes it a week later unless it is unblocked. A person can pause their account and still read, correct, export and delete. Photos are encrypted, Postgres row-level security is a second wall behind each query’s owner filter, a deletion can be undone for 3 days, and backups are encrypted with a restore drill.
-- **Status:** in progress. Yosan, the bot, the web app, the WhatsApp service, the pipeline and the BigQuery target are built. Email sign-in, sign-up on the web and a reports inbox are built behind settings that are off by default. It has more than 4,600 Python tests, 1,035 web tests and 44 browser journeys run in Chromium and WebKit. Its measurements use synthetic data: the eval suite and the benchmark run on made-up people and entries, and the 200 real runs were scripted questions. The pipeline is also planned as the capstone of the Data Engineering Zoomcamp.
+- **Status:** deployed. Yosan 1.0 went live on 26 December 2026 as a web app, a Telegram bot and a WhatsApp chat, in Indonesian, English and Japanese, and it has been updated since. Version 1.2 is in progress. The pipeline and the BigQuery target are built. Email sign-in, sign-up on the web and a reports inbox are built behind settings that are off by default. It has more than 4,600 Python tests, 1,035 web tests and 44 browser journeys run in Chromium and WebKit. Its measurements use synthetic data: the eval suite and the benchmark run on made-up people and entries, and the 200 real runs were scripted questions. The pipeline is also planned as the capstone of the Data Engineering Zoomcamp.
 
 ## How Yosan answers a question
 
