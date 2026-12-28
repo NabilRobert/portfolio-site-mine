@@ -23,7 +23,7 @@
 <path d="M320 296 L315.5 287 L324.5 287 Z" fill="#ebd4c1"/>
 <rect x="24" y="296" width="592" height="56" rx="8" fill="#ffea35"/>
 <text x="38" y="321" font-size="15.5" font-weight="700" fill="#1a222c">ルーター（コード）</text>
-<text x="38" y="341" font-size="13.5" fill="#1a222c">助言・秘密・話題外・雑談には決まった返答。モデルは使いません</text>
+<text x="38" y="341" font-size="13.5" fill="#1a222c">決まった返答、使い方、お金の簡単な合計。モデルは使いません</text>
 <line x1="320" y1="352" x2="320" y2="368" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 376 L315.5 367 L324.5 367 Z" fill="#ebd4c1"/>
 <rect x="24" y="376" width="592" height="56" rx="8" fill="#f9b288"/>
@@ -51,10 +51,10 @@
 <text x="52" y="770" font-size="13" fill="#1a222c">返します。行レベル</text>
 <text x="52" y="790" font-size="13" fill="#1a222c">セキュリティで限定</text>
 <rect x="228" y="684" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="240" y="708" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">search_my_help</text>
-<text x="240" y="730" font-size="13" fill="#1a222c">pgvectorのヘルプ。</text>
-<text x="240" y="750" font-size="13" fill="#1a222c">見出しごとに分割し、</text>
-<text x="240" y="770" font-size="13" fill="#1a222c">text-embedding-3-small</text>
-<text x="240" y="790" font-size="13" fill="#1a222c">で近い3件を返します</text>
+<text x="240" y="730" font-size="13" fill="#1a222c">ヘルプページ全体を</text>
+<text x="240" y="750" font-size="13" fill="#1a222c">返します（個人用か</text>
+<text x="240" y="770" font-size="13" fill="#1a222c">事業用）。短いので</text>
+<text x="240" y="790" font-size="13" fill="#1a222c">検索は不要です</text>
 <rect x="416" y="684" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="428" y="708" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">list_photos</text>
 <text x="428" y="730" font-size="13" fill="#1a222c">写真のIDだけ。</text>
 <text x="428" y="750" font-size="13" fill="#1a222c">ファイルはYosanが</text>
@@ -72,6 +72,6 @@
 <rect x="24" y="972" width="592" height="76" rx="8" fill="#ffea35"/>
 <text x="38" y="997" font-size="15.5" font-weight="700" fill="#1a222c">コードで確認</text>
 <text x="38" y="1017" font-size="13.5" fill="#1a222c">根拠の確認、金額がツール由来か、漏えいや助言がないか。一部はAIジャッジも採点。</text>
-<text x="38" y="1037" font-size="13.5" fill="#1a222c">根拠のある回答だけをキャッシュします。</text>
+<text x="38" y="1037" font-size="13.5" fill="#1a222c">引用と数字の確認に通った回答だけをキャッシュします。</text>
 </g>
 </svg>

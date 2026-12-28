@@ -97,7 +97,7 @@ export default {
       },
       yosan: {
         part: 'Produk di atasnya',
-        line: 'Model bisa salah angka. Aturan, bukan model, yang membaca nominal. Jawabannya berasal dari retrieval atas data orang itu sendiri: SQL atas catatannya dan vector search atas halaman bantuan, di balik tool MCP, dan sebuah pemeriksaan memastikan setiap catatan yang dikutip berasal dari tool itu.',
+        line: 'Model bisa salah angka. Aturan, bukan model, yang membaca nominal. Jawabannya berasal dari retrieval atas data orang itu sendiri: SQL atas catatannya, di balik tool MCP, dan sebuah pemeriksaan memastikan setiap catatan yang dikutip berasal dari tool itu.',
       },
       'systems-monitoring': {
         part: 'Menjaganya tetap berjalan',

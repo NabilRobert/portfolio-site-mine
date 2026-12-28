@@ -87,7 +87,7 @@ export default {
       },
       yosan: {
         part: 'A product on top',
-        line: 'A model can get numbers wrong. Rules, not a model, read the amounts. Answers come from retrieval over the person’s own data: SQL over their entries and vector search over the help pages, behind MCP tools, and a check confirms that every cited entry came from those tools.',
+        line: 'A model can get numbers wrong. Rules, not a model, read the amounts. Answers come from retrieval over the person’s own data: SQL over their entries, behind MCP tools, and a check confirms that every cited entry came from those tools.',
       },
       'systems-monitoring': {
         part: 'Keeping it running',
