@@ -48,7 +48,7 @@ export default {
         'Dengan filter gateway saya aktif, serangan tertanam pada agen uji yang menuruti apa pun yang dibacanya turun dari 12 dari 12 yang berhasil menjadi 5 dari 12.',
       pitstop: 'Workflow agen yang berjalan tanpa diawasi selama sekitar sebelas minggu, dengan data iklan sintetis.',
       yosan:
-        'Pada asisten keuangan yang masih saya bangun, uji offline 32 pertanyaan yang masing-masing ditanyakan tiga kali, dengan model yang dipakainya saat itu, menjawab benar 81 dari 81 jawaban yang bisa diperiksa, dan ke-96 jawaban hanya mengutip catatan dari tool. Data sintetis.',
+        'Pada asisten keuangan buatan saya yang kini sudah live, uji offline 32 pertanyaan yang masing-masing ditanyakan tiga kali, dengan model yang dipakainya saat itu, menjawab benar 81 dari 81 jawaban yang bisa diperiksa, dan ke-96 jawaban hanya mengutip catatan dari tool. Data sintetis.',
     },
   },
   approach: {

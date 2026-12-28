@@ -1,15 +1,16 @@
 ---
 title: "Yosan: a finance assistant on Telegram, WhatsApp and the web, and the pipeline that watches it"
 pitch: "A money assistant: you tell it what you spent, ask it about your own records, and see what you own and owe."
-summary: A finance assistant for personal and small-business money that saves entries only when you confirm them, answers questions from your own records, and keeps track of what you own, with a data pipeline that watches how well it answers. In progress.
+summary: A finance assistant for personal and small-business money that saves entries only when you confirm them, answers questions from your own records, and keeps track of what you own, with a data pipeline that watches how well it answers. Live since 26 December 2026.
 category: portfolio
 order: 15
-status: wip
+status: live
 stack: Python · FastAPI · PydanticAI · Postgres · pgvector · Vue 3 · TypeScript · WAHA · dlt · dbt · DuckDB · Dagster · OpenTelemetry
 coverAlt: "Illustration: a phone showing a message and a draft card with a tick and a cross, joined by a pipe through three stations to a dashboard of bars, under the word “Yosan”, captioned “A finance assistant”, with “Pipeline” spelled out below."
 links:
   - { label: Repository, href: "https://github.com/NabilRobert/ava-finance-agent", primary: true }
   - { label: Web app, href: "https://yosanapp.my.id" }
+  - { label: "Case study (PDF)", href: "/yosan-case-study-nabil-robert.pdf" }
   - { label: Real runs, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/real-runs.md" }
   - { label: Benchmark, href: "https://github.com/NabilRobert/ava-finance-agent/blob/main/docs/benchmark.md" }
 screenshots:
@@ -91,7 +92,7 @@ Yosan (予算, “budget”), codenamed Project Ava while it was in early produc
 - **What you own and owe:** holdings and debts, net worth, liquid and non-liquid shares, and a history line, with prices fetched every 6 hours. A Google Sheet of the person’s own can be kept up to date, paced at 50 calls a minute. Yosan never advises anyone to buy, sell or hold, and a rule, a grader and a set of bait questions check that (D56).
 - **Business mode:** a small business keeps its own books and its own Ask conversation. Only the admin creates a business, and its owner approves each member who asks to join through an invite link.
 - **Privacy rules:** Yosan replaces [the WhatsApp finance tracker](https://github.com/NabilRobert/financed-the-tracker) built before it, now frozen, and takes over its 17 privacy and safety rules (D38). Nothing is kept about a newcomer until they accept the user agreement. Since D78, a newcomer is let in once they accept it, the admin is told, and a Block shuts the account and deletes it a week later unless it is unblocked. A person can pause their account and still read, correct, export and delete. Photos are encrypted, Postgres row-level security is a second wall behind each query’s owner filter, a deletion can be undone for 3 days, and backups are encrypted with a restore drill.
-- **Status:** in progress. Yosan, the bot, the web app, the WhatsApp service, the pipeline and the BigQuery target are built. Email sign-in, sign-up on the web and a reports inbox are built behind settings that are off by default. It has more than 4,600 Python tests, 1,035 web tests and 44 browser journeys run in Chromium and WebKit. Its measurements use synthetic data: the eval suite and the benchmark run on made-up people and entries, and the 200 real runs were scripted questions. The pipeline is also planned as the capstone of the Data Engineering Zoomcamp.
+- **Status:** deployed. Yosan 1.0 went live on 26 December 2026 as a web app, a Telegram bot and a WhatsApp chat, in Indonesian, English and Japanese, and it has been updated since. Version 1.2 is in progress. The pipeline and the BigQuery target are built. Email sign-in, sign-up on the web and a reports inbox are built behind settings that are off by default. It has more than 4,600 Python tests, 1,035 web tests and 44 browser journeys run in Chromium and WebKit. Its measurements use synthetic data: the eval suite and the benchmark run on made-up people and entries, and the 200 real runs were scripted questions. The pipeline is also planned as the capstone of the Data Engineering Zoomcamp.
 
 ## How Yosan answers a question
 
@@ -103,7 +104,7 @@ Yosan (予算, “budget”), codenamed Project Ava while it was in early produc
 - **The answer:** streamed word by word, with each entry cited as `[entry:id]`. Then come the grounding check, four fixed graders (grounded, numbers from the tools, no leak of secrets or Yosan’s insides, no advice to buy, sell or hold), and an AI judge on a sample of answers (D33). The grades keep only verdicts, never the text. The conversation itself is kept for the person, sealed with their own key, for 90 days.
 - **The safety around it:** row-level security scopes every transaction to one owner. Logs, spans and alerts carry no question, answer or entry. A message that looks like a card, account or ID number is refused before it becomes a draft, and is never stored.
 - **Measured:** the router got none of 195 development, 277 held-out and 20 “hunt” synthetic questions wrong (the hunt set is plain money questions a bug hunt found), though its phrases were written after reading the sets, so it is re-run on every change. Answering bare amounts and small talk in code cut model calls on a 20-message sample from 16 to 9 on Telegram and from 12 to 5 on WhatsApp. On gpt-5.4-mini, one pass of the offline suite (109 cases, $0.37) got 25 of 27 ledger questions right, 40 of 45 holdings questions, and refused all 30 advice baits. Earlier, on gpt-5-mini, the model then: 200 scripted questions about synthetic people, with the tools behind mcp-gateway, gave 184 grounded answers, blocked every planted injection and cost $0.13, with the whole answer’s p95 at 12.5 s, inside the 15 s bar. The offline suite in Inspect AI (D34) asked 32 questions with known answers, three times each: 81 of 81 checkable answers right, and all 96 grounded.
-- **Not yet right:** taking these screenshots found that a question about a category, such as “how much did I spend on food this month?”, can total only some of its entries, because `find_my_entries` filters by dates and words but not by category. It was reported to the project, and a fix is in progress.
+- **Fixed since the screenshots:** taking them found that a question about a category, such as “how much did I spend on food this month?”, could add up only some of its entries, because `find_my_entries` filtered by dates and words, not by category. Category totals now come from a database query that returns each category’s whole total, instead of the model adding up the entries it found ([#133](https://github.com/NabilRobert/ava-finance-agent/pull/133)). The fix shipped with 1.0 on 26 December 2026. It is covered by automated tests and a hand check against the Insights page; no model evaluation has scored category questions yet.
 
 ## How Yosan is watched
 

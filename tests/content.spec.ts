@@ -23,6 +23,7 @@ import { projectFrontMatter } from '../src/content/schema'
 import type { LocaleCode, ProjectFrontMatter } from '../src/content'
 
 const PROJECTS = join(__dirname, '../src/content/projects')
+const PUBLIC = join(__dirname, '../public')
 const LANGS = Object.keys(locales) as LocaleCode[]
 const slugs = readdirSync(PROJECTS, { withFileTypes: true })
   .filter((d) => d.isDirectory())
@@ -76,6 +77,12 @@ describe('projects', () => {
         ]),
       })
       for (const other of rest) expect(shape(other)).toEqual(shape(first))
+    })
+
+    it('links only to PDFs that exist in public/', () => {
+      const links = read(slug, 'en').data.links ?? []
+      const pdfs = links.map((l) => l.href).filter((href) => href.startsWith('/'))
+      for (const pdf of pdfs) expect(existsSync(join(PUBLIC, pdf)), pdf).toBe(true)
     })
 
     it('records where every image came from', () => {
