@@ -23,7 +23,7 @@
 <path d="M320 296 L315.5 287 L324.5 287 Z" fill="#ebd4c1"/>
 <rect x="24" y="296" width="592" height="56" rx="8" fill="#ffea35"/>
 <text x="38" y="321" font-size="15.5" font-weight="700" fill="#1a222c">Router, di kode</text>
-<text x="38" y="341" font-size="13.5" fill="#1a222c">Saran, rahasia, di luar topik, basa-basi: balasan tetap, tanpa model</text>
+<text x="38" y="341" font-size="13.5" fill="#1a222c">Balasan tetap, cara pakai umum, total uang sederhana: tanpa model</text>
 <line x1="320" y1="352" x2="320" y2="368" stroke="#ebd4c1" stroke-width="2.5"/>
 <path d="M320 376 L315.5 367 L324.5 367 Z" fill="#ebd4c1"/>
 <rect x="24" y="376" width="592" height="56" rx="8" fill="#f9b288"/>
@@ -51,10 +51,10 @@
 <text x="52" y="770" font-size="13" fill="#1a222c">row-level security</text>
 <text x="52" y="790" font-size="13" fill="#1a222c">membatasi query-nya</text>
 <rect x="228" y="684" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="240" y="708" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">search_my_help</text>
-<text x="240" y="730" font-size="13" fill="#1a222c">Halaman bantuan di</text>
-<text x="240" y="750" font-size="13" fill="#1a222c">pgvector, per bagian;</text>
-<text x="240" y="770" font-size="13" fill="#1a222c">text-embedding-3-small,</text>
-<text x="240" y="790" font-size="13" fill="#1a222c">3 terdekat</text>
+<text x="240" y="730" font-size="13" fill="#1a222c">Seluruh halaman</text>
+<text x="240" y="750" font-size="13" fill="#1a222c">bantuan, pribadi atau</text>
+<text x="240" y="770" font-size="13" fill="#1a222c">usaha. Pendek, jadi</text>
+<text x="240" y="790" font-size="13" fill="#1a222c">tak perlu pencarian</text>
 <rect x="416" y="684" width="176" height="120" rx="8" fill="#ebd4c1"/><text x="428" y="708" font-size="14" font-weight="700" fill="#1a222c" font-family="Menlo, Consolas, monospace">list_photos</text>
 <text x="428" y="730" font-size="13" fill="#1a222c">Hanya id foto.</text>
 <text x="428" y="750" font-size="13" fill="#1a222c">Yosan mengirim</text>
@@ -72,6 +72,6 @@
 <rect x="24" y="972" width="592" height="76" rx="8" fill="#ffea35"/>
 <text x="38" y="997" font-size="15.5" font-weight="700" fill="#1a222c">Diperiksa oleh kode</text>
 <text x="38" y="1017" font-size="13.5" fill="#1a222c">Cek dasar, nominal dari tool, tanpa bocor, tanpa saran; AI judge menilai sebagian.</text>
-<text x="38" y="1037" font-size="13.5" fill="#1a222c">Hanya jawaban yang berdasar masuk ke cache.</text>
+<text x="38" y="1037" font-size="13.5" fill="#1a222c">Hanya jawaban yang lolos cek rujukan dan angka masuk ke cache.</text>
 </g>
 </svg>

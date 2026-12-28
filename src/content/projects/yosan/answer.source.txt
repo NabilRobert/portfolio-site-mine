@@ -35,3 +35,11 @@ became a $10 monthly budget spent in daily slices with a per-person share, plus 
 questions a day per person (D65, D66; settings.py: monthly_budget_usd,
 limits/budget.py: FAIR_SHARE, limits/rate_limits.py: QUESTIONS_PER_DAY). Everything
 below the gates moved down one row to fit the router.
+
+Updated on 28 December 2026 from NabilRobert/ava-finance-agent, main at cdca39b2
+(version 1.2): the help index is gone, and search_my_help returns the context's
+whole page (D124, src/ava/ask/help_pages.py); the router row now also covers the
+four fixed how-to answers (help_routing.py) and the plain money questions code
+answers itself (D125, plain_reader.py, plain_answer.py; the order is in answer.py:
+_look_up_or_line_up); and the cache takes only answers whose citations and figures
+both check out (D122, graders.py: answer_is_tied).
